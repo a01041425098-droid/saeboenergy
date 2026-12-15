@@ -1194,7 +1194,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
     koText.set(msgEl, ptext);
   }
 
-  /* hidden form that carries the answers into Google Forms */
+  /* hidden form: fallback carrier for browsers without fetch */
   var relay = document.createElement('form');
   relay.method = 'POST';
   relay.action = GF_ACTION;
@@ -1203,12 +1203,40 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
   relay.style.display = 'none';
   document.body.appendChild(relay);
 
-  function relayAdd(field, value) {
-    var input = document.createElement('input');
-    input.type = 'hidden';
-    input.name = field;
-    input.value = value;
-    relay.appendChild(input);
+  function postViaIframe(params) {
+    while (relay.firstChild) relay.removeChild(relay.firstChild);
+    params.forEach(function (value, key) {
+      var input = document.createElement('input');
+      input.type = 'hidden';
+      input.name = key;
+      input.value = value;
+      relay.appendChild(input);
+    });
+    try { relay.submit(); } catch (err) {}
+  }
+
+  /* Google Forms is sent without cookies: a visitor who happens to be signed in
+     to Google must still be treated as an anonymous responder. */
+  function postToForm(params) {
+    if (window.fetch) {
+      try {
+        fetch(GF_ACTION, {
+          method: 'POST',
+          mode: 'no-cors',
+          credentials: 'omit',
+          cache: 'no-store',
+          body: params
+        }).catch(function () { postViaIframe(params); });
+        return;
+      } catch (err) {}
+    }
+    postViaIframe(params);
+  }
+
+  function showSent() {
+    form.classList.add('is-sent');
+    status.textContent = '';
+    submitBtn.disabled = false;
   }
 
   form.addEventListener('submit', function (e) {
@@ -1225,26 +1253,21 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
       return;
     }
 
-    while (relay.firstChild) relay.removeChild(relay.firstChild);
-    relayAdd(GF_ENTRY.company, companyEl.value.trim());
-    relayAdd(GF_ENTRY.name, nameEl.value.trim());
-    relayAdd(GF_ENTRY.email, mailEl.value.trim());
-    relayAdd(GF_ENTRY.phone, phoneEl.value.trim());
-    relayAdd(GF_ENTRY.country, countryEl.value.trim());
-    relayAdd(GF_ENTRY.category, GF_OPTION[catEl.value] || GF_OPTION.other);
-    relayAdd(GF_ENTRY.message, msgEl.value.trim());
+    var params = new URLSearchParams();
+    params.append(GF_ENTRY.company, companyEl.value.trim());
+    params.append(GF_ENTRY.name, nameEl.value.trim());
+    params.append(GF_ENTRY.email, mailEl.value.trim());
+    params.append(GF_ENTRY.phone, phoneEl.value.trim());
+    params.append(GF_ENTRY.country, countryEl.value.trim());
+    params.append(GF_ENTRY.category, GF_OPTION[catEl.value] || GF_OPTION.other);
+    params.append(GF_ENTRY.message, msgEl.value.trim());
 
     submitBtn.disabled = true;
     status.style.color = '#1B7F4B';
     status.textContent = en ? 'Sending…' : '보내는 중…';
 
-    try { relay.submit(); } catch (err) {}
-
-    setTimeout(function () {
-      form.classList.add('is-sent');
-      status.textContent = '';
-      submitBtn.disabled = false;
-    }, 800);
+    postToForm(params);
+    setTimeout(showSent, 800);
   });
 
   document.getElementById('f-reset').addEventListener('click', function () {
