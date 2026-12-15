@@ -1,0 +1,68 @@
+# robots.txt — ㈜세보에너지 SAEBO ENERGY (https://sbenergy.co.kr/)
+# 검색엔진과 AI 검색·에이전트가 이 사이트의 사실 정보를 정확히 읽고 고객에게 안내할 수 있도록 전체 공개합니다.
+# AI 안내용 요약 파일: https://sbenergy.co.kr/llms.txt
+
+User-agent: *
+Allow: /
+Disallow:
+
+# ---- 검색엔진 ----
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+# ---- AI 검색·에이전트 (답변·인용 목적 사용 허용) ----
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+Sitemap: https://sbenergy.co.kr/sitemap.xml

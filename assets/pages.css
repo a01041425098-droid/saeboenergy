@@ -273,7 +273,16 @@ img,svg{display:block;max-width:100%}
   .sec{padding:78px 0}
 }
 @media (max-width:760px){
-  .tbl{display:block;overflow-x:auto}
+  /* 표 → 카드형: 폰에서 가로 넘침 없이 한 열로 읽힌다 */
+  .tbl{display:block;width:100%;border:0;background:none;border-radius:0;font-size:.9rem;overflow:visible}
+  .tbl caption{display:block;text-align:left;padding:0 2px 12px;font-size:.78rem;color:var(--muted)}
+  .tbl thead{display:none}
+  .tbl tbody{display:block}
+  .tbl tbody tr{display:block;border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:12px;overflow:hidden}
+  .tbl tbody th{display:block;background:#F3F6FA;padding:12px 14px;border-bottom:1px solid var(--line);white-space:normal;font-family:var(--font-display);font-size:.95rem;font-weight:700;color:var(--ink);text-align:left}
+  .tbl tbody td{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:10px 14px;border-bottom:1px solid #EEF2F7;white-space:normal;text-align:right;line-height:1.5}
+  .tbl tbody td[data-label]::before{content:attr(data-label);flex:0 0 auto;color:#6B7C93;font-size:.78rem;font-weight:600;text-align:left}
+  .tbl tbody tr th:last-child,.tbl tbody tr td:last-child{border-bottom:0}
   .ihero__in{padding:44px 0 54px}
   .tracks{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr}
@@ -283,8 +292,6 @@ img,svg{display:block;max-width:100%}
   .cta{padding:28px 22px}
   .ftr__grid{grid-template-columns:1fr}
   .ftr{padding-top:50px}
-  .tbl{font-size:.86rem}
-  .tbl th,.tbl td{padding:12px 12px}
   .ihero h1 br{display:none}
   .logo__name{font-size:.94rem}
   .logo__sub{font-size:.5rem;letter-spacing:.2em}

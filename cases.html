@@ -6,6 +6,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>납품 사례 | RAON ²²Ne · 대학·연구기관 가스 · O2JOY·OXYPET | ㈜세보에너지 SAEBO ENERGY</title>
 <link rel="canonical" href="https://sbenergy.co.kr/cases.html">
+<link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/cases.html">
+<link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/cases.html?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/cases.html">
+<meta property="og:image" content="https://sbenergy.co.kr/assets/og-saebo.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sbenergy.co.kr/assets/og-saebo.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://sbenergy.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "납품 사례", "item": "https://sbenergy.co.kr/cases.html"}]}</script>
 <meta property="og:url" content="https://sbenergy.co.kr/cases.html">
 <meta name="description" content="세보에너지 실제 납품 사례 — 기초과학연구원 중이온가속기 RAON ²²Ne(네온-22) 공급, 충남대학교 등 국내 대학·연구기관 고순도 특수가스(UHP 5N CO₂·N₂·H₂)와 레귤레이터·피팅 원스톱 공급, 오투조이·옥시펫 고압산소챔버 동물병원·웰니스 시설 납품과 해외 B2B 대응.">
 <meta name="theme-color" content="#0B192C">
@@ -487,11 +498,27 @@
   }
 
   document.querySelectorAll('.lang__btn').forEach(function (b) {
-    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+    b.addEventListener('click', function () {
+      var lang = b.getAttribute('data-lang');
+      setLang(lang);
+      syncLangInUrl(lang);
+    });
+  function syncLangInUrl(lang) {
+    if (!window.history || !history.replaceState) return;
+    try {
+      var u = new URL(window.location.href);
+      if (lang === 'en') u.searchParams.set('lang', 'en'); else u.searchParams.delete('lang');
+      history.replaceState(null, '', u.pathname + (u.search || '') + u.hash);
+    } catch (e) {}
+  }
+
   });
   var saved = null;
   try { saved = localStorage.getItem('saebo-lang'); } catch (e) {}
-  if (saved === 'en') setLang('en');
+  var urlLang = null;
+  try { urlLang = new URLSearchParams(window.location.search).get('lang'); } catch (e) {}
+  if (urlLang === 'en' || urlLang === 'ko') setLang(urlLang);
+  else if (saved === 'en') setLang('en');
 
   var hdr = document.getElementById('hdr');
   function onScroll() {

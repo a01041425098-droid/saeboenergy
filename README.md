@@ -3,12 +3,28 @@
 제작일 2026-12-15 · **2026-12-15 GitHub Pages로 공개 배포됨**
 
 ## 공개 주소 (2026-12-15 배포)
-- 사이트: https://a01041425098-droid.github.io/saeboenergy/
+- 사이트: **https://sbenergy.co.kr/** (커스텀 도메인) · 저장소 주소 https://a01041425098-droid.github.io/saeboenergy/
 - 저장소: https://github.com/a01041425098-droid/saeboenergy (Public, `main` 브랜치 루트)
 - GitHub Pages: Source = Deploy from a branch / `main` / `/ (root)` · Enforce HTTPS 켜짐 · 비용 0원
 - 옥시펫 카탈로그 PDF는 '링크가 있는 모든 사용자(뷰어)'로 공개해 로그인 없이 열립니다.
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
+
+## v4 변경 (2026-12-15) — 고객 구매여정 시뮬레이션 후 개선 + AI 검색 대응
+
+고객 입장에서 PC·모바일(390px)로 홈·파트너·ROI·사례·보증·가스킹·오투조이를 직접 타 보며 막히는 지점을 고쳤습니다.
+
+| 파일 | 변경 내용 |
+|---|---|
+| `roi.html` | **모바일 가로 넘침(564px) 해결** — 원인은 `.result`가 `position:static`이 되면서 장식 글로우(::before)가 `.container` 기준으로 튀어나온 것. `position:relative`로 고정. 프리셋 표는 760px 이하에서 카드형으로 전환(셀마다 `data-label`, KO/EN 라벨 전환) |
+| `index.html` | 모바일에서 **문의 폼을 인사말 바로 아래로** 배치(연락처·해외사업은 그 아래). 가스킹에서 `?q=[상품명]`을 들고 오면 **요청 품목 배너 + 폼으로 바로 이동**. 모바일 메뉴에서 항목을 눌렀을 때 앵커가 어긋나던 문제 수정. 오투조이 링크를 옛 주소(`saebo7088.cafe24.com`) → `o2joy.co.kr`로 교체. KO/EN 버튼 터치 영역 확대. EN 모바일에서 실적 인용 블록이 가로로 넘치던 그리드 `min-width` 문제 수정 |
+| `robots.txt` (신규) | 검색엔진·AI 봇(GPTBot·OAI-SearchBot·ClaudeBot·PerplexityBot·Google-Extended 등) 전체 허용 + Sitemap 명시 |
+| `sitemap.xml` (신규) | 5개 페이지 + KO/EN `hreflang` 대체 주소 |
+| `llms.txt` (신규) | AI 에이전트용 요약 — 4대 사업부문, 공식 주소, 견적 요청 URL 규칙(`?topic=`·`q=`), 연락처, "가격은 비공개·B2B 전용·의료기기 아님" 같은 오답 방지 사실 |
+| 전체 페이지 | `Schema.org JSON-LD` — Organization·WebSite·LocalBusiness·Service·OfferCatalog(4개 사업부문) + 페이지별 BreadcrumbList, `og:image`(1200×630 신규 제작)·Twitter 카드, `hreflang` ko/en/x-default 정리 |
+| 전체 페이지 | `?lang=en`이 실제로 영문 화면을 열도록 수정(기존엔 localStorage만), 언어 전환 시 주소에도 반영 |
+
+- 손대지 않은 것: 가격·결제·배송 정책(카페24), 오투조이 canonical(`saebo7088.cafe24.com`) — 대표님 확인 후 진행할 제안 목록으로 별도 보고
 
 ## v3 변경 (2026-12-15) — 납품 사례·A/S보증 추가 (신뢰 증거 1단계)
 
