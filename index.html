@@ -63,7 +63,7 @@ img,svg{display:block;max-width:100%}
 .logo__name{font-family:var(--font-display);font-weight:800;font-size:1.02rem;letter-spacing:.15em;display:flex;gap:.42em;align-items:baseline}
 .logo__name em{font-style:normal;font-weight:300;letter-spacing:.2em;color:rgba(255,255,255,.8)}
 .logo__sub{font-size:.56rem;letter-spacing:.26em;color:rgba(201,169,106,.95);font-weight:600;margin-top:4px;text-transform:uppercase}
-.nav{margin-left:auto;display:flex;align-items:center;gap:34px}
+.nav{margin-left:auto;display:flex;align-items:center;gap:24px}
 .nav a{position:relative;color:rgba(238,244,252,.82);text-decoration:none;font-size:.92rem;font-weight:500;padding:6px 0;letter-spacing:.01em}
 .nav a::after{content:'';position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--gold);transition:right .3s}
 .nav a:hover{color:#fff}
@@ -270,6 +270,18 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
 .frow{margin-top:20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .fnote{font-size:.76rem;color:var(--muted);margin-top:14px;line-height:1.6}
 .fstatus{margin:10px 0 0;font-size:.84rem;font-weight:600;color:#1B7F4B;min-height:1.3em}
+.fnote a{color:#2559B8;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.cform.is-sent .fgrid,.cform.is-sent .frow,.cform.is-sent .fnote{display:none}
+.fsent{display:none}
+.cform.is-sent .fsent{display:block}
+.fsent__icon{width:54px;height:54px;border-radius:50%;background:#EAF6EF;color:#1B7F4B;display:grid;place-items:center;margin-bottom:18px}
+.fsent__icon svg{width:26px;height:26px}
+.fsent h4{font-family:var(--font-display);font-size:1.14rem;font-weight:700;color:var(--ink);margin:0 0 10px}
+.fsent p{font-size:.9rem;line-height:1.72;color:var(--body)}
+.fsent__actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.fsent__reset{background:none;border:1px solid var(--line);border-radius:999px;padding:.62em 1.1em;font-family:var(--font-display);font-weight:700;font-size:.82rem;color:#51637B;cursor:pointer;transition:.2s}
+.fsent__reset:hover{border-color:#B9C6D8;color:var(--ink)}
+.gf-sink{position:absolute;width:0;height:0;border:0;opacity:0;pointer-events:none;left:-9999px}
 
 /* ============ FOOTER ============ */
 .ftr{background:#07121F;color:#93A4B9;padding:66px 0 28px;font-size:.9rem}
@@ -369,6 +381,8 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
 
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#business" data-en="Divisions">사업부문</a>
+      <a href="partners.html" data-en="Partners">파트너</a>
+      <a href="roi.html" data-en="ROI calculator">ROI 계산기</a>
       <a href="#proof" data-en="Track record">핵심실적</a>
       <a href="#company" data-en="Company">회사소개</a>
       <a href="#contact" data-en="Contact">문의</a>
@@ -388,6 +402,8 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
   <div class="mnav" id="mnav">
     <div class="mnav__in">
       <a href="#business" data-en="Divisions">사업부문</a>
+      <a href="partners.html" data-en="Partners">파트너</a>
+      <a href="roi.html" data-en="ROI calculator">ROI 계산기</a>
       <a href="#proof" data-en="Track record">핵심실적</a>
       <a href="#company" data-en="Company">회사소개</a>
       <a href="#contact" data-en="Contact &amp; inquiry">문의</a>
@@ -841,9 +857,9 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
         <p class="eyebrow"><span class="eyebrow__line"></span>CONTACT · INQUIRY</p>
         <h2 data-en="Tell us the specification. We will quote it.">사양을 알려 주시면 견적해 드립니다</h2>
         <p style="color:rgba(226,236,248,.66);font-size:.98rem;line-height:1.78;margin-top:16px"
-           data-en="Gas, isotopes, gas control equipment, chambers, laboratory equipment or export — one form reaches the right desk.">
-          가스·동위원소·제어장비, 산소챔버, 연구장비, 수출 상담까지.
-          한 번의 문의로 담당 부서에 전달됩니다.
+           data-en="Gas, isotopes, gas control equipment, chambers, laboratory equipment or export — one form reaches the right desk. Reply within 1 business day.">
+          가스·동위원소·제어장치, 산소챔버, 연구장비, 수출 상담까지.
+          한 번의 문의로 담당 부서에 전달되며 영업일 1일 내에 회신드립니다.
         </p>
 
         <ul class="cinfo">
@@ -881,7 +897,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
       <form class="cform" id="cform" novalidate>
         <div class="cform__head">
           <h3 data-en="Inquiry form">문의 작성</h3>
-          <p data-en="Fill in the fields below and send it as an email to our sales desk.">아래 내용을 작성하면 메일로 바로 보낼 수 있습니다.</p>
+          <p data-en="Fill this in and press send — it goes straight to our sales desk. Reply within 1 business day.">작성하고 보내기만 누르면 담당 부서에 바로 접수됩니다. 영업일 1일 내에 회신드립니다.</p>
         </div>
         <div class="fgrid">
           <div class="field">
@@ -901,12 +917,19 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
             <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="010-0000-0000" data-en-ph="+82 10 0000 0000">
           </div>
           <div class="field field--full">
+            <label for="f-country" data-en="Country / region">국가 · 지역</label>
+            <input id="f-country" name="country" type="text" autocomplete="country-name" placeholder="대한민국 (설치·배송 지역)" data-en-ph="Country / region (installation or delivery)">
+          </div>
+          <div class="field field--full">
             <label for="f-cat" data-en="Field of inquiry">문의 분야</label>
             <select id="f-cat" name="category">
               <option value="gas" data-en="Specialty gases &amp; isotopes">특수가스 · 동위원소</option>
-              <option value="chamber" data-en="Hyperbaric oxygen chamber">고압산소챔버</option>
+              <option value="chamber" data-en="Hyperbaric oxygen chamber (O2JOY)">고압산소챔버 (O2JOY)</option>
+              <option value="oxypet" data-en="Animal chamber (OXYPET)">반려동물 챔버 (OXYPET)</option>
               <option value="lab" data-en="Laboratory &amp; analytical equipment">연구 · 이화학 장비</option>
               <option value="medical" data-en="Medical device export">의료기기 수출</option>
+              <option value="partner" data-en="Distributor / OEM partnership">대리점 · OEM 제휴</option>
+              <option value="roi" data-en="ROI / business case consultation">ROI · 수익성 상담</option>
               <option value="other" data-en="Other">기타</option>
             </select>
           </div>
@@ -916,16 +939,31 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
           </div>
         </div>
         <div class="frow">
-          <button class="btn btn--navy" type="submit" id="f-submit" data-en="Send by email">메일로 문의 보내기
+          <button class="btn btn--navy" type="submit" id="f-submit" data-en="Send inquiry">문의 보내기
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </button>
           <span class="fstatus" id="f-status" role="status" aria-live="polite"></span>
         </div>
-        <p class="fnote" data-en="Your mail app will open with the inquiry filled in. If no mail app is set up, write to a01041425098@gmail.com directly. We reply within 1–2 business days.">
-          작성한 내용이 메일 앱으로 전달됩니다. 메일 앱이 없다면 a01041425098@gmail.com으로 직접 보내 주세요.
-          영업일 기준 1~2일 안에 회신드립니다.
+        <p class="fnote" data-en="No email app needed — this form is submitted directly. <b>Reply within 1 business day.</b> Prefer email? Write to <a href='mailto:a01041425098@gmail.com'>a01041425098@gmail.com</a>.">
+          메일 앱 없이 여기서 바로 제출됩니다. <b>영업일 기준 1일 내 회신.</b>
+          메일로 보내시려면 <a href="mailto:a01041425098@gmail.com">a01041425098@gmail.com</a> 으로 보내 주세요.
         </p>
+        <div class="fsent" id="f-sent">
+          <div class="fsent__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>
+          </div>
+          <h4 data-en="Your inquiry has been received">문의가 접수되었습니다</h4>
+          <p data-en="It has reached our sales desk just now. We reply within 1 business day to the email address you entered; English inquiries go to the export desk (Robert Kim).">
+            방금 담당 부서로 접수되었습니다. 입력하신 이메일로 영업일 기준 1일 안에 회신드립니다.
+            영문 문의는 해외사업 담당(Robert Kim)이 답합니다.
+          </p>
+          <div class="fsent__actions">
+            <a class="btn btn--gold btn--sm" href="roi.html" data-en="Try the ROI calculator">ROI 계산기 보기</a>
+            <button class="fsent__reset" type="button" id="f-reset" data-en="Write another inquiry">다른 문의 작성</button>
+          </div>
+        </div>
       </form>
+      <iframe name="gf-sink" id="gf-sink" class="gf-sink" title="문의 전송 처리" aria-hidden="true" tabindex="-1"></iframe>
     </div>
   </div>
 </section>
@@ -969,6 +1007,8 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
         <ul>
           <li><a href="#company" data-en="About us">회사소개</a></li>
           <li><a href="#proof" data-en="Track record">핵심실적</a></li>
+          <li><a href="partners.html" data-en="Partner program">파트너 프로그램</a></li>
+          <li><a href="roi.html" data-en="ROI calculator">ROI 계산기</a></li>
           <li><a href="#contact" data-en="Contact">문의</a></li>
         </ul>
       </div>
@@ -1109,45 +1149,108 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
     flash(btn);
   }
 
-  /* inquiry form -> mailto */
+  /* inquiry form -> Google Forms (the visitor needs no Google account) */
+  var GF_ACTION = 'https://docs.google.com/forms/d/e/1FAIpQLSdidWgOOkWbLscT4OUMBEHJ8QDNVleIHkInTWC_Co_7U5uzow/formResponse';
+  var GF_ENTRY = {
+    company: 'entry.192195472',
+    name: 'entry.937879795',
+    email: 'entry.1558009919',
+    phone: 'entry.12243165',
+    country: 'entry.46254695',
+    category: 'entry.1392017326',
+    message: 'entry.1799359816'
+  };
+  var GF_OPTION = {
+    gas: '특수가스·동위원소 / Specialty gases & isotopes',
+    chamber: '고압산소챔버 O2JOY / Hyperbaric chamber',
+    oxypet: '반려동물 챔버 OXYPET / Animal chamber',
+    lab: '연구·이화학 장비 ATMOVEX / Lab equipment',
+    medical: '의료기기 수출 / Medical device export',
+    partner: '대리점·OEM 제휴 / Distributor & OEM',
+    roi: 'ROI·수익성 상담 / ROI consultation',
+    other: '기타 / Other'
+  };
+
   var form = document.getElementById('cform');
   var status = document.getElementById('f-status');
+  var catEl = document.getElementById('f-cat');
+  var msgEl = document.getElementById('f-msg');
+  var nameEl = document.getElementById('f-name');
+  var mailEl = document.getElementById('f-email');
+  var phoneEl = document.getElementById('f-phone');
+  var companyEl = document.getElementById('f-company');
+  var countryEl = document.getElementById('f-country');
+  var submitBtn = document.getElementById('f-submit');
+
+  /* prefill arriving from partners.html / roi.html */
+  var qs = new URLSearchParams(window.location.search);
+  var topic = qs.get('topic');
+  if (topic && GF_OPTION[topic]) catEl.value = topic;
+  var prefill = qs.get('q');
+  if (prefill) {
+    var ptext = prefill.replace(/\r/g, '').slice(0, 1800);
+    msgEl.value = ptext;
+    msgEl.setAttribute('data-en', ptext);
+    koText.set(msgEl, ptext);
+  }
+
+  /* hidden form that carries the answers into Google Forms */
+  var relay = document.createElement('form');
+  relay.method = 'POST';
+  relay.action = GF_ACTION;
+  relay.target = 'gf-sink';
+  relay.acceptCharset = 'UTF-8';
+  relay.style.display = 'none';
+  document.body.appendChild(relay);
+
+  function relayAdd(field, value) {
+    var input = document.createElement('input');
+    input.type = 'hidden';
+    input.name = field;
+    input.value = value;
+    relay.appendChild(input);
+  }
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var en = document.documentElement.lang === 'en';
-    var nameEl = document.getElementById('f-name');
-    var mailEl = document.getElementById('f-email');
-    var msgEl = document.getElementById('f-msg');
     var missing = [];
     if (!nameEl.value.trim()) missing.push(nameEl);
     if (!mailEl.value.trim() || mailEl.value.indexOf('@') < 0) missing.push(mailEl);
     if (!msgEl.value.trim()) missing.push(msgEl);
     if (missing.length) {
       missing[0].focus();
-      if (missing[0].setCustomValidity) missing[0].setCustomValidity(en ? 'Please fill this in.' : '내용을 입력해 주세요.');
       status.textContent = en ? 'Please complete the required fields.' : '필수 항목을 입력해 주세요.';
       status.style.color = '#C0563F';
       return;
     }
-    status.style.color = '#C0563F';
 
-    var d = new FormData(form);
-    var sel = document.getElementById('f-cat');
-    var catLabel = sel.options[sel.selectedIndex].textContent;
-    var subject = (en ? '[Website inquiry] ' : '[홈페이지 문의] ') + catLabel;
-    var lines = [];
-    if (d.get('company')) lines.push((en ? 'Company / Institution: ' : '회사·기관: ') + d.get('company'));
-    lines.push((en ? 'Contact name: ' : '담당자: ') + (d.get('name') || ''));
-    lines.push((en ? 'Email: ' : '이메일: ') + (d.get('email') || ''));
-    if (d.get('phone')) lines.push((en ? 'Phone: ' : '연락처: ') + d.get('phone'));
-    lines.push((en ? 'Field: ' : '문의 분야: ') + catLabel);
-    lines.push('');
-    lines.push(d.get('message') || '');
-    var url = 'mailto:a01041425098@gmail.com?subject=' + encodeURIComponent(subject) +
-              '&body=' + encodeURIComponent(lines.join('\r\n'));
-    window.location.href = url;
+    while (relay.firstChild) relay.removeChild(relay.firstChild);
+    relayAdd(GF_ENTRY.company, companyEl.value.trim());
+    relayAdd(GF_ENTRY.name, nameEl.value.trim());
+    relayAdd(GF_ENTRY.email, mailEl.value.trim());
+    relayAdd(GF_ENTRY.phone, phoneEl.value.trim());
+    relayAdd(GF_ENTRY.country, countryEl.value.trim());
+    relayAdd(GF_ENTRY.category, GF_OPTION[catEl.value] || GF_OPTION.other);
+    relayAdd(GF_ENTRY.message, msgEl.value.trim());
+
+    submitBtn.disabled = true;
     status.style.color = '#1B7F4B';
-    status.textContent = en ? 'Your mail app is opening — please press send there.' : '메일 앱이 열립니다. 작성된 내용을 확인하고 전송해 주세요.';
+    status.textContent = en ? 'Sending…' : '보내는 중…';
+
+    try { relay.submit(); } catch (err) {}
+
+    setTimeout(function () {
+      form.classList.add('is-sent');
+      status.textContent = '';
+      submitBtn.disabled = false;
+    }, 800);
+  });
+
+  document.getElementById('f-reset').addEventListener('click', function () {
+    form.classList.remove('is-sent');
+    form.reset();
+    status.textContent = '';
   });
 })();
 </script>
