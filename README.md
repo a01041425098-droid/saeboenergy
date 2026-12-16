@@ -10,6 +10,27 @@
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
 
+## v9 변경 (2026-12-16) — 8개 언어(한·영·중·베·서·일·우즈벡·러) 확장 + 다국어 SEO
+
+핵심 4개 페이지(`index.html`, `partners.html`, `downloads.html`, `cases.html`)를 기존 KO/EN에 더해 중국어 간체(`zh`), 베트남어(`vi`), 스페인어(`es`), 일본어(`ja`), 우즈벡어(`uz`), 러시아어(`ru`)까지 **8개 언어**로 지원합니다. (2026-12-16 대표님 추가 지시로 동유럽·CIS 공략을 위한 러시아어 포함)
+
+| 파일 | 변경 내용 |
+|---|---|
+| `assets/i18n.js` (신규) | 공통 다국어 엔진 — 8개 언어 목록, 헤더 언어 드롭다운 동작, `?lang=` 초기 판정(URL → localStorage → 한국어), `<html lang>`·`<title>`·`meta description`·`og:title`·`og:description`·`og:locale`(alternate 7개 재구성)·자기참조 `canonical`/`og:url` 전환, 폼 상태·복사 버튼·도착 배너 등 JS 동적 문구(UI) 8개 언어 |
+| `assets/i18n/{page}.{lang}.json` (신규 24개) | 페이지별·언어별 사전. 키는 기존 `data-en` 영어 원문, 값은 번역 HTML. 해당 언어를 고를 때만 `fetch`로 불러오고(force-cache), 없는 번역은 영어로 폴백 |
+| 4개 페이지 `<head>` | `hreflang` 8개 언어 + `x-default`(한국어), `og:locale:alternate` 7개, 페이지별 `#i18n-meta` JSON(8개 언어 title·description) |
+| 4개 페이지 헤더 | `KO · EN` 2버튼 → `.lang` 드롭다운(현재 언어 약칭 + 한국어·English·中文·Tiếng Việt·Español·日本語·Oʻzbek·Русский). 긴 문자권 언어는 내비 폰트·간격을 줄이고 1260px 이하에서는 모바일 메뉴로 전환해 390px·1024~1440px 가로 넘침 0 |
+| 4개 페이지 본문 | 한글 전용으로 남아 있던 텍스트 보완 — 건너뛰기 링크, `가스킹.com`(→ `GASKING.com`), 연락처 주소, 로고·내비 `aria-label` |
+| `sitemap.xml` | 4개 핵심 페이지에 8개 언어 `xhtml:link hreflang` + `x-default` 추가, `lastmod 2026-12-16` |
+| `llms.txt` | 8개 언어 URL 규칙 추가 |
+
+- **법적·사실 안전선 유지**: `SAEBO ENERGY`, `1.0–1.3 ATA`, `KC R-R-S9Z-O2JOY` 표기 그대로. 비의료 웰니스 고지("의료기기 아님 — 진단·치료·예방 목적 아님")를 6개 언어 모두 번역 반영. KGMP 보유 표기 없음. 문의 폼 `f-consent` 동의 게이트·`privacy.html`·`robots.txt` 무변경.
+- **번역 원칙**: zh 简体中文 B2B / vi 정중한 B2B / es 중남미·글로벌 B2B / ja です・ます 비즈니스 경어 / uz 공식 라틴(Oʻzbekcha) / ru 정중한 B2B. 회사명·브랜드(SAEBO ENERGY, GASKING, O2JOY, OXYPET, O2BOT, ATMOVEX, Robert Kim), 제품 표기·숫자·단위, `ĐIỀU ÁP XUẤT`, `KC R-R-S9Z-O2JOY`, 기관·대학 고유명사는 원문 유지.
+- 회사명·주소의 한글 병기(`<small>주식회사 세보에너지</small>`, `<small>대전광역시 대덕구 상서동 295-5</small>`)는 기존 영문판과 같은 방식으로 6개 언어에서도 그대로 둡니다(법인명·주소 원문).
+- 검증: 헤드리스 Chromium으로 4페이지 × 8언어 × 2해상도(390×844 · 1280×900) = 64케이스 + 언어 드롭다운 전환 2케이스, **66/66 통과** — JS 에러 0, 미번역(영어 폴백) 0, 한글 잔여 0(법인명·주소 `<small>` 제외), 가로 넘침 0(헤더 포함), `title`·`description`·`canonical`·`og:*` 언어별 일치.
+- 문구를 고칠 때: `assets/i18n/{page}.{lang}.json`에서 영어 원문 키를 찾아 값만 바꾸면 됩니다. 새 문구는 해당 페이지에 `data-en`(또는 `data-en-ph`·`data-en-label`·`data-en-content`)을 달고 6개 사전에 같은 영어 원문을 키로 번역을 넣으면 되고, 없으면 영어로 표시됩니다.
+- 보조 3개 페이지(`warranty.html`, `roi.html`, `privacy.html`)는 기존 KO/EN 2버튼 그대로입니다(스타일 호환 유지).
+
 ## v8 변경 (2026-12-16) — 딜러·다운로드·케이스 3종 추가
 
 수출 강소기업 벤치마킹 보고서(2026-12-16)에서 도출한 0원 즉시 적용 3종을 반영했습니다. `1.0–1.3 ATA` 표기, `privacy.html`·문의 폼 동의 게이트(`f-consent`), `robots.txt`(AI 학습 크롤러 차단)는 그대로입니다. **KGMP 보유 표기는 어디에도 넣지 않았습니다.**
@@ -114,6 +135,8 @@
 - `cases.html` — 실제 납품 사례 3건 (v3)
 - `warranty.html` — A/S·품질보증·부품공급 기준 (v3)
 - `assets/pages.css` — 서브페이지 공통 스타일 (index.html만 인라인 CSS)
+- `assets/i18n.js` — 8개 언어 공통 엔진 (v9)
+- `assets/i18n/` — 페이지·언어별 번역 사전 JSON 24개 (`{page}.{lang}.json`, v9)
 - 미리보기(v1.1): `downloads/saebo-web-pc2-updated.png`(02 카드 KO), `saebo-web-pc2-updated-en.png`(02 카드 EN), `saebo-web-mobile2-updated.png`(02 카드 모바일).
 - 미리보기(v1): `downloads/saebo-web-pc1.png`(PC 국문), `saebo-web-pc2.png`(사업부문), `saebo-web-en.png`(영문), `saebo-web-mobile.png`(모바일).
 
