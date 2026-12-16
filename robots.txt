@@ -1,12 +1,14 @@
 # robots.txt — ㈜세보에너지 SAEBO ENERGY (https://sbenergy.co.kr/)
-# 검색엔진과 AI 검색·에이전트가 이 사이트의 사실 정보를 정확히 읽고 고객에게 안내할 수 있도록 전체 공개합니다.
+# 정책: 검색엔진·AI 검색(답변·인용)은 허용, AI 학습·재배포 크롤러는 차단 (2026-12-16)
 # AI 안내용 요약 파일: https://sbenergy.co.kr/llms.txt
 
 User-agent: *
 Allow: /
-Disallow:
+# 향후 카탈로그·원본 PDF 경로 보호용 (현재 사이트에 해당 경로 없음)
+Disallow: /catalog/
+Disallow: /downloads/
 
-# ---- 검색엔진 ----
+# ---- 검색엔진 ---- (허용)
 User-agent: Googlebot
 Allow: /
 
@@ -22,23 +24,14 @@ Allow: /
 User-agent: Daumoa
 Allow: /
 
-# ---- AI 검색·에이전트 (답변·인용 목적 사용 허용) ----
-User-agent: GPTBot
+User-agent: Applebot
 Allow: /
 
+# ---- AI 검색·사용자 요청형 ---- (허용: 답변·인용 목적)
 User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
-Allow: /
-
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-User-agent: anthropic-ai
 Allow: /
 
 User-agent: PerplexityBot
@@ -47,22 +40,38 @@ Allow: /
 User-agent: Perplexity-User
 Allow: /
 
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# ---- AI 학습·재배포 ---- (차단)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
 User-agent: Google-Extended
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
-User-agent: Applebot-Extended
-Allow: /
+Disallow: /
 
 User-agent: CCBot
-Allow: /
+Disallow: /
 
-User-agent: cohere-ai
-Allow: /
+User-agent: Applebot-Extended
+Disallow: /
 
 User-agent: meta-externalagent
-Allow: /
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
 
 Sitemap: https://sbenergy.co.kr/sitemap.xml
