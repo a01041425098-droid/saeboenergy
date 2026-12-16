@@ -10,6 +10,21 @@
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
 
+## v8 변경 (2026-12-16) — 딜러·다운로드·케이스 3종 추가
+
+수출 강소기업 벤치마킹 보고서(2026-12-16)에서 도출한 0원 즉시 적용 3종을 반영했습니다. `1.0–1.3 ATA` 표기, `privacy.html`·문의 폼 동의 게이트(`f-consent`), `robots.txt`(AI 학습 크롤러 차단)는 그대로입니다. **KGMP 보유 표기는 어디에도 넣지 않았습니다.**
+
+| 파일 | 변경 내용 |
+|---|---|
+| `partners.html` (전면 보강) | **Dealer & Distributor Program** — 글로벌 딜러·총판 모집. 3트랙(리셀러·국가 독점 총판·OEM/ODM) 유지 + **권역 7개(동남아·중동·중남미·유럽·북미·오세아니아·아프리카) 모집 현황**, **지원 자격 6항목**, **제공 지원 6종**(직공급 수출가·영문 카탈로그/스펙시트·기술교육·초도 물량/데모기·24시간 기술 질의 응답·KC/출하 서류/보증 조건), 신청 절차 4단계(신청→검토·권역 확인→샘플·데모 주문→딜러 계약), 신청서 항목 6가지. 모든 신청 CTA → `index.html?topic=dealer#contact` |
+| `downloads.html` (신규) | **Download Center** — 영문 스펙시트 6종 카드(다운로드/새 창 보기), 문서 구성 안내, 인증 현황(현재 기준) 고지, 자료 요청 CTA. `applySeoLang()`·`data-en-content`·`og:*`·`twitter:*`·JSON-LD `@graph`(BreadcrumbList·WebPage·ItemList) 적용 |
+| `assets/spec-sheets/` (신규, PDF 6종) | `SAEBO-O2JOY-SpecSheet-EN.pdf` · `SAEBO-OXYPET-SpecSheet-EN.pdf` · `SAEBO-O2BOT-Oxygen-Bar-SpecSheet-EN.pdf` · `SAEBO-GASKING-Specialty-Gases-EN.pdf` · `SAEBO-Used-Medical-Equipment-Export-EN.pdf` · `SAEBO-Company-Profile-EN.pdf`(2쪽). O2JOY/OXYPET은 1페이지(모델·사양·4중 압력방출·KC R-R-S9Z-O2JOY·참고 수출 조건). 모든 PDF 영문 |
+| `cases.html` (전면 보강) | **케이스 스터디 3편**으로 재구성 — ① 2022 베트남 현장 산소챔버 설치·가동 개시(압력 컨트롤러 검증·패널 표기 ĐIỀU ÁP XUẤT, 고객명·대수 비공개), ② 국내 대학·정부출연연구소 특수가스·동위원소·맞춤 혼합가스·초저온 공급 구조(RAON ²²Ne, 충남대 UHP 5N CO₂·N₂·H₂·S-Air 47 L — 납품 확인 건과 견적 품목을 구분 표기), ③ 국내 반려동물·웰니스 1.0–1.3 ATA O2JOY·OXYPET 도입·운용 모델 |
+| `index.html` | 상단·모바일 메뉴에 `자료실(Downloads)` 추가, `파트너`→`딜러·총판(Dealers)`, 푸터에 딜러 프로그램·자료실 링크. 문의 폼 문의 분야에 `딜러 · 총판 모집(dealer)` 옵션 추가(`?topic=dealer#contact` 자동 선택 → Google Forms 기존 ‘대리점·OEM 제휴’ 값으로 전송). 핵심실적에 `영문 스펙시트 다운로드` 버튼. 안내 배너(`arrive`) 영·국문 전환 대응 |
+| `warranty/roi/privacy.html` | 메뉴 8개(자료실 포함)·딜러·총판 라벨·푸터 자료실 링크 통일 |
+| `sitemap.xml` | `downloads.html` 추가, 전 페이지 `lastmod` 2026-12-16 |
+| `llms.txt` | 자료실·딜러·총판 프로그램·케이스 3편·영문 스펙시트 PDF 주소 추가. `자주 틀리는 내용`에 인증 사실(KC R-R-S9Z-O2JOY만 보유, KGMP·의료기기 허가·CE·ISO 13485·FDA 없음)·사례 비공개 범위·참고가 기준 명시 |
+
 ## v7 변경 (2026-12-16) — 해외 SEO 보강 (영문 검색 최적화)
 
 해외 바이어·수입사가 구글에서 영문으로 검색해 찾을 수 있도록 메타·구조화 데이터·영문 문구를 보강했습니다. 1.0–1.3 ATA 표기, 문의 폼 동의 게이트, robots.txt(AI 학습 크롤러 차단)는 그대로입니다.

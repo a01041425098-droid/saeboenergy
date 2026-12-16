@@ -307,3 +307,28 @@ img,svg{display:block;max-width:100%}
   *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
   html{scroll-behavior:auto}
 }
+
+/* ============ DOWNLOAD CENTER (v8) ============ */
+.dlgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.dlcard{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px 28px 24px;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s}
+.dlcard:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#D6DEE9}
+.dlcard__tag{font-family:var(--font-display);font-size:.66rem;font-weight:700;letter-spacing:.16em;color:#B08A45;text-transform:uppercase}
+.dlcard h3{font-size:1.16rem;font-weight:800;margin:8px 0 5px;color:var(--ink);line-height:1.35}
+.dlcard__sub{font-size:.84rem;color:var(--muted);margin:0 0 12px}
+.dlcard__desc{font-size:.9rem;line-height:1.68;color:var(--body)}
+.dlcard__chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding:0;list-style:none}
+.dlcard__chips li{font-size:.7rem;font-weight:600;color:#33465E;background:#F3F6FA;border:1px solid #E3E8EF;border-radius:999px;padding:.32em .78em;white-space:nowrap}
+.dlcard__foot{margin-top:auto;padding-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.dlcard__meta{font-size:.74rem;color:var(--muted);letter-spacing:.02em;margin-right:auto}
+.dlcard .alt{font-size:.84rem;color:#55759E;text-decoration:none;border-bottom:1px solid rgba(85,117,158,.35)}
+.dlcard .alt:hover{color:var(--navy);border-bottom-color:var(--navy)}
+@media (max-width:900px){.dlgrid{grid-template-columns:1fr}}
+
+/* ============ REGIONS (dealer program, v8) ============ */
+.regions{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.region{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.region b{display:block;font-family:var(--font-display);font-size:.98rem;font-weight:700;color:var(--ink)}
+.region span{display:block;margin-top:5px;font-size:.78rem;line-height:1.5;color:var(--body)}
+.region em{display:inline-block;margin-top:10px;font-style:normal;font-size:.68rem;font-weight:700;letter-spacing:.06em;color:#1B7F4B;background:#EAF6EF;border-radius:999px;padding:.28em .7em}
+@media (max-width:1080px){.regions{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.regions{grid-template-columns:1fr}}
