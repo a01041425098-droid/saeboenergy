@@ -242,6 +242,8 @@ img,svg{display:block;max-width:100%}
 .ftr__contact li{line-height:1.6}
 .ftr__bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:44px;padding-top:22px;display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between;font-size:.78rem;color:#6B7E96;line-height:1.7}
 .ftr__bottom b{color:#93A4B9;font-weight:500}
+.ftr .ftr__pp{color:#E4CE9E;text-decoration:none;font-weight:600}
+.ftr .ftr__pp:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
 
 /* ============ RESPONSIVE ============ */
 @media (max-width:1080px){

@@ -450,6 +450,18 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
 .ftr__contact li{line-height:1.6}
 .ftr__bottom{border-top:1px solid rgba(255,255,255,.08);margin-top:48px;padding-top:22px;display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between;font-size:.78rem;color:#6B7E96;line-height:1.7}
 .ftr__bottom b{color:#93A4B9;font-weight:500}
+.ftr .ftr__pp{color:#E4CE9E;text-decoration:none;font-weight:600}
+.ftr .ftr__pp:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+/* ============ INQUIRY CONSENT ============ */
+.consent{display:flex;gap:11px;align-items:flex-start;margin:0 0 20px;padding:14px 16px;border:1px solid #E1E8F1;border-radius:12px;background:#F7FAFD;transition:border-color .2s,background .2s}
+.consent.is-error{border-color:#DE9E8E;background:#FDF6F4}
+.consent input[type="checkbox"]{flex:0 0 auto;width:18px;height:18px;margin:1px 0 0;padding:0;border-radius:5px;accent-color:#0B192C;appearance:auto;-webkit-appearance:checkbox;cursor:pointer}
+.consent__body{display:flex;flex-direction:column;gap:4px;min-width:0}
+.consent__body label{font-size:.8rem;line-height:1.55;color:#3F5168;font-weight:500;cursor:pointer}
+.consent__body b{color:#0B192C;font-weight:700}
+.consent__body a{font-size:.76rem;font-weight:700;color:#2559B8;text-decoration:underline;text-underline-offset:2px;align-self:flex-start}
+.cform.is-sent .consent{display:none}
 
 /* ============ RESPONSIVE ============ */
 @media (max-width:1080px){
@@ -1096,6 +1108,13 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
           <p data-en="Fill this in and press send — it goes straight to our sales desk. Reply within 1 business day.">작성하고 보내기만 누르면 담당 부서에 바로 접수됩니다. 영업일 1일 내에 회신드립니다.</p>
         </div>
         <div class="arrive" id="arrive" role="status" aria-live="polite"></div>
+        <div class="consent" id="consent-wrap">
+          <input type="checkbox" id="f-consent" name="consent" required>
+          <div class="consent__body">
+            <label for="f-consent" data-en="<b>[Required]</b> I agree to the collection and use of my personal information and to its transfer overseas."><b>[필수]</b> 개인정보 수집·이용 및 국외 이전에 동의합니다.</label>
+            <a href="privacy.html" target="_blank" rel="noopener" data-en="View the Privacy Policy">개인정보처리방침 보기</a>
+          </div>
+        </div>
         <div class="fgrid">
           <div class="field">
             <label for="f-company" data-en="Company / Institution">회사 · 기관</label>
@@ -1226,6 +1245,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
     <div class="ftr__bottom">
       <span>© 2026 SAEBO ENERGY Co., Ltd. All rights reserved.</span>
       <span><b data-en="CEO">대표</b> <span data-en="Kim Dae-hyeon">김대현</span> · <b data-en="Business reg. no.">사업자등록번호</b> 314-81-99639 · <b data-en="Head office">본사</b> <span data-en="295-5, Sangseo-dong, Daedeok-gu, Daejeon">대전광역시 대덕구 상서동 295-5</span></span>
+      <a class="ftr__pp" href="privacy.html" data-en="Privacy Policy">개인정보처리방침</a>
     </div>
   </div>
 </footer>
@@ -1409,6 +1429,8 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
   var phoneEl = document.getElementById('f-phone');
   var companyEl = document.getElementById('f-company');
   var countryEl = document.getElementById('f-country');
+  var consentEl = document.getElementById('f-consent');
+  var consentWrap = document.getElementById('consent-wrap');
   var submitBtn = document.getElementById('f-submit');
 
   /* prefill arriving from partners.html / roi.html */
@@ -1492,10 +1514,24 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
     submitBtn.disabled = false;
   }
 
+  consentEl.addEventListener('change', function () {
+    if (!consentEl.checked) return;
+    consentWrap.classList.remove('is-error');
+    if (status.dataset.err === 'consent') { status.textContent = ''; delete status.dataset.err; }
+  });
+
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var en = document.documentElement.lang === 'en';
     var missing = [];
+    if (!consentEl.checked) {
+      consentWrap.classList.add('is-error');
+      status.dataset.err = 'consent';
+      status.textContent = en ? 'Please agree to the collection, use and overseas transfer of your personal information.' : '개인정보 수집·이용 및 국외 이전에 동의해 주세요.';
+      status.style.color = '#C0563F';
+      consentEl.focus();
+      return;
+    }
     if (!nameEl.value.trim()) missing.push(nameEl);
     if (!mailEl.value.trim() || mailEl.value.indexOf('@') < 0) missing.push(mailEl);
     if (!msgEl.value.trim()) missing.push(msgEl);
