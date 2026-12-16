@@ -16,9 +16,12 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://sbenergy.co.kr/assets/og-saebo.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://sbenergy.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "파트너 프로그램", "item": "https://sbenergy.co.kr/partners.html"}]}</script>
+<meta property="og:image:alt" content="SAEBO ENERGY — specialty gases, isotopes, hyperbaric oxygen chambers and laboratory equipment">
+<meta name="twitter:title" content="대리점·OEM 파트너 모집 | ㈜세보에너지 SAEBO ENERGY" data-en-content="Partner Program — Reseller · Country Distributor · OEM | SAEBO ENERGY Co., Ltd.">
+<meta name="twitter:description" content="SAEBO ENERGY(세보에너지) 해외 대리점·국가 총판·OEM 파트너 모집. 1997년 설립, 대전 공장 자체 제조. 직공급 수출가, 국·영문 카탈로그와 마케팅 에셋, 원격 설치·교육, KC·압력시험 성적서, 전담 수출 데스크. 영업일 1일 내 회신." data-en-content="Partner program — become a SAEBO ENERGY reseller, country distributor or OEM/ODM partner for O2JOY 1.0–1.3 ATA hyperbaric oxygen chambers, OXYPET veterinary pet oxygen chambers and O2BOT oxygen bars. Factory-direct export pricing from our Daejeon, Korea plant since 1997.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://sbenergy.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "파트너 프로그램", "item": "https://sbenergy.co.kr/partners.html"}]}, {"@type": "WebPage", "@id": "https://sbenergy.co.kr/partners.html#webpage", "url": "https://sbenergy.co.kr/partners.html", "name": "Partner Program — Reseller, Country Distributor, OEM | SAEBO ENERGY", "alternateName": "대리점·OEM 파트너", "description": "Partner program — become a SAEBO ENERGY reseller, country distributor or OEM/ODM partner for O2JOY 1.0–1.3 ATA hyperbaric oxygen chambers, OXYPET veterinary pet oxygen chambers and O2BOT oxygen bars. Factory-direct export pricing from our Daejeon, Korea plant since 1997.", "inLanguage": ["ko", "en"], "isPartOf": {"@type": "WebSite", "name": "SAEBO ENERGY", "url": "https://sbenergy.co.kr/"}, "about": {"@type": "Organization", "name": "SAEBO ENERGY Co., Ltd.", "url": "https://sbenergy.co.kr/"}, "publisher": {"@type": "Organization", "name": "SAEBO ENERGY Co., Ltd.", "url": "https://sbenergy.co.kr/"}}]}</script>
 <meta property="og:url" content="https://sbenergy.co.kr/partners.html">
-<meta name="description" content="SAEBO ENERGY(세보에너지) 해외 대리점·국가 총판·OEM 파트너 모집. 1997년 설립, 대전 공장 자체 제조. 직공급 수출가, 국·영문 카탈로그와 마케팅 에셋, 원격 설치·교육, KC·압력시험 성적서, 전담 수출 데스크. 영업일 1일 내 회신.">
+<meta name="description" content="SAEBO ENERGY(세보에너지) 해외 대리점·국가 총판·OEM 파트너 모집. 1997년 설립, 대전 공장 자체 제조. 직공급 수출가, 국·영문 카탈로그와 마케팅 에셋, 원격 설치·교육, KC·압력시험 성적서, 전담 수출 데스크. 영업일 1일 내 회신." data-en-content="Partner program — become a SAEBO ENERGY reseller, country distributor or OEM/ODM partner for O2JOY 1.0–1.3 ATA hyperbaric oxygen chambers, OXYPET veterinary pet oxygen chambers and O2BOT oxygen bars. Factory-direct export pricing from our Daejeon, Korea plant since 1997.">
 <meta name="theme-color" content="#0B192C">
 <meta property="og:title" content="Become a SAEBO ENERGY Partner — Reseller · Distributor · OEM">
 <meta property="og:description" content="Hyperbaric oxygen chambers (O2JOY · OXYPET) and oxygen bars, manufactured in Daejeon, Korea since 1997. Factory-direct export pricing, localized marketing assets, remote installation training.">
@@ -400,6 +403,29 @@
   var koLabel = new Map();
   lbNodes.forEach(function (el) { koLabel.set(el, el.getAttribute('aria-label')); });
 
+  /* SEO: language-specific meta description and self-referencing canonical for ?lang=en */
+  var metaNodes = Array.prototype.slice.call(document.querySelectorAll('[data-en-content]'));
+  var koContent = new Map();
+  metaNodes.forEach(function (el) { koContent.set(el, el.getAttribute('content')); });
+  var canonicalEl = document.querySelector('link[rel="canonical"]');
+  var ogUrlEl = document.querySelector('meta[property="og:url"]');
+  var baseUrl = canonicalEl ? canonicalEl.getAttribute('href') : '';
+  var ogLocaleEl = document.querySelector('meta[property="og:locale"]');
+  var ogLocaleAltEl = document.querySelector('meta[property="og:locale:alternate"]');
+
+  function applySeoLang(en) {
+    metaNodes.forEach(function (el) {
+      el.setAttribute('content', en ? el.getAttribute('data-en-content') : koContent.get(el));
+    });
+    if (baseUrl) {
+      var u = en ? baseUrl + (baseUrl.indexOf('?') === -1 ? '?' : '&') + 'lang=en' : baseUrl;
+      if (canonicalEl) canonicalEl.setAttribute('href', u);
+      if (ogUrlEl) ogUrlEl.setAttribute('content', u);
+    }
+    if (ogLocaleEl) ogLocaleEl.setAttribute('content', en ? 'en_US' : 'ko_KR');
+    if (ogLocaleAltEl) ogLocaleAltEl.setAttribute('content', en ? 'ko_KR' : 'en_US');
+  }
+
   function setLang(lang) {
     var en = lang === 'en';
     document.documentElement.lang = lang;
@@ -413,6 +439,7 @@
     });
     phNodes.forEach(function (el) { el.setAttribute('placeholder', en ? el.getAttribute('data-en-ph') : koPh.get(el)); });
     lbNodes.forEach(function (el) { el.setAttribute('aria-label', en ? el.getAttribute('data-en-label') : koLabel.get(el)); });
+    applySeoLang(en);
     document.title = en ? EN_TITLE : KO_TITLE;
     document.querySelectorAll('.lang__btn').forEach(function (b) {
       var on = b.getAttribute('data-lang') === lang;

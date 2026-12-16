@@ -16,9 +16,12 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://sbenergy.co.kr/assets/og-saebo.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://sbenergy.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "A/S·보증", "item": "https://sbenergy.co.kr/warranty.html"}]}</script>
+<meta property="og:image:alt" content="SAEBO ENERGY — specialty gases, isotopes, hyperbaric oxygen chambers and laboratory equipment">
+<meta name="twitter:title" content="A/S·품질보증·부품공급 기준 | ㈜세보에너지 SAEBO ENERGY" data-en-content="After-sales, Warranty and Spare Parts | SAEBO ENERGY Co., Ltd.">
+<meta name="twitter:description" content="세보에너지 A/S·품질보증 기준 — 전담 기술지원 창구 1522-1506·a01041425098@gmail.com, 영업일 1일 이내 기술 회신, 원격 점검·부품 공급·납품 시 성적서(COA)·통관 서류 지원. 모델별 보증기간과 무상 수리 범위는 견적서·계약서 기준." data-en-content="SAEBO ENERGY after-sales, warranty and spare parts — one technical desk (1522-1506, a01041425098@gmail.com), reply within one business day, continuous spare parts supply, and COA / customs documents with every shipment of specialty gases, isotopes and hyperbaric oxygen chambers.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://sbenergy.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "A/S·보증", "item": "https://sbenergy.co.kr/warranty.html"}]}, {"@type": "WebPage", "@id": "https://sbenergy.co.kr/warranty.html#webpage", "url": "https://sbenergy.co.kr/warranty.html", "name": "After-sales, Warranty and Spare Parts | SAEBO ENERGY", "alternateName": "A/S·품질보증", "description": "SAEBO ENERGY after-sales, warranty and spare parts — one technical desk (1522-1506, a01041425098@gmail.com), reply within one business day, continuous spare parts supply, and COA / customs documents with every shipment of specialty gases, isotopes and hyperbaric oxygen chambers.", "inLanguage": ["ko", "en"], "isPartOf": {"@type": "WebSite", "name": "SAEBO ENERGY", "url": "https://sbenergy.co.kr/"}, "about": {"@type": "Organization", "name": "SAEBO ENERGY Co., Ltd.", "url": "https://sbenergy.co.kr/"}, "publisher": {"@type": "Organization", "name": "SAEBO ENERGY Co., Ltd.", "url": "https://sbenergy.co.kr/"}}]}</script>
 <meta property="og:url" content="https://sbenergy.co.kr/warranty.html">
-<meta name="description" content="세보에너지 A/S·품질보증 기준 — 전담 기술지원 창구 1522-1506·a01041425098@gmail.com, 영업일 1일 이내 기술 회신, 원격 점검·부품 공급·납품 시 성적서(COA)·통관 서류 지원. 모델별 보증기간과 무상 수리 범위는 견적서·계약서 기준.">
+<meta name="description" content="세보에너지 A/S·품질보증 기준 — 전담 기술지원 창구 1522-1506·a01041425098@gmail.com, 영업일 1일 이내 기술 회신, 원격 점검·부품 공급·납품 시 성적서(COA)·통관 서류 지원. 모델별 보증기간과 무상 수리 범위는 견적서·계약서 기준." data-en-content="SAEBO ENERGY after-sales, warranty and spare parts — one technical desk (1522-1506, a01041425098@gmail.com), reply within one business day, continuous spare parts supply, and COA / customs documents with every shipment of specialty gases, isotopes and hyperbaric oxygen chambers.">
 <meta name="theme-color" content="#0B192C">
 <meta property="og:title" content="After-sales, Warranty and Spare Parts | SAEBO ENERGY Co., Ltd.">
 <meta property="og:description" content="One technical desk for every delivery: response within one business day, spare parts and consumables supplied continuously, COA and customs documents with every shipment. Warranty periods and free-repair terms follow the quotation and contract.">
@@ -478,6 +481,29 @@
   var koLabel = new Map();
   lbNodes.forEach(function (el) { koLabel.set(el, el.getAttribute('aria-label')); });
 
+  /* SEO: language-specific meta description and self-referencing canonical for ?lang=en */
+  var metaNodes = Array.prototype.slice.call(document.querySelectorAll('[data-en-content]'));
+  var koContent = new Map();
+  metaNodes.forEach(function (el) { koContent.set(el, el.getAttribute('content')); });
+  var canonicalEl = document.querySelector('link[rel="canonical"]');
+  var ogUrlEl = document.querySelector('meta[property="og:url"]');
+  var baseUrl = canonicalEl ? canonicalEl.getAttribute('href') : '';
+  var ogLocaleEl = document.querySelector('meta[property="og:locale"]');
+  var ogLocaleAltEl = document.querySelector('meta[property="og:locale:alternate"]');
+
+  function applySeoLang(en) {
+    metaNodes.forEach(function (el) {
+      el.setAttribute('content', en ? el.getAttribute('data-en-content') : koContent.get(el));
+    });
+    if (baseUrl) {
+      var u = en ? baseUrl + (baseUrl.indexOf('?') === -1 ? '?' : '&') + 'lang=en' : baseUrl;
+      if (canonicalEl) canonicalEl.setAttribute('href', u);
+      if (ogUrlEl) ogUrlEl.setAttribute('content', u);
+    }
+    if (ogLocaleEl) ogLocaleEl.setAttribute('content', en ? 'en_US' : 'ko_KR');
+    if (ogLocaleAltEl) ogLocaleAltEl.setAttribute('content', en ? 'ko_KR' : 'en_US');
+  }
+
   function setLang(lang) {
     var en = lang === 'en';
     document.documentElement.lang = lang;
@@ -491,6 +517,7 @@
     });
     phNodes.forEach(function (el) { el.setAttribute('placeholder', en ? el.getAttribute('data-en-ph') : koPh.get(el)); });
     lbNodes.forEach(function (el) { el.setAttribute('aria-label', en ? el.getAttribute('data-en-label') : koLabel.get(el)); });
+    applySeoLang(en);
     document.title = en ? EN_TITLE : KO_TITLE;
     document.querySelectorAll('.lang__btn').forEach(function (b) {
       var on = b.getAttribute('data-lang') === lang;

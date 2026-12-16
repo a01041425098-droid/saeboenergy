@@ -10,6 +10,18 @@
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
 
+## v6 변경 (2026-12-16) — 해외 SEO 보강 (영문 검색 최적화)
+
+해외 바이어·수입사가 구글에서 영문으로 검색해 찾을 수 있도록 메타·구조화 데이터·영문 문구를 보강했습니다. 1.0–1.3 ATA 표기, 문의 폼 동의 게이트, robots.txt(AI 학습 크롤러 차단)는 그대로입니다.
+
+| 파일 | 변경 내용 |
+|---|---|
+| `index.html` | `<title>`에 `SAEBO ENERGY`·`(O2JOY·OXYPET)` 추가. `meta description`·`twitter:title/description`에 영문용 `data-en-content` 추가(영문 화면에서 영문 설명으로 교체). `og:title`/`og:description`/`og:image:alt`에 영문 키워드 보강. JSON-LD에 `Product` 2개(O2JOY·OXYPET, 1.0–1.3 ATA·비의료기기 명시)와 `Service` 3개(특수가스·동위원소 공급, 챔버 OEM·총판, 중고 의료기기 수출) 추가, 기존 Organization·OfferCatalog를 영문 병기로 확장. 영문 헤드라인·리드·카드 문구에 `hyperbaric oxygen chamber Korea`, `1.0–1.3 ATA wellness oxygen capsule`, `veterinary pet oxygen chamber OXYPET`, `specialty gas & stable isotope supplier`, `used medical equipment export Korea` 반영 |
+| 전체 페이지 | `?lang=en` 전환 시 `meta description`·`twitter:*`를 영문으로 바꾸고, `canonical`·`og:url`을 `?lang=en` 자기참조 주소로, `og:locale`을 `en_US`로 전환하는 `applySeoLang()` 추가. `og:image:alt`·`twitter:title/description` 신설 |
+| `cases/warranty/partners/roi/privacy.html` | 각 페이지 `meta description`에 영문 `data-en-content` 추가, JSON-LD를 `BreadcrumbList` + `WebPage`(영문 이름·설명, inLanguage ko/en) `@graph`로 확장 |
+| `llms.txt` | 영문 요약 절(`SAEBO ENERGY at a glance (English)`) 추가 |
+| `sitemap.xml` | 변경된 페이지 `lastmod` 2026-12-16으로 갱신 |
+
 ## v5 변경 (2026-12-16) — 개인정보 동의·처리방침 보강
 
 문의 폼이 개인정보를 받는 이상 필요한 최소한을 갖췄습니다. 디자인·레이아웃·기존 기능은 그대로 두었습니다.

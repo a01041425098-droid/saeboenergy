@@ -16,9 +16,12 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://sbenergy.co.kr/assets/og-saebo.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://sbenergy.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "납품 사례", "item": "https://sbenergy.co.kr/cases.html"}]}</script>
+<meta property="og:image:alt" content="SAEBO ENERGY — specialty gases, isotopes, hyperbaric oxygen chambers and laboratory equipment">
+<meta name="twitter:title" content="납품 사례 | RAON ²²Ne · 대학·연구기관 가스 · O2JOY·OXYPET | ㈜세보에너지 SAEBO ENERGY" data-en-content="Case Studies — RAON ²²Ne · University Gas Supply · O2JOY &amp; OXYPET | SAEBO ENERGY Co., Ltd.">
+<meta name="twitter:description" content="세보에너지 실제 납품 사례 — 기초과학연구원 중이온가속기 RAON ²²Ne(네온-22) 공급, 충남대학교 등 국내 대학·연구기관 고순도 특수가스(UHP 5N CO₂·N₂·H₂)와 레귤레이터·피팅 원스톱 공급, 오투조이·옥시펫 고압산소챔버 동물병원·웰니스 시설 납품과 해외 B2B 대응." data-en-content="SAEBO ENERGY case studies — Neon-22 (22Ne) stable isotope supply to the RAON heavy ion accelerator, high-purity specialty gases (UHP 5N CO2, N2, H2) and gas control equipment to Chungnam National University and Korean research institutes, and O2JOY / OXYPET hyperbaric oxygen chamber installations for animal hospitals, wellness facilities and overseas B2B buyers.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://sbenergy.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "납품 사례", "item": "https://sbenergy.co.kr/cases.html"}]}, {"@type": "WebPage", "@id": "https://sbenergy.co.kr/cases.html#webpage", "url": "https://sbenergy.co.kr/cases.html", "name": "Delivery Case Studies | SAEBO ENERGY", "alternateName": "납품 사례", "description": "SAEBO ENERGY case studies — Neon-22 (22Ne) stable isotope supply to the RAON heavy ion accelerator, high-purity specialty gases (UHP 5N CO2, N2, H2) and gas control equipment to Chungnam National University and Korean research institutes, and O2JOY / OXYPET hyperbaric oxygen chamber installations for animal hospitals, wellness facilities and overseas B2B buyers.", "inLanguage": ["ko", "en"], "isPartOf": {"@type": "WebSite", "name": "SAEBO ENERGY", "url": "https://sbenergy.co.kr/"}, "about": {"@type": "Organization", "name": "SAEBO ENERGY Co., Ltd.", "url": "https://sbenergy.co.kr/"}, "publisher": {"@type": "Organization", "name": "SAEBO ENERGY Co., Ltd.", "url": "https://sbenergy.co.kr/"}}]}</script>
 <meta property="og:url" content="https://sbenergy.co.kr/cases.html">
-<meta name="description" content="세보에너지 실제 납품 사례 — 기초과학연구원 중이온가속기 RAON ²²Ne(네온-22) 공급, 충남대학교 등 국내 대학·연구기관 고순도 특수가스(UHP 5N CO₂·N₂·H₂)와 레귤레이터·피팅 원스톱 공급, 오투조이·옥시펫 고압산소챔버 동물병원·웰니스 시설 납품과 해외 B2B 대응.">
+<meta name="description" content="세보에너지 실제 납품 사례 — 기초과학연구원 중이온가속기 RAON ²²Ne(네온-22) 공급, 충남대학교 등 국내 대학·연구기관 고순도 특수가스(UHP 5N CO₂·N₂·H₂)와 레귤레이터·피팅 원스톱 공급, 오투조이·옥시펫 고압산소챔버 동물병원·웰니스 시설 납품과 해외 B2B 대응." data-en-content="SAEBO ENERGY case studies — Neon-22 (22Ne) stable isotope supply to the RAON heavy ion accelerator, high-purity specialty gases (UHP 5N CO2, N2, H2) and gas control equipment to Chungnam National University and Korean research institutes, and O2JOY / OXYPET hyperbaric oxygen chamber installations for animal hospitals, wellness facilities and overseas B2B buyers.">
 <meta name="theme-color" content="#0B192C">
 <meta property="og:title" content="Case Studies — RAON ²²Ne · University Gas Supply · O2JOY &amp; OXYPET | SAEBO ENERGY">
 <meta property="og:description" content="Three deliveries we actually completed: Neon-22 for the RAON heavy ion accelerator, high-purity gases and gas control equipment for Chungnam National University and other institutes, and O2JOY / OXYPET chambers for animal hospitals, wellness facilities and overseas B2B buyers.">
@@ -476,6 +479,29 @@
   var koLabel = new Map();
   lbNodes.forEach(function (el) { koLabel.set(el, el.getAttribute('aria-label')); });
 
+  /* SEO: language-specific meta description and self-referencing canonical for ?lang=en */
+  var metaNodes = Array.prototype.slice.call(document.querySelectorAll('[data-en-content]'));
+  var koContent = new Map();
+  metaNodes.forEach(function (el) { koContent.set(el, el.getAttribute('content')); });
+  var canonicalEl = document.querySelector('link[rel="canonical"]');
+  var ogUrlEl = document.querySelector('meta[property="og:url"]');
+  var baseUrl = canonicalEl ? canonicalEl.getAttribute('href') : '';
+  var ogLocaleEl = document.querySelector('meta[property="og:locale"]');
+  var ogLocaleAltEl = document.querySelector('meta[property="og:locale:alternate"]');
+
+  function applySeoLang(en) {
+    metaNodes.forEach(function (el) {
+      el.setAttribute('content', en ? el.getAttribute('data-en-content') : koContent.get(el));
+    });
+    if (baseUrl) {
+      var u = en ? baseUrl + (baseUrl.indexOf('?') === -1 ? '?' : '&') + 'lang=en' : baseUrl;
+      if (canonicalEl) canonicalEl.setAttribute('href', u);
+      if (ogUrlEl) ogUrlEl.setAttribute('content', u);
+    }
+    if (ogLocaleEl) ogLocaleEl.setAttribute('content', en ? 'en_US' : 'ko_KR');
+    if (ogLocaleAltEl) ogLocaleAltEl.setAttribute('content', en ? 'ko_KR' : 'en_US');
+  }
+
   function setLang(lang) {
     var en = lang === 'en';
     document.documentElement.lang = lang;
@@ -489,6 +515,7 @@
     });
     phNodes.forEach(function (el) { el.setAttribute('placeholder', en ? el.getAttribute('data-en-ph') : koPh.get(el)); });
     lbNodes.forEach(function (el) { el.setAttribute('aria-label', en ? el.getAttribute('data-en-label') : koLabel.get(el)); });
+    applySeoLang(en);
     document.title = en ? EN_TITLE : KO_TITLE;
     document.querySelectorAll('.lang__btn').forEach(function (b) {
       var on = b.getAttribute('data-lang') === lang;
