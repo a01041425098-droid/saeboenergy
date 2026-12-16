@@ -10,6 +10,23 @@
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
 
+## v10 변경 (2026-12-17) — 새 공식 로고 적용
+
+대표님이 확정한 새 세보에너지 공식 로고(날렵한 리본 변형 SE 심볼 + `세보에너지 / SAEBO ENERGY`)를 사이트 전체에 적용했습니다.
+
+| 파일 | 변경 내용 |
+|---|---|
+| `assets/logo-saebo-horizontal-reverse.png` (신규) | 어두운 헤더·푸터용 공식 로고 반전(리버스) 버전 — 투명 배경, 심볼은 시안 그라데이션 유지·네이비 부분과 워드마크는 화이트 틴트(688×160) |
+| `assets/logo-saebo-horizontal.png` (신규) | 밝은 배경용 공식 컬러 로고(투명 배경, 688×160) |
+| `assets/logo-saebo-symbol-512.png` · `favicon-32/16/192.png` · `apple-touch-icon.png` · `favicon.ico` (신규) | 새 심볼 기반 파비콘 세트(흰 라운드 타일) |
+| 전체 7개 페이지 헤더·푸터 | 인라인 SVG 마크 + `SAEBO ENERGY` 텍스트 → 공식 로고 이미지(`.logo__img`, 데스크톱 40px·모바일 34px·푸터 44/38px)로 교체 |
+| `index.html`·`assets/pages.css` | `.logo__mark/.logo__txt/.logo__name/.logo__sub` 스타일 정리 → `.logo__img` 추가 |
+| 전체 페이지 `<head>` | 기존 인라인 SVG 파비콘 → 새 파비콘 세트 링크 |
+| `assets/og-saebo.png` | 상단 로고 영역을 새 공식 로고(반전 버전)로 교체(1200×630 유지) |
+| `index.html` JSON-LD | Organization `logo` → `https://sbenergy.co.kr/assets/logo-saebo-symbol-512.png` (`image`는 OG 이미지 유지) |
+
+- 검증: 헤드리스 Chromium으로 7개 페이지 × 국문(1440) + `index.html` × 8개 언어 × 6개 해상도(1440·1366·1280·1261·1024·390)에서 로고 표시·가로 넘침 0·내비 겹침 0 확인.
+
 ## v9 변경 (2026-12-16) — 8개 언어(한·영·중·베·서·일·우즈벡·러) 확장 + 다국어 SEO
 
 핵심 4개 페이지(`index.html`, `partners.html`, `downloads.html`, `cases.html`)를 기존 KO/EN에 더해 중국어 간체(`zh`), 베트남어(`vi`), 스페인어(`es`), 일본어(`ja`), 우즈벡어(`uz`), 러시아어(`ru`)까지 **8개 언어**로 지원합니다. (2026-12-16 대표님 추가 지시로 동유럽·CIS 공략을 위한 러시아어 포함)
@@ -135,6 +152,8 @@
 - `cases.html` — 실제 납품 사례 3건 (v3)
 - `warranty.html` — A/S·품질보증·부품공급 기준 (v3)
 - `assets/pages.css` — 서브페이지 공통 스타일 (index.html만 인라인 CSS)
+- `assets/logo-saebo-horizontal.png`(밝은 배경용 공식 로고) · `assets/logo-saebo-horizontal-reverse.png`(어두운 헤더·푸터용) · `assets/logo-saebo-symbol-512.png` · `assets/favicon-*.png` · `apple-touch-icon.png` · `favicon.ico` (v10)
+- `assets/og-saebo.png` — 1200×630 OG 이미지 (v10에서 새 로고로 갱신)
 - `assets/i18n.js` — 8개 언어 공통 엔진 (v9)
 - `assets/i18n/` — 페이지·언어별 번역 사전 JSON 24개 (`{page}.{lang}.json`, v9)
 - 미리보기(v1.1): `downloads/saebo-web-pc2-updated.png`(02 카드 KO), `saebo-web-pc2-updated-en.png`(02 카드 EN), `saebo-web-mobile2-updated.png`(02 카드 모바일).

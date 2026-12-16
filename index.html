@@ -36,7 +36,11 @@
 <meta property="og:site_name" content="㈜세보에너지 SAEBO ENERGY">
 <meta name="description" content="㈜세보에너지(SAEBO ENERGY Co., Ltd.) — 1997년부터 특수가스·안정동위원소·가스 제어장비, 고압산소챔버(O2JOY 1.0–1.3 ATA·OXYPET), 연구·이화학 장비(ATMOVEX), 중고 의료기기 수출까지. 대전 본사·공장." data-en-content="SAEBO ENERGY Co., Ltd. (Korea, since 1997) — specialty gas &amp; stable isotope supplier, manufacturer of the O2JOY 1.0–1.3 ATA wellness oxygen capsule and OXYPET veterinary pet oxygen chamber, laboratory equipment B2B (ATMOVEX) and used medical equipment export Korea. Daejeon.">
 <meta name="theme-color" content="#0B192C">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230B192C'/%3E%3Cpath d='M20 5.5 31.6 12v16L20 34.5 8.4 28V12z' fill='none' stroke='%23C9A96A' stroke-width='1.4'/%3E%3Ccircle cx='15.6' cy='20' r='3.6' fill='none' stroke='%238FB4FF' stroke-width='1.6'/%3E%3Ccircle cx='24.4' cy='20' r='3.6' fill='none' stroke='%23C9A96A' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
 <meta property="og:title" content="SAEBO ENERGY Co., Ltd. — Specialty Gas &amp; Isotope Supplier, Hyperbaric Oxygen Chamber Korea">
 <meta property="og:description" content="Since 1997, Daejeon, Korea. Specialty gas &amp; stable isotope supplier, O2JOY 1.0–1.3 ATA wellness oxygen capsule, OXYPET veterinary pet oxygen chamber, laboratory equipment B2B (ATMOVEX) and used medical equipment export Korea.">
 <meta property="og:type" content="website">
@@ -55,7 +59,7 @@
     "세보에너지"
    ],
    "url": "https://sbenergy.co.kr/",
-   "logo": "https://sbenergy.co.kr/assets/og-saebo.png",
+   "logo": "https://sbenergy.co.kr/assets/logo-saebo-symbol-512.png",
    "image": "https://sbenergy.co.kr/assets/og-saebo.png",
    "foundingDate": "1997",
    "legalName": "주식회사 세보에너지",
@@ -395,18 +399,14 @@ img,svg{display:block;max-width:100%}
 .skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--navy);padding:10px 16px;z-index:100}
 .skip:focus{left:16px;top:16px}
 /* keep English words whole — body uses overflow-wrap:anywhere */
-.nav a,.lang__btn,.btn,.logo__name,.logo__sub,.rec__tag{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.nav a,.lang__btn,.btn,.rec__tag{white-space:nowrap;overflow-wrap:normal;word-break:normal}
 
 /* ============ HEADER ============ */
 .hdr{position:fixed;top:0;left:0;right:0;z-index:60;transition:background .35s,box-shadow .35s,border-color .35s;border-bottom:1px solid rgba(255,255,255,.08)}
 .hdr.is-solid{background:rgba(9,21,38,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom-color:rgba(255,255,255,.1);box-shadow:0 10px 30px rgba(4,10,20,.28)}
 .hdr__inner{display:flex;align-items:center;gap:30px;height:78px}
 .logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff;flex:0 0 auto}
-.logo__mark{width:34px;height:34px;flex:0 0 auto}
-.logo__txt{display:flex;flex-direction:column;line-height:1.05}
-.logo__name{font-family:var(--font-display);font-weight:800;font-size:1.02rem;letter-spacing:.15em;display:flex;gap:.42em;align-items:baseline}
-.logo__name em{font-style:normal;font-weight:300;letter-spacing:.2em;color:rgba(255,255,255,.8)}
-.logo__sub{font-size:.56rem;letter-spacing:.26em;color:rgba(201,169,106,.95);font-weight:600;margin-top:4px;text-transform:uppercase}
+.logo__img{display:block;height:40px;width:auto;flex:0 0 auto}
 .nav{margin-left:auto;display:flex;align-items:center;gap:clamp(16px,1.5vw,26px)}
 .nav a{position:relative;color:rgba(238,244,252,.82);text-decoration:none;font-size:.92rem;font-weight:500;padding:6px 0;letter-spacing:.01em}
 .nav a::after{content:'';position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--gold);transition:right .3s}
@@ -649,6 +649,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
 .ftr{background:#07121F;color:#93A4B9;padding:66px 0 28px;font-size:.9rem}
 .ftr__grid{display:grid;grid-template-columns:1.5fr .75fr .75fr 1.1fr;gap:44px}
 .ftr__brand .logo{margin-bottom:18px}
+.ftr .logo__img{height:44px}
 .ftr__tag{font-size:.84rem;line-height:1.7;color:#7E90A6;max-width:24em}
 .ftr h5{font-family:var(--font-display);color:#fff;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;margin:0 0 16px;font-weight:700}
 .ftr ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
@@ -713,8 +714,8 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
   .shead{margin-bottom:40px}
   .hero__meta{gap:16px 22px}
   .hero__meta li{min-width:44%}
-  .logo__name{font-size:.94rem}
-  .logo__sub{font-size:.5rem;letter-spacing:.2em}
+  .logo__img{height:34px}
+  .ftr .logo__img{height:38px}
   .cform{padding:26px 22px}
   .fgrid{grid-template-columns:1fr}
   .ftr__grid{grid-template-columns:1fr}
@@ -767,20 +768,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
 <header class="hdr" id="hdr">
   <div class="container hdr__inner">
     <a class="logo" href="#top" aria-label="SAEBO ENERGY 홈" data-en-label="SAEBO ENERGY home">
-      <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
-        <defs>
-          <linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#8FB4FF"/><stop offset="1" stop-color="#C9A96A"/>
-          </linearGradient>
-        </defs>
-        <path d="M20 2.6 34.6 11v18L20 37.4 5.4 29V11z" fill="none" stroke="url(#lgA)" stroke-width="1.4" opacity=".9"/>
-        <circle cx="15" cy="20" r="4.3" fill="none" stroke="#8FB4FF" stroke-width="1.7"/>
-        <circle cx="25" cy="20" r="4.3" fill="none" stroke="#C9A96A" stroke-width="1.7"/>
-      </svg>
-      <span class="logo__txt">
-        <span class="logo__name">SAEBO<em>ENERGY</em></span>
-        <span class="logo__sub">Co., Ltd. · Since 1997</span>
-      </span>
+      <img class="logo__img" src="assets/logo-saebo-horizontal-reverse.png" alt="세보에너지 SAEBO ENERGY" width="172" height="40" decoding="async">
     </a>
 
     <nav class="nav" aria-label="주요 메뉴" data-en-label="Main menu">
@@ -1415,15 +1403,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
     <div class="ftr__grid">
       <div class="ftr__brand">
         <a class="logo" href="#top" aria-label="SAEBO ENERGY">
-          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
-            <path d="M20 2.6 34.6 11v18L20 37.4 5.4 29V11z" fill="none" stroke="url(#lgA)" stroke-width="1.4" opacity=".85"/>
-            <circle cx="15" cy="20" r="4.3" fill="none" stroke="#8FB4FF" stroke-width="1.7"/>
-            <circle cx="25" cy="20" r="4.3" fill="none" stroke="#C9A96A" stroke-width="1.7"/>
-          </svg>
-          <span class="logo__txt">
-            <span class="logo__name">SAEBO<em>ENERGY</em></span>
-            <span class="logo__sub">Co., Ltd. · Since 1997</span>
-          </span>
+          <img class="logo__img" src="assets/logo-saebo-horizontal-reverse.png" alt="세보에너지 SAEBO ENERGY" width="172" height="40" decoding="async">
         </a>
         <p class="ftr__tag" data-en="Specialty gases · Stable isotopes · Hyperbaric oxygen chambers · Laboratory equipment · Used medical equipment export. Daejeon, Republic of Korea.">
           특수가스 · 동위원소 · 고압산소챔버 · 연구장비 · 의료기기 수출.
