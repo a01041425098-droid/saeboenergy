@@ -10,6 +10,23 @@
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
 
+## v11 변경 (2026-12-18) — 다국어 8개 → **한국어·영어 2개**로 축소
+
+대표님 지시로 언어 지원을 한국어(기본)·영어 2개로 줄였습니다. 로고·문의 폼(`a01041425098@gmail.com`)·레이아웃·문구·SEO 제목/설명은 그대로이고, **언어 선택지와 그에 딸린 번역 데이터만** 정리했습니다.
+
+| 파일 | 변경 내용 |
+|---|---|
+| `assets/i18n.js` | `LANGS` 8개 → `ko`·`en` 2개, JS 동적 문구(`UI`)·공통 문자열(`COMMON`)도 한·영만 유지. 쓰이지 않게 된 사전 로더(`loadDict`)·`dict`/`pending`·`api.dict` 제거. 남아 있는 `?lang=zh` 링크나 예전 `localStorage` 값은 오류 없이 **한국어로 폴백** |
+| `index.html`·`cases.html`·`downloads.html`·`partners.html` 헤더 | 언어 드롭다운에서 中文·Tiếng Việt·Español·日本語·Oʻzbek·Русский 6개 버튼 삭제 → `한국어`·`English` 2개 |
+| 위 4개 페이지 `<head>` | `hreflang` 8개 → `ko`·`en`·`x-default`만 유지, `og:locale:alternate` 7개 → `en_US` 1개, `#i18n-meta` JSON의 `titles`·`descriptions` 8개 → 한·영만 |
+| `assets/i18n/{page}.{lang}.json` (24개) | 6개 언어 사전 전부 삭제(`assets/i18n/` 폴더 제거) — 영어는 원래부터 HTML의 `data-en` 속성에서 직접 나오므로 영어 사전 파일은 없습니다 |
+| `sitemap.xml` | 4개 핵심 페이지의 `xhtml:link hreflang`에서 6개 언어 제거(ko·en·x-default 유지), 변경 페이지 `lastmod 2026-12-18` |
+| `llms.txt` | "Languages (8)" → "Languages (2)", 안내 예시 `?lang=ru` → `?lang=en`, 갱신일 2026-12-18 |
+
+- 보조 3개 페이지(`warranty.html`, `roi.html`, `privacy.html`)는 원래부터 `KO`·`EN` 2버튼이라 **변경 없음**.
+- 문구를 고칠 때: 한국어는 HTML 본문, 영어는 같은 태그의 `data-en`(또는 `data-en-ph`·`data-en-label`·`data-en-content`)을 고치면 됩니다. 번역 사전 JSON은 더 이상 없습니다.
+- 언어를 다시 늘리려면: `assets/i18n.js`의 `LANGS`·`UI`에 언어를 추가하고, 각 페이지 드롭다운에 `data-lang` 버튼을 넣은 뒤 `data-en` 원문을 키로 하는 `assets/i18n/{page}.{lang}.json`을 다시 만들면 됩니다(v9 방식).
+
 ## v10 변경 (2026-12-17) — 새 공식 로고 적용
 
 대표님이 확정한 새 세보에너지 공식 로고(날렵한 리본 변형 SE 심볼 + `세보에너지 / SAEBO ENERGY`)를 사이트 전체에 적용했습니다.
