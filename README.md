@@ -16,7 +16,7 @@
 
 | 파일 | 변경 내용 |
 |---|---|
-| `assets/i18n.js` | `LANGS` 8개 → `ko`·`en` 2개, JS 동적 문구(`UI`)·공통 문자열(`COMMON`)도 한·영만 유지. 쓰이지 않게 된 사전 로더(`loadDict`)·`dict`/`pending`·`api.dict` 제거. 남아 있는 `?lang=zh` 링크나 예전 `localStorage` 값은 오류 없이 **한국어로 폴백** |
+| `assets/i18n.js` | `LANGS` 8개 → `ko`·`en` 2개, JS 동적 문구(`UI`)·공통 문자열(`COMMON`)도 한·영만 유지. 쓰이지 않게 된 사전 로더(`loadDict`)·`dict`/`pending`·`api.dict` 제거. 남아 있는 `?lang=zh` 링크나 예전 `localStorage` 값은 오류 없이 **저장된 언어(없으면 한국어)로 폴백** |
 | `index.html`·`cases.html`·`downloads.html`·`partners.html` 헤더 | 언어 드롭다운에서 中文·Tiếng Việt·Español·日本語·Oʻzbek·Русский 6개 버튼 삭제 → `한국어`·`English` 2개 |
 | 위 4개 페이지 `<head>` | `hreflang` 8개 → `ko`·`en`·`x-default`만 유지, `og:locale:alternate` 7개 → `en_US` 1개, `#i18n-meta` JSON의 `titles`·`descriptions` 8개 → 한·영만 |
 | `assets/i18n/{page}.{lang}.json` (24개) | 6개 언어 사전 전부 삭제(`assets/i18n/` 폴더 제거) — 영어는 원래부터 HTML의 `data-en` 속성에서 직접 나오므로 영어 사전 파일은 없습니다 |

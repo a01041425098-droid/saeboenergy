@@ -3,7 +3,7 @@
  * - Korean copy lives in the HTML itself.
  * - English copy lives in the existing data-en / data-en-ph / data-en-label / data-en-content attributes.
  * - The zh / vi / es / ja / uz / ru dictionaries were removed on 2026-12-18; an old ?lang=zh link
- *   falls back to Korean instead of erroring.
+ *   is ignored and the saved language (Korean when none is saved) is shown instead of erroring.
  * - ?lang=xx is honoured on load; selecting a language updates the URL, <html lang>, <title>,
  *   meta description, og:*, twitter:* and the self-referencing canonical / og:url.
  */
@@ -239,7 +239,7 @@
     try { qsLang = new URLSearchParams(window.location.search).get('lang'); } catch (e) {}
     var saved = null;
     try { saved = localStorage.getItem('saebo-lang'); } catch (e) {}
-    /* a saved or linked language that no longer exists (?lang=zh, old localStorage) falls back to Korean */
+    /* a saved or linked language that no longer exists (?lang=zh, old localStorage) is ignored: saved language, else Korean */
     var initial = (qsLang && BY[qsLang]) ? qsLang : ((saved && BY[saved]) ? saved : 'ko');
     currentLang = initial;
     apply(initial);
