@@ -10,6 +10,21 @@
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
 
+## v15 변경 (2026-12-18) — 오투조이 안내서 영문판 추가 · 산소농도 수치 통일 · SEO/크롤링 루트 최적화
+
+대표님 지시로 (1) 완성된 **오투조이 시리즈 안내서 영문판**을 자료실에 올리고, (2) 사이트·제안서에 남아 있던 옛 산소농도 표기 `21~55%`를 오늘 확정한 **산소발생기 21~45% 내외 · 산소실린더 21~70% 내외**로 통일하고, (3) 7개 페이지의 검색어(제목·설명·키워드·구조화 데이터)와 `sitemap.xml`·`llms.txt`를 손봤습니다.
+
+| 파일 | 변경 내용 |
+|---|---|
+| `assets/spec-sheets/SAEBO-O2JOY-Series-Guide-EN-2026.pdf` (신규, 2.8 MB) | `downloads/오투조이-시리즈-안내서-2026-12-18/SAEBO-O2JOY-Series-Official-Guide-2026-12-18.pdf` 원본 그대로(문서번호 SBE-OJ-G1-20261218-EN, 8쪽, 영문판) |
+| `assets/spec-sheets/SAEBO-Vet-Clinic-Proposal-OXYPET-Endoscopy-2026-KO.pdf` (교체, 3.7 MB, 16쪽) | `build_vet_hospital_proposal.py` 5쪽(제품 정의·강조박스·사양표)·7쪽(압력·농도 각주)의 `21~55%`를 `산소발생기 21~45% 내외 · 산소실린더 21~70% 내외`로 수정해 재빌드 |
+| `downloads.html` | 오투조이 시리즈 안내서 **영문판 카드 신설**(한·영 문구·2.8 MB·한/영 다운로드 링크), 섹션·히어로 문구 '네 가지→다섯 가지', 스펙시트 칩 `21–55 % O₂` → `21–45 % · 21–70 % O₂`(O2JOY·OXYPET 2곳), 제목·설명·og·twitter·`#i18n-meta`·JSON-LD ItemList(11종, 7번 설명 포함)·`meta keywords` 갱신 |
+| `cases.html` | 반려동물·웰니스 사례의 `21–55%` 본문(한·영)과 사실 칩을 `발생기 21–45% / 실린더 21–70%`로 수정. 제목·설명·JSON-LD에 오투조이·옥시펫·가압 휴식 캡슐·반려동물 산소챔버 반영, `meta keywords` 추가 |
+| `index.html` | 제목·설명에 가스킹·오투조이·옥시펫 반영, `meta keywords` 추가, **자주 묻는 질문(FAQ, 7문답) 섹션 신설 + FAQPage JSON-LD**, Product(O2JOY·OXYPET)에 산소 농도·가압 휴식 캡슐 alternateName 추가, Organization keywords·Service alternateName 보강 |
+| `partners.html` · `warranty.html` · `roi.html` · `privacy.html` | 제목·설명에 오투조이 O2JOY·옥시펫 OXYPET·특수가스 등 핵심 검색어 보강, 전 페이지 `meta keywords` 추가 |
+| `sitemap.xml` | 전 페이지 `lastmod 2026-12-18`(warranty·roi·privacy 포함), 공개 PDF 11종(신규 영문판 포함) URL 추가 |
+| `llms.txt` | 영문판 안내서·한국어판 산소농도 수치 반영, 문서 5종·영문판 설명 갱신, 명칭·검색어 별칭 줄 추가 |
+
 ## v14 변경 (2026-12-18) — 2020년 사례 표기를 '데모(시범) 설치'로 법적 안전화
 
 대표님 지시(2020년은 전파법 KC 적합등록 2026-12-11 이전이므로 '판매·도입'으로 읽히면 적합등록 전 판매로 문제될 수 있음)에 따라, 제안서 8쪽·목차의 2020년 사례 표기를 **`2020년 데모(시범) 장비 설치`·`시범 운영처`(익명)·`설치 연도 · 데모 장비`·`2020 · 시범 운영 당시`**로 바꾸고, 각주에 "본 사례는 2020년 무상 데모(시범 테스트) 목적으로 설치되어 장기 운영된 기록이며, 정식 판매 제품(전파법 적합등록 완료)은 05쪽 사양을 따릅니다"를 넣었습니다.

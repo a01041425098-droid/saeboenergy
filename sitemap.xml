@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://sbenergy.co.kr/warranty.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/warranty.html"/>
@@ -48,7 +48,7 @@
   </url>
   <url>
     <loc>https://sbenergy.co.kr/roi.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/roi.html"/>
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://sbenergy.co.kr/privacy.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/privacy.html"/>
@@ -69,5 +69,71 @@
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-Series-Guide-KO-2026.pdf</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-Series-Guide-EN-2026.pdf</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Vet-Clinic-Proposal-OXYPET-Endoscopy-2026-KO.pdf</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sbenergy.co.kr/assets/spec-sheets/SAEBO-OXYPET-Owner-Guide-KO-2026.pdf</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Endoscope-Repair-Parts-Catalog-2026.pdf</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-SpecSheet-EN.pdf</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sbenergy.co.kr/assets/spec-sheets/SAEBO-OXYPET-SpecSheet-EN.pdf</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2BOT-Oxygen-Bar-SpecSheet-EN.pdf</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sbenergy.co.kr/assets/spec-sheets/SAEBO-GASKING-Specialty-Gases-EN.pdf</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Used-Medical-Equipment-Export-EN.pdf</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Company-Profile-EN.pdf</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
