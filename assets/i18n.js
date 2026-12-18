@@ -2,6 +2,8 @@
  * Languages: ko (default) · en
  * - Korean copy lives in the HTML itself.
  * - English copy lives in the existing data-en / data-en-ph / data-en-label / data-en-content attributes.
+ * - data-en-href swaps an element's href (e.g. a Korean PDF link) for its English target; the original
+ *   href (or data-ko-href when present) is restored in Korean.
  * - The zh / vi / es / ja / uz / ru dictionaries were removed on 2026-12-18; an old ?lang=zh link
  *   is ignored and the saved language (Korean when none is saved) is shown instead of erroring.
  * - ?lang=xx is honoured on load; selecting a language updates the URL, <html lang>, <title>,
@@ -63,6 +65,13 @@
     var lbNodes = Array.prototype.slice.call(document.querySelectorAll('[data-en-label]'));
     var koLabel = new Map();
     lbNodes.forEach(function (el) { koLabel.set(el, el.getAttribute('aria-label')); });
+
+    var hrefNodes = Array.prototype.slice.call(document.querySelectorAll('[data-en-href]'));
+    var koHref = new Map();
+    hrefNodes.forEach(function (el) {
+      var ko = el.getAttribute('data-ko-href');
+      koHref.set(el, ko !== null ? ko : el.getAttribute('href'));
+    });
 
     var metaNodes = Array.prototype.slice.call(document.querySelectorAll('[data-en-content]'));
     var koContent = new Map();
@@ -140,6 +149,10 @@
       });
       lbNodes.forEach(function (el) {
         el.setAttribute('aria-label', lang === 'ko' ? koLabel.get(el) : tr(el.getAttribute('data-en-label')));
+      });
+      hrefNodes.forEach(function (el) {
+        var h = lang === 'en' ? el.getAttribute('data-en-href') : koHref.get(el);
+        if (h !== null) el.setAttribute('href', h);
       });
 
       var m = metaFor(lang);

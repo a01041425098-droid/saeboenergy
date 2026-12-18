@@ -10,9 +10,15 @@
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
 
+## v18 변경 (2026-12-19) — EN 전환 시 '오투조이 제품안내서 PDF' 영문판 연결
+
+`assets/i18n.js`에 `data-en-href` 지원을 추가했습니다. 요소의 `data-ko-href`(없으면 초기 `href`)를 보존해 두고, `lang === 'en'`일 때 `data-en-href`로 `href`를 바꾸며 `lang === 'ko'`로 돌아오면 원래 `href`를 복원합니다. 기존 `data-en`·`data-en-ph`·`data-en-label`·`data-en-content` 동작은 그대로입니다.
+
+`index.html` 02번 카드의 `오투조이 제품안내서 PDF`(`data-en="O2JOY Guide PDF"`) 링크에 `data-en-href="assets/spec-sheets/SAEBO-O2JOY-Series-Guide-EN-2026.pdf"`를 추가해, 오른쪽 위 KO/EN을 EN으로 전환하면 영문판 안내서가 열립니다.
+
 ## v17 변경 (2026-12-19) — 메인 O2JOY·OXYPET 카드에 '오투조이 제품안내서 PDF' 버튼 추가
 
-`index.html` 02번 카드의 `.card__links`에서 `오투조이 공식 몰`과 `옥시펫 카탈로그 PDF` 사이에 `오투조이 제품안내서 PDF` 버튼(`card__pill card__pill--pdf`, `data-en="O2JOY Guide PDF"`)을 추가했습니다. 링크는 `assets/spec-sheets/SAEBO-O2JOY-Series-Guide-KO-2026.pdf`(한국어판, 새 창)이며 영문판(`-EN-2026.pdf`)은 기존대로 자료실에 있습니다. `i18n.js`는 href를 바꾸지 않으므로 영문 모드에서도 한국어판이 열립니다.
+`index.html` 02번 카드의 `.card__links`에서 `오투조이 공식 몰`과 `옥시펫 카탈로그 PDF` 사이에 `오투조이 제품안내서 PDF` 버튼(`card__pill card__pill--pdf`, `data-en="O2JOY Guide PDF"`)을 추가했습니다. 링크는 `assets/spec-sheets/SAEBO-O2JOY-Series-Guide-KO-2026.pdf`(한국어판, 새 창)이며 영문판(`-EN-2026.pdf`)은 기존대로 자료실에 있습니다. `i18n.js`는 href를 바꾸지 않으므로 영문 모드에서도 한국어판이 열립니다. (v18에서 `data-en-href` 지원을 추가해 영문 모드에서는 영문판이 열리도록 보완했습니다.)
 
 ## v16 변경 (2026-12-18) — 산소발생기 공급 농도 기준 통일 (약 70~80% · 유량 설정에 따라 변동)
 
