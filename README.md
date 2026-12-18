@@ -10,6 +10,10 @@
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
 
+## v19 변경 (2026-12-19) — 상단 메뉴 'ROI 계산기' → 'ROI(수익 계산기)' 표기 변경
+
+7개 페이지(`index.html`·`cases.html`·`downloads.html`·`partners.html`·`privacy.html`·`roi.html`·`warranty.html`)의 데스크톱 상단 내비게이션(`.nav`)과 모바일 드로어(`.mnav`)에 있는 `ROI 계산기` 한국어 라벨을 `ROI(수익 계산기)`로 바꿨습니다. 영문 표기(`data-en="ROI"`)는 그대로입니다. 푸터 메뉴·본문 문구·페이지 제목(`도입 ROI 계산기`)은 기존대로 두었습니다. 1280px 기준 메뉴 한 줄 유지(ROI 항목 폭 111px, 메뉴와 로고 사이 여유 291px) 확인.
+
 ## v18 변경 (2026-12-19) — EN 전환 시 '오투조이 제품안내서 PDF' 영문판 연결
 
 `assets/i18n.js`에 `data-en-href` 지원을 추가했습니다. 요소의 `data-ko-href`(없으면 초기 `href`)를 보존해 두고, `lang === 'en'`일 때 `data-en-href`로 `href`를 바꾸며 `lang === 'ko'`로 돌아오면 원래 `href`를 복원합니다. 기존 `data-en`·`data-en-ph`·`data-en-label`·`data-en-content` 동작은 그대로입니다.
