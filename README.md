@@ -10,6 +10,13 @@
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
 
+## v20 변경 (2026-12-19) — 04 글로벌 무역 카드 소개글·제목·칩 개편, 03 ATMOVEX 카드 정식 오픈 반영
+
+메인 `#business` 사업부문 카드 두 장을 대표님 지시에 맞춰 손봤습니다.
+
+- **04 GLOBAL MEDICAL TRADE**: 소개글(`<p>`)을 "내시경 등 의료기기와 특수가스·케미컬 같은 위험물까지, 품질 검수와 통관·위험물 서류를 바탕으로 수출입을 진행합니다. 고객이 원하는 제품을 원하는 곳까지 연결해 드리는 글로벌 무역 에이전트입니다."로 다시 쓰고, `data-en`도 같은 취지의 영문으로 교체했습니다. 제목 `글로벌 의료기기 무역` → `글로벌 의료기기 · 위험물 무역`(EN `Global Medical &amp; Regulated Trade`), 칩은 `품질 검수` / `위험물·통관 서류` / `수출입 에이전트`(EN `Quality inspection` / `DG &amp; customs docs` / `Trade agent`).
+- **03 ATMOVEX**: 정식 오픈한 `https://atmovex.co.kr/`에 맞춰 `Launching Soon` 배지와 `사전 문의`(Join the waitlist) 링크를 01 GASKING 카드와 같은 형식으로 교체 — 왼쪽 `atmovex.co.kr ↗` 공식 몰 링크(새 창), 오른쪽 `B2B 전용몰`(EN `B2B Mall`) 노트.
+
 ## v19 변경 (2026-12-19) — 상단 메뉴 'ROI 계산기' → 'ROI(수익 계산기)' 표기 변경
 
 7개 페이지(`index.html`·`cases.html`·`downloads.html`·`partners.html`·`privacy.html`·`roi.html`·`warranty.html`)의 데스크톱 상단 내비게이션(`.nav`)과 모바일 드로어(`.mnav`)에 있는 `ROI 계산기` 한국어 라벨을 `ROI(수익 계산기)`로 바꿨습니다. 영문 표기(`data-en="ROI"`)는 그대로입니다. 푸터 메뉴·본문 문구·페이지 제목(`도입 ROI 계산기`)은 기존대로 두었습니다. 1280px 기준 메뉴 한 줄 유지(ROI 항목 폭 111px, 메뉴와 로고 사이 여유 291px) 확인.
