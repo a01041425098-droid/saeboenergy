@@ -11,7 +11,7 @@
 - Used medical equipment export Korea: B2B export of used and refurbished endoscopes and other medical devices, with quality inspection reports and customs documents. Export desk: Robert Kim, a01041425098@gmail.com
 - Contact: +82-42-934-2121 · a01041425098@gmail.com · English page: https://sbenergy.co.kr/?lang=en
 - Languages (2): Korean (default) and English (`en`) — add `?lang=en` to index.html, partners.html, downloads.html or cases.html (e.g. https://sbenergy.co.kr/partners.html?lang=en). Other languages are no longer offered; an old `?lang=xx` link opens the Korean page. English spec sheets (PDF) remain English only.
-- English spec sheets (PDF, no login): https://sbenergy.co.kr/downloads.html — O2JOY, OXYPET, O2BOT, GASKING specialty gases, pre-owned medical equipment export, company profile
+- Documents (PDF, no login): https://sbenergy.co.kr/downloads.html — six English spec sheets (O2JOY, OXYPET, O2BOT, GASKING specialty gases, pre-owned medical equipment export, company profile) plus the Korean veterinary clinic integrated proposal, the Korean OXYPET owner guide and the English endoscope repair-parts catalogue
 - Dealer & distributor program: https://sbenergy.co.kr/partners.html — apply via https://sbenergy.co.kr/?topic=dealer#contact
 - Quote request: https://sbenergy.co.kr/?lang=en#contact (reply within 1 business day)
 
@@ -84,13 +84,19 @@
 
 ## 영문 스펙시트 (Download Center, PDF)
 
-https://sbenergy.co.kr/downloads.html — 모든 문서는 영문(English), 로그인 불필요:
+https://sbenergy.co.kr/downloads.html — 스펙시트는 영문(English), 제안서·보호자 안내서는 한국어판, 로그인 불필요:
 - O2JOY 1.0–1.3 ATA 웰니스 산소캡슐 — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-SpecSheet-EN.pdf
 - OXYPET 1.0–1.3 ATA 반려동물용 산소 휴식 챔버 — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-OXYPET-SpecSheet-EN.pdf
 - BogleBogle O2BOT 무인 산소바(SB-OB-03S) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2BOT-Oxygen-Bar-SpecSheet-EN.pdf
 - GASKING 특수가스·안정동위원소·가스 제어장비 — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-GASKING-Specialty-Gases-EN.pdf
 - 중고 의료기기 수출(내시경 등) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Used-Medical-Equipment-Export-EN.pdf
 - 회사소개서(Company Profile, 2쪽) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Company-Profile-EN.pdf
+
+### 제안서 · 보호자 안내서 · 부품 카탈로그 (2026-12-18)
+
+- 동물병원 통합 도입 제안서 — 옥시펫 가압 휴식 챔버 + 동물용 비디오 내시경 (한국어, 15쪽, 장비 금액은 상담·서면 견적에서만 안내) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Vet-Clinic-Proposal-OXYPET-Endoscopy-2026-KO.pdf
+- 옥시펫 보호자용 제품 안내서 (한국어, 6쪽, 문서번호 SBE-OX-G1-20261218 — 사양·KC 등록 R-R-S9Z-O2JOY·설치 주의·배송·반품·A/S·도어 패킹 자가교체) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-OXYPET-Owner-Guide-KO-2026.pdf
+- 내시경 수리부품 카탈로그 2026 (영문, 8쪽, 114품목·18개 카테고리, 참고 FOB Korea 가격 USD) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Endoscope-Repair-Parts-Catalog-2026.pdf
 
 ## 배송·거래 기준 (가스킹)
 
@@ -102,9 +108,9 @@ https://sbenergy.co.kr/downloads.html — 모든 문서는 영문(English), 로�
 
 - [홈(국문)](https://sbenergy.co.kr/): 4대 사업부문 소개, 회사 연혁, 문의 폼
 - [홈(영문)](https://sbenergy.co.kr/?lang=en): English version of the same page
-- [Downloads (EN)](https://sbenergy.co.kr/downloads.html?lang=en): English spec sheets & company profile (PDF)
+- [Downloads (EN)](https://sbenergy.co.kr/downloads.html?lang=en): English spec sheets, parts catalogue (EN) and the veterinary proposal & owner guide (KO editions) — PDF
 - [납품 사례](https://sbenergy.co.kr/cases.html): 3건 — ① 2022 베트남 현장 산소챔버 설치·가동 개시, ② 국내 대학·정부출연연구소 특수가스·안정동위원소·맞춤 혼합가스·초저온 공급 구조(RAON ²²Ne, 충남대 UHP 5N CO₂·N₂·H₂·S-Air 47 L), ③ 국내 반려동물·웰니스 1.0–1.3 ATA O2JOY·OXYPET 도입·운용 모델
-- [자료실 — 영문 스펙시트 다운로드](https://sbenergy.co.kr/downloads.html): O2JOY·OXYPET·O2BOT·GASKING 특수가스·중고 의료기기 수출·회사소개서(Company Profile) 영문 PDF 6종. 로그인 없이 다운로드, `?lang=en` 영문 화면
+- [자료실 — 영문 스펙시트 다운로드](https://sbenergy.co.kr/downloads.html): O2JOY·OXYPET·O2BOT·GASKING 특수가스·중고 의료기기 수출·회사소개서(Company Profile) 영문 스펙시트 6종 + 동물병원 통합 제안서·옥시펫 보호자 안내서(한국어)·내시경 수리부품 카탈로그(영문) 3종. 로그인 없이 다운로드, `?lang=en` 영문 화면
 - [A/S·품질보증 기준](https://sbenergy.co.kr/warranty.html): 보증기간·판정·부품 공급·서류
 - [딜러·총판 프로그램](https://sbenergy.co.kr/partners.html): 글로벌 딜러·국가 총판·OEM/ODM 모집 — 권역(동남아·중동·중남미·유럽·북미·오세아니아·아프리카), 지원 자격, 제공 지원(영문 카탈로그·기술교육·초도 물량·데모기·24시간 기술 질의 응답), 신청 절차
 - [ROI 계산기](https://sbenergy.co.kr/roi.html): O2JOY·OXYPET·O2BOT 도입 수익·회수 기간 계산
