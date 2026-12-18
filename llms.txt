@@ -95,8 +95,8 @@ https://sbenergy.co.kr/downloads.html — 스펙시트는 영문(English), 오�
 
 ### 제품 안내서 · 제안서 · 보호자 안내서 · 부품 카탈로그 (2026-12-18)
 
-- 오투조이 시리즈 제품 안내서 (한국어, 8쪽, 문서번호 SBE-OJ-G1-20261218 — 5개 모델·10색, 사양, 1.0–1.3기압·산소 농도(산소발생기 21–45% 내외 · 산소실린더 21–70% 내외), 압력 안전장치, KC 등록 R-R-S9Z-O2JOY, 설치 환경, 사용 설명, 안전 수칙, 관리·소모품) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-Series-Guide-KO-2026.pdf
-- 오투조이 시리즈 제품 안내서 — 영문판 (English, 8쪽, 문서번호 SBE-OJ-G1-20261218-EN — 영문 고객용. 5개 모델·10색, 사양, 1.0–1.3 ATA·산소 농도(concentrator 21–45% · cylinder 21–70%), 압력 안전장치, KC EMC registration R-R-S9Z-O2JOY, 설치 환경, 사용 설명, 안전 수칙, 관리·소모품) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-Series-Guide-EN-2026.pdf
+- 오투조이 시리즈 제품 안내서 (한국어, 8쪽, 문서번호 SBE-OJ-G1-20261218 — 5개 모델·10색, 사양, 1.0–1.3기압·챔버 내 산소 농도(산소발생기 21–45% 내외 · 산소실린더 21–70% 내외)·발생기 공급 농도(약 70~80%, 유량 설정에 따라 변동 — 저유량 시 높고 고유량 시 낮음), 압력 안전장치, KC 등록 R-R-S9Z-O2JOY, 설치 환경, 사용 설명, 안전 수칙, 관리·소모품) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-Series-Guide-KO-2026.pdf
+- 오투조이 시리즈 제품 안내서 — 영문판 (English, 8쪽, 문서번호 SBE-OJ-G1-20261218-EN — 영문 고객용. 5개 모델·10색, 사양, 1.0–1.3 ATA·챔버 내 산소 농도(concentrator 21–45% · cylinder 21–70%)·발생기 공급 농도(약 70~80%, 유량 설정에 따라 변동 — 저유량 시 높고 고유량 시 낮음), 압력 안전장치, KC EMC registration R-R-S9Z-O2JOY, 설치 환경, 사용 설명, 안전 수칙, 관리·소모품) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-Series-Guide-EN-2026.pdf
 - 동물병원 통합 도입 제안서 — 옥시펫 가압 휴식 챔버 + 동물용 비디오 내시경 (한국어, 16쪽, 2020년 데모(시범) 장비 설치 후 6년간 운영한 애견유치원의 장기 실사용 사례 포함, 장비 금액은 상담·서면 견적에서만 안내) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Vet-Clinic-Proposal-OXYPET-Endoscopy-2026-KO.pdf
 - 옥시펫 보호자용 제품 안내서 (한국어, 6쪽, 문서번호 SBE-OX-G1-20261218 — 사양·KC 등록 R-R-S9Z-O2JOY·설치 주의·배송·반품·A/S·도어 패킹 자가교체) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-OXYPET-Owner-Guide-KO-2026.pdf
 - 내시경 수리부품 카탈로그 2026 (영문, 8쪽, 114품목·18개 카테고리, 참고 FOB Korea 가격 USD) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Endoscope-Repair-Parts-Catalog-2026.pdf

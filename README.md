@@ -10,6 +10,19 @@
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
 
+## v16 변경 (2026-12-18) — 산소발생기 공급 농도 기준 통일 (약 70~80% · 유량 설정에 따라 변동)
+
+대표님 확인 기준에 따라 **산소발생기 공급 농도**를 종전 `30% 내외`／`40% 내외` 표기에서 **`약 70~80% (유량 설정에 따라 변동 — 저유량 시 높고 고유량 시 낮음)`**로 바로잡고, **챔버 내부 농도는 `21~45% 내외`(산소실린더 21~70% 내외)**로 구분해 표기했습니다. (PSA 산소발생기는 유량을 줄일수록 공급 농도가 높고, 유량을 늘릴수록 낮아집니다.)
+
+| 파일 | 변경 내용 |
+|---|---|
+| `assets/spec-sheets/SAEBO-Vet-Clinic-Proposal-OXYPET-Endoscopy-2026-KO.pdf` (교체, 16쪽) | `build_vet_hospital_proposal.py` 5쪽(요약 항목명 '챔버 내 산소 농도', 강조박스 문구·발생기 공급 농도 설명, 사양표 '공급 산소 농도' `약 70~80% (유량에 따라 변동, 저유량 시 고농도)`)·7쪽(공급 방식 표 '공급 산소 농도'·각주 문구) 수정 후 재빌드 |
+| `assets/spec-sheets/SAEBO-O2JOY-Series-Guide-KO-2026.pdf` (교체, 8쪽) | `work/o2joy-guide/build_guide.py` 표지 라벨 `챔버 내부 산소 농도`, 3·4쪽 공급 산소 농도 `약 70~80% (유량 설정에 따라 변동 — 저유량 시 높고 고유량 시 낮음)` 및 본문·표 읽는 방법 설명 추가 |
+| `assets/spec-sheets/SAEBO-O2JOY-Series-Guide-EN-2026.pdf` (교체, 8쪽) | `work/o2joy-guide/build_guide_en.py` 표지 라벨 `Chamber O2 concentration`, 3·4쪽 `Approx. 70–80% (varies with flow)` 및 본문·박스 설명 추가 |
+| `index.html` | FAQ(한·영, 화면·JSON-LD)에 발생기 공급 농도 설명 추가, Product JSON-LD `Chamber oxygen concentration`·`Oxygen generator supply concentration` 항목 보강 |
+| `downloads.html` | 안내서 카드 설명(한·영)·칩·JSON-LD(7·10·11번)에 '챔버 내 산소 농도' 구분 및 발생기 공급 농도 `약 70~80%` 추가 |
+| `llms.txt` | 안내서 2종 설명에 챔버 내 농도·발생기 공급 농도 구분 반영 |
+
 ## v15 변경 (2026-12-18) — 오투조이 안내서 영문판 추가 · 산소농도 수치 통일 · SEO/크롤링 루트 최적화
 
 대표님 지시로 (1) 완성된 **오투조이 시리즈 안내서 영문판**을 자료실에 올리고, (2) 사이트·제안서에 남아 있던 옛 산소농도 표기 `21~55%`를 오늘 확정한 **산소발생기 21~45% 내외 · 산소실린더 21~70% 내외**로 통일하고, (3) 7개 페이지의 검색어(제목·설명·키워드·구조화 데이터)와 `sitemap.xml`·`llms.txt`를 손봤습니다.
