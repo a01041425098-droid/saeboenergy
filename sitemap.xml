@@ -47,6 +47,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/care/"/>
   </url>
   <url>
+    <loc>https://sbenergy.co.kr/gasking-guide/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/gasking-guide/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/gasking-guide/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/gasking-guide/"/>
+  </url>
+  <url>
     <loc>https://sbenergy.co.kr/warranty.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
