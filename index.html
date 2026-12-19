@@ -775,6 +775,88 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
 .consent__body a{font-size:.76rem;font-weight:700;color:#2559B8;text-decoration:underline;text-underline-offset:2px;align-self:flex-start}
 .cform.is-sent .consent{display:none}
 
+/* ============ IP PORTFOLIO (2026-12-19) ============ */
+.ipsec{background:linear-gradient(180deg,#0B192C 0%,#091624 55%,#07111E 100%);border-top:1px solid rgba(255,255,255,.08);--silver:#B4C0D0;--silver-2:#DDE5EF}
+.ipsec::before{content:'';position:absolute;inset:0;background:radial-gradient(60% 50% at 88% -8%,rgba(62,123,250,.16),transparent 70%),radial-gradient(48% 42% at 0% 108%,rgba(201,169,106,.12),transparent 70%);pointer-events:none}
+.ipsec__shead{max-width:800px;margin-bottom:44px}
+.ipstats{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr 1fr;gap:1px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.14);border-radius:16px;overflow:hidden;margin-bottom:44px}
+.ipstat{position:relative;background:#0C1B30;padding:24px 24px 22px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.ipstat--lead{background:linear-gradient(150deg,#12294A,#0C1B30 72%)}
+.ipstat--lead::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,var(--gold-light),var(--gold))}
+.ipstat__num{font-family:var(--font-display);font-size:2.3rem;font-weight:800;line-height:1;letter-spacing:-.02em;color:#fff;font-variant-numeric:tabular-nums}
+.ipstat--lead .ipstat__num{color:var(--gold-light)}
+.ipstat__num i{font-style:normal;font-size:.72rem;font-weight:600;color:var(--gold);margin-left:.35em;letter-spacing:.02em}
+.ipstat__lab{margin-top:8px;font-family:var(--font-display);font-size:.8rem;font-weight:700;letter-spacing:.04em;color:#fff}
+.ipstat__sub{font-size:.76rem;line-height:1.5;color:rgba(226,236,248,.55)}
+.ipblock__bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:0 0 18px}
+.ipblock__title{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:800;font-size:1.02rem;color:#fff;letter-spacing:.01em}
+.ipblock__title::before{content:'';width:8px;height:8px;transform:rotate(45deg);background:linear-gradient(135deg,var(--gold-light),var(--gold));flex:0 0 auto}
+.ipblock__badge{font-family:var(--font-display);font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#2A1E06;background:linear-gradient(135deg,#E4CE9E,#C9A96A);padding:.42em .82em;border-radius:999px;white-space:nowrap}
+.ipblock__note{font-size:.78rem;color:rgba(226,236,248,.52)}
+.ipgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.ipcard{position:relative;display:flex;flex-direction:column;background:#fff;color:var(--ink);border-radius:16px;padding:28px 26px 22px;box-shadow:0 26px 60px rgba(2,8,18,.32);overflow:hidden;min-width:0}
+.ipcard::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold-light),var(--gold) 36%,#9AA9BC 100%)}
+.ipcard__head{display:flex;align-items:center;gap:14px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.ipcard__no{font-family:var(--font-display);font-size:1.5rem;font-weight:800;line-height:1;color:#BFCBDA;letter-spacing:.02em;flex:0 0 auto}
+.ipcard__kicker{font-family:var(--font-display);font-size:.62rem;font-weight:700;letter-spacing:.2em;color:#B08A45;margin:0 0 3px}
+.ipcard__head h3{font-size:1.14rem;font-weight:800;letter-spacing:-.01em;color:var(--ink);margin:0}
+.ipcard__count{margin-left:auto;display:inline-flex;align-items:baseline;gap:.25em;font-family:var(--font-display);color:var(--navy);white-space:nowrap}
+.ipcard__count b{font-size:1.5rem;font-weight:800;line-height:1}
+.ipcard__count span{font-size:.72rem;font-weight:600;color:var(--muted)}
+.ipcard__sub{margin:14px 0 2px;font-size:.78rem;color:var(--muted);line-height:1.55}
+.iplist{list-style:none;margin:8px 0 0;padding:0}
+.ipitem{padding:15px 0 14px}
+.ipitem + .ipitem{border-top:1px solid var(--line)}
+.ipitem__no{display:inline-block;font-family:var(--font-display);font-size:.8rem;font-weight:700;letter-spacing:.02em;color:#7A5A20;background:#FBF5E8;border:1px solid #EFE1C2;border-radius:6px;padding:.26em .55em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ipitem__name{font-size:.98rem;font-weight:700;line-height:1.45;color:var(--ink);margin:9px 0 9px;letter-spacing:-.005em;word-break:keep-all;overflow-wrap:anywhere}
+.ipitem__meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0;font-size:.76rem;color:var(--muted)}
+.ipitem__date{white-space:nowrap;font-variant-numeric:tabular-nums}
+.ipitem__term{flex:1 1 100%;font-size:.73rem;color:#8A7752;letter-spacing:.01em}
+.iptag{display:inline-flex;align-items:center;gap:.35em;font-size:.7rem;font-weight:700;border-radius:999px;padding:.3em .68em;line-height:1.25}
+.iptag--co{background:#F1F4F9;color:#3F5673;border:1px solid #E1E8F2}
+.iptag--own{background:var(--navy);color:var(--gold-light);border:1px solid var(--navy)}
+.ipitem--own{position:relative;margin:2px 0 0;padding:14px 14px 14px 16px;background:#FBF8F1;border:1px solid #EFE3C8;border-left:3px solid var(--gold);border-radius:0 10px 10px 0}
+.ipitem--own .ipitem__no{background:var(--navy);color:var(--gold-light);border-color:var(--navy)}
+.ipitem--own + .ipitem{border-top:0}
+.ipcard__more{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border-radius:10px;background:linear-gradient(135deg,#0E2140,#1B3557);color:#fff;text-decoration:none;font-family:var(--font-display);font-size:.82rem;font-weight:700;letter-spacing:.01em;transition:transform .25s,box-shadow .25s}
+.ipcard__more:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(11,25,44,.22)}
+.ipcard__more b{color:var(--gold-light);font-size:1rem;line-height:1}
+.ippend{margin-top:28px;padding:24px 26px 26px;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.018))}
+.ippend .ipblock__title::before{background:linear-gradient(135deg,#E8EDF4,#9FB0C4)}
+.ipblock__badge--pending{background:transparent;color:#DCE5F0;border:1px solid rgba(255,255,255,.36)}
+.ipgrid--pending{margin-top:0}
+.ippcard{position:relative;min-width:0;padding:20px 22px 18px;border:1px solid rgba(255,255,255,.15);border-radius:14px;background:rgba(8,20,36,.72);display:flex;flex-direction:column}
+.ippcard__top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.ippcard__status{display:inline-flex;align-items:center;gap:.45em;font-family:var(--font-display);font-size:.64rem;font-weight:700;letter-spacing:.1em;color:#DCE5F0;border:1px solid rgba(196,210,226,.45);border-radius:999px;padding:.36em .72em;white-space:nowrap}
+.ippcard__status::before{content:'';width:6px;height:6px;border-radius:50%;background:#B4C0D0;box-shadow:0 0 0 3px rgba(180,192,208,.16)}
+.ippcard__kind{font-family:var(--font-display);font-size:.62rem;letter-spacing:.16em;color:rgba(201,169,106,.9);font-weight:700}
+.ippcard__name{font-size:1.06rem;font-weight:700;color:#fff;margin:0 0 4px;letter-spacing:-.005em;line-height:1.4}
+.ippcard__sub{font-size:.78rem;color:rgba(226,236,248,.6);margin:0 0 14px}
+.ippcard__meta{display:grid;gap:7px;margin:auto 0 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.1);font-size:.78rem}
+.ippcard__meta div{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.ippcard__meta dt{color:rgba(226,236,248,.48);letter-spacing:.02em;flex:0 0 auto}
+.ippcard__meta dd{margin:0;color:#EDF3FA;font-weight:600;font-variant-numeric:tabular-nums;text-align:right;overflow-wrap:anywhere}
+.ipfoot{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;margin:22px 2px 0;font-size:.78rem;color:rgba(226,236,248,.48);line-height:1.6}
+.ipfoot a{color:var(--gold-light);text-decoration:none;border-bottom:1px solid rgba(228,206,158,.4);font-weight:600;white-space:nowrap}
+.ipfoot a:hover{color:#fff;border-bottom-color:#fff}
+@media (max-width:1080px){
+  .ipgrid{grid-template-columns:minmax(0,1fr);gap:16px}
+  .ipstats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ipstat--lead{grid-column:1/-1}
+}
+@media (max-width:760px){
+  .ipsec__shead{margin-bottom:34px}
+  .ipcard{padding:24px 20px 18px}
+  .ippend{padding:20px 18px 20px}
+  .ipstat{padding:20px 18px}
+  .ipcard__more{padding:13px 14px}
+}
+@media (max-width:420px){
+  .ipstat{padding:18px 16px}
+  .ipstat__num{font-size:1.9rem}
+  .ipitem--own{padding:13px 12px 13px 13px}
+}
+
 /* ============ RESPONSIVE ============ */
 @media (max-width:1080px){
   .hero__inner{grid-template-columns:1fr;gap:24px;padding:74px 0 66px}
@@ -883,6 +965,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
       <a href="partners.html" data-en="Dealers">딜러·총판</a>
       <a href="roi.html" data-en="ROI">ROI(수익 계산기)</a>
       <a href="#company" data-en="Company">회사소개</a>
+      <a href="#ip" data-en="IP Portfolio">지식재산권</a>
       <a href="#contact" data-en="Contact">문의</a>
     </nav>
 
@@ -911,6 +994,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
       <a href="partners.html" data-en="Dealers">딜러·총판</a>
       <a href="roi.html" data-en="ROI">ROI(수익 계산기)</a>
       <a href="#company" data-en="Company">회사소개</a>
+      <a href="#ip" data-en="IP Portfolio">지식재산권</a>
       <a href="#contact" data-en="Contact &amp; inquiry">문의</a>
       <div class="mnav__meta">T +82-42-934-2121 · a01041425098@gmail.com</div>
     </div>
@@ -1368,6 +1452,217 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
   </div>
 </section>
 
+<!-- ============ IP PORTFOLIO ============ -->
+<section class="sec sec--dark ipsec" id="ip">
+  <div class="container">
+    <div class="shead ipsec__shead">
+      <p class="eyebrow"><span class="eyebrow__line"></span>INTELLECTUAL PROPERTY · PORTFOLIO</p>
+      <h2 data-en="Intellectual Property Portfolio">지식재산권 포트폴리오</h2>
+      <p data-en="Registered patents, designs and trademarks held by SAEBO ENERGY Co., Ltd. and CEO Kim Dae-hyeon, and the trademark applications now under examination. Only rights confirmed on KIPRIS, the Korean Intellectual Property Rights Information Service, are listed.">세보에너지와 김대현 대표 명의로 등록을 마친 특허·디자인·상표, 그리고 현재 출원·심사 중인 상표입니다. KIPRIS 키프리스에서 확인되는 권리만 그대로 적었습니다.</p>
+    </div>
+
+    <div class="ipstats">
+      <div class="ipstat ipstat--lead">
+        <span class="ipstat__num">8<i data-en="rights">건</i></span>
+        <span class="ipstat__lab" data-en="Registered">등록 완료</span>
+        <span class="ipstat__sub" data-en="Patents · designs · trademarks">특허 · 디자인 · 상표</span>
+      </div>
+      <div class="ipstat">
+        <span class="ipstat__num">4<i data-en="patents">건</i></span>
+        <span class="ipstat__lab" data-en="Registered patents">등록 특허</span>
+        <span class="ipstat__sub" data-en="3 held by the company · 1 by the CEO">회사 명의 3 · 대표 개인 1</span>
+      </div>
+      <div class="ipstat">
+        <span class="ipstat__num">3<i data-en="designs">건</i></span>
+        <span class="ipstat__lab" data-en="Registered designs">등록 디자인</span>
+        <span class="ipstat__sub" data-en="Held by SAEBO ENERGY Co., Ltd.">(주)세보에너지 명의</span>
+      </div>
+      <div class="ipstat">
+        <span class="ipstat__num">1<i data-en="trademark">건</i></span>
+        <span class="ipstat__lab" data-en="Registered trademark">등록 상표</span>
+        <span class="ipstat__sub" data-en="GASKING · Class 35">GASKING · 제35류</span>
+      </div>
+      <div class="ipstat">
+        <span class="ipstat__num">3<i data-en="pending">건</i></span>
+        <span class="ipstat__lab" data-en="Pending applications">출원 · 심사 중</span>
+        <span class="ipstat__sub" data-en="Trademark applications">상표 출원</span>
+      </div>
+    </div>
+
+    <div class="ipblock">
+      <div class="ipblock__bar">
+        <span class="ipblock__title" data-en="Registered rights">등록 완료 권리</span>
+        <span class="ipblock__badge" data-en="Registered · 8">등록 · 8건</span>
+        <span class="ipblock__note" data-en="Active rights only — confirmed on KIPRIS">유효 권리만 수록 · KIPRIS 등록 상태 확인</span>
+      </div>
+
+      <div class="ipgrid">
+        <article class="ipcard">
+          <header class="ipcard__head">
+            <span class="ipcard__no" aria-hidden="true">01</span>
+            <div>
+              <p class="ipcard__kicker">PATENTS</p>
+              <h3 data-en="Patents">특허</h3>
+            </div>
+            <span class="ipcard__count"><b>4</b><span data-en="registered">등록</span></span>
+          </header>
+          <p class="ipcard__sub" data-en="3 held by SAEBO ENERGY Co., Ltd. · 1 held by CEO Kim Dae-hyeon personally">회사 명의 3건 · 김대현 대표 개인 명의 1건</p>
+          <ol class="iplist">
+            <li class="ipitem">
+              <span class="ipitem__no" data-en="Patent No. 10-1170384">제10-1170384호</span>
+              <h4 class="ipitem__name" data-en="Oxygen chamber">산소 챔버</h4>
+              <p class="ipitem__meta">
+                <span class="ipitem__date"><span data-en="Registered ">등록 </span>2012-07-26</span>
+                <span class="iptag iptag--co" data-en="SAEBO ENERGY Co., Ltd.">(주)세보에너지</span>
+              </p>
+            </li>
+            <li class="ipitem">
+              <span class="ipitem__no" data-en="Patent No. 10-1670480">제10-1670480호</span>
+              <h4 class="ipitem__name" data-en="Oxygen capsule with automatic door">자동문이 구비된 산소캡슐</h4>
+              <p class="ipitem__meta">
+                <span class="ipitem__date"><span data-en="Registered ">등록 </span>2016-10-24</span>
+                <span class="iptag iptag--co" data-en="SAEBO ENERGY Co., Ltd.">(주)세보에너지</span>
+              </p>
+            </li>
+            <li class="ipitem">
+              <span class="ipitem__no" data-en="Patent No. 10-1992046">제10-1992046호</span>
+              <h4 class="ipitem__name" data-en="Oxygen vending machine">산소 자동판매기</h4>
+              <p class="ipitem__meta">
+                <span class="ipitem__date"><span data-en="Registered ">등록 </span>2019-06-17</span>
+                <span class="iptag iptag--co" data-en="SAEBO ENERGY Co., Ltd.">(주)세보에너지</span>
+              </p>
+            </li>
+            <li class="ipitem ipitem--own">
+              <span class="ipitem__no" data-en="Patent No. 10-2129833">제10-2129833호</span>
+              <h4 class="ipitem__name" data-en="Air purification and oxygen generation apparatus using a gas membrane and water">기체 멤브레인과 물을 이용한 공기정화 및 산소발생장치</h4>
+              <p class="ipitem__meta">
+                <span class="ipitem__date"><span data-en="Registered ">등록 </span>2020-06-29</span>
+                <span class="iptag iptag--own" data-en="CEO Kim Dae-hyeon — individual">김대현 대표 개인 명의</span>
+              </p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="ipcard">
+          <header class="ipcard__head">
+            <span class="ipcard__no" aria-hidden="true">02</span>
+            <div>
+              <p class="ipcard__kicker">DESIGNS</p>
+              <h3 data-en="Designs">디자인</h3>
+            </div>
+            <span class="ipcard__count"><b>3</b><span data-en="registered">등록</span></span>
+          </header>
+          <p class="ipcard__sub" data-en="All held by SAEBO ENERGY Co., Ltd.">모두 (주)세보에너지 명의</p>
+          <ol class="iplist">
+            <li class="ipitem">
+              <span class="ipitem__no" data-en="Design Reg. No. 30-1158765">제30-1158765호</span>
+              <h4 class="ipitem__name" data-en="Hyperbaric oxygen chamber for pets">반려동물용 고압산소챔버</h4>
+              <p class="ipitem__meta">
+                <span class="ipitem__date"><span data-en="Registered ">등록 </span>2022-04-05</span>
+                <span class="iptag iptag--co" data-en="SAEBO ENERGY Co., Ltd.">(주)세보에너지</span>
+              </p>
+            </li>
+            <li class="ipitem">
+              <span class="ipitem__no" data-en="Design Reg. No. 30-0962411">제30-0962411호</span>
+              <h4 class="ipitem__name" data-en="Oxygen generator">산소 발생기</h4>
+              <p class="ipitem__meta">
+                <span class="ipitem__date"><span data-en="Registered ">등록 </span>2018-06-22</span>
+                <span class="iptag iptag--co" data-en="SAEBO ENERGY Co., Ltd.">(주)세보에너지</span>
+              </p>
+            </li>
+            <li class="ipitem">
+              <span class="ipitem__no" data-en="Design Reg. No. 30-0748502">제30-0748502호</span>
+              <h4 class="ipitem__name" data-en="Half-body warmer">반신 온열기</h4>
+              <p class="ipitem__meta">
+                <span class="ipitem__date"><span data-en="Registered ">등록 </span>2014-06-16</span>
+                <span class="iptag iptag--co" data-en="SAEBO ENERGY Co., Ltd.">(주)세보에너지</span>
+              </p>
+            </li>
+          </ol>
+        </article>
+
+        <article class="ipcard">
+          <header class="ipcard__head">
+            <span class="ipcard__no" aria-hidden="true">03</span>
+            <div>
+              <p class="ipcard__kicker">TRADEMARKS</p>
+              <h3 data-en="Trademarks">상표</h3>
+            </div>
+            <span class="ipcard__count"><b>1</b><span data-en="registered">등록</span></span>
+          </header>
+          <p class="ipcard__sub" data-en="Held by SAEBO ENERGY Co., Ltd. · 3 trademark applications pending below">(주)세보에너지 명의 · 출원 중인 상표 3건은 아래에</p>
+          <ol class="iplist">
+            <li class="ipitem">
+              <span class="ipitem__no" data-en="Trademark Reg. No. 40-2296462">제40-2296462호</span>
+              <h4 class="ipitem__name" data-en="GASKING logo — Class 35">GASKING / 가스킹 로고 — 제35류</h4>
+              <p class="ipitem__meta">
+                <span class="ipitem__date"><span data-en="Registered ">등록 </span>2025-01-03</span>
+                <span class="iptag iptag--co" data-en="SAEBO ENERGY Co., Ltd.">(주)세보에너지</span>
+                <span class="ipitem__term" data-en="Term expires 2035-01-03">존속기간 만료예정 2035-01-03</span>
+              </p>
+            </li>
+          </ol>
+          <a class="ipcard__more" href="#ip-pending" data-en="Pending trademarks — 3 applications <b>↓</b>">출원 중 상표 3건 보기 <b>↓</b></a>
+        </article>
+      </div>
+    </div>
+
+    <div class="ippend" id="ip-pending">
+      <div class="ipblock__bar">
+        <span class="ipblock__title" data-en="Applications · under examination">출원 · 심사 중</span>
+        <span class="ipblock__badge ipblock__badge--pending" data-en="Pending · 3">출원 중 · 3건</span>
+        <span class="ipblock__note" data-en="Not yet registered — status may change upon examination">아직 등록 전인 권리입니다 · 심사 결과에 따라 상태가 달라질 수 있습니다</span>
+      </div>
+      <div class="ipgrid ipgrid--pending">
+        <article class="ippcard">
+          <div class="ippcard__top">
+            <span class="ippcard__status" data-en="Under examination">심사 중</span>
+            <span class="ippcard__kind">TRADEMARK</span>
+          </div>
+          <h3 class="ippcard__name">오투조이 (O2JOY)</h3>
+          <p class="ippcard__sub" data-en="Trademark · Classes 10 · 11">상표 · 제10 · 11류</p>
+          <dl class="ippcard__meta">
+            <div><dt data-en="Application no.">출원번호</dt><dd>40-2025-0176340</dd></div>
+            <div><dt data-en="Filed">출원일</dt><dd>2025-09-18</dd></div>
+            <div><dt data-en="Applicant">출원인</dt><dd data-en="SAEBO ENERGY Co., Ltd.">(주)세보에너지</dd></div>
+          </dl>
+        </article>
+        <article class="ippcard">
+          <div class="ippcard__top">
+            <span class="ippcard__status" data-en="Pending">출원 중</span>
+            <span class="ippcard__kind">TRADEMARK</span>
+          </div>
+          <h3 class="ippcard__name">ATMOVEX</h3>
+          <p class="ippcard__sub" data-en="Trademark · Classes 9 · 11 · 35">상표 · 제9 · 11 · 35류</p>
+          <dl class="ippcard__meta">
+            <div><dt data-en="Application no.">출원번호</dt><dd>40-2026-0279645</dd></div>
+            <div><dt data-en="Filed">출원일</dt><dd>2026-12-18</dd></div>
+            <div><dt data-en="Applicant">출원인</dt><dd data-en="Kim Dae-hyeon (individual)">김대현 (개인)</dd></div>
+          </dl>
+        </article>
+        <article class="ippcard">
+          <div class="ippcard__top">
+            <span class="ippcard__status" data-en="Pending">출원 중</span>
+            <span class="ippcard__kind">TRADEMARK</span>
+          </div>
+          <h3 class="ippcard__name">오투조이 (O2JOY)</h3>
+          <p class="ippcard__sub" data-en="Trademark · Class 35">상표 · 제35류</p>
+          <dl class="ippcard__meta">
+            <div><dt data-en="Application no.">출원번호</dt><dd>202612180048420</dd></div>
+            <div><dt data-en="Filed">출원일</dt><dd>2026-12-18</dd></div>
+            <div><dt data-en="Applicant">출원인</dt><dd data-en="Kim Dae-hyeon (individual)">김대현 (개인)</dd></div>
+          </dl>
+        </article>
+      </div>
+    </div>
+
+    <div class="ipfoot">
+      <span data-en="Rights status as verified on KIPRIS (kipris.or.kr) on 19 December 2026. Pending applications are not registered rights and may change upon examination.">권리 상태는 2026년 12월 19일 KIPRIS(키프리스) 조회 기준입니다. 출원 중 권리는 등록 전 권리이며 심사 결과에 따라 달라질 수 있습니다.</span>
+      <a href="https://www.kipris.or.kr/khome/search/searchResult.do" target="_blank" rel="noopener" data-en="Search on KIPRIS →">KIPRIS에서 직접 조회 →</a>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FAQ ============ -->
 <section class="sec sec--light" id="faq">
   <div class="container">
@@ -1576,6 +1871,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
         <h5 data-en="Company">회사</h5>
         <ul>
           <li><a href="#company" data-en="About us">회사소개</a></li>
+          <li><a href="#ip" data-en="IP Portfolio">지식재산권</a></li>
           <li><a href="#proof" data-en="Track record">핵심실적</a></li>
           <li><a href="cases.html" data-en="Cases">납품 사례</a></li>
           <li><a href="warranty.html" data-en="A/S &amp; warranty">A/S·보증</a></li>
