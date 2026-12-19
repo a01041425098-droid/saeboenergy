@@ -10,6 +10,19 @@
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
 
+## v22 변경 (2026-12-19) — 글로벌 트레이딩 내시경 섹션 신설 (`global-trading.html`) · 공식 통일 연락처 반영
+
+대표님 지시(`우리 홈피 글로벌 트레이딩에 내시경관련된 사항을 수출의 한분야로 올려놓고 링크를 메일에 링크를 걸어주면`)에 따라, **글로벌 트레이딩 전용 페이지 `global-trading.html`**을 신설하고 **내시경 수리부품 및 리퍼·중고 장비 수출 섹션(한·영)**을 올렸습니다. 같은 날 확정한 공식 통일 연락처를 사이트 전체에 반영했습니다.
+
+| 항목 | 내용 |
+|---|---|
+| 신규 `global-trading.html` | `#endoscopy` — Endoscope Replacement Parts & Refurbished Systems(18 Categories · 114 Compatible Repair Parts: Bending Rubber·Insertion Tube·Biopsy Channel·Light Guide Bundle·Control Body Parts 등, 카테고리 18종·품목 수 포함) / `#inspection` — 선적 전 품질검수·시리얼별 작동 영상(리퍼·중고 6단계 검수 + 주문 4단계) / `#quote` — 직접 문의·카탈로그 요청 CTA(`a01041425098@gmail.com`, `+82-1522-1506`, 무가격·견적 문의형) |
+| 직통 URL | 국문 `https://sbenergy.co.kr/global-trading.html#endoscopy` · 영문 `https://sbenergy.co.kr/global-trading.html?lang=en#endoscopy` (사이트 기존 `?lang=en` 방식) |
+| 연락처 통일 | 주소 `대전광역시 대덕구 벚꽃길 116-1` / `116-1 Beotkkot-gil, Daedeok-gu, Daejeon, Republic of Korea`, 전화 `1522-1506` / `+82-1522-1506`, 이메일 `a01041425098@gmail.com`. 옛 주소(`상서동 295-5`)·옛 전화(`042-934-2121`)·팩스(`042-934-2776`)를 7개 페이지 + `llms.txt` + 신규 페이지에서 제거 |
+| 메뉴·링크 | index 04번 카드 → GLOBAL TRADING(내시경 부품·수출 보기 → `global-trading.html#endoscopy`), 7개 페이지 모바일 드로어에 `글로벌 트레이딩 — 내시경`, 푸터에 `글로벌 트레이딩 — 내시경 수리부품` 링크 추가 |
+| 문서 | `assets/spec-sheets/SAEBO-Endoscope-Repair-Parts-Catalog-2026.pdf`를 통일 연락처판으로 교체(본문 동일·연락처만 변경). 영문 스펙시트 6종(O2JOY·OXYPET·O2BOT·GASKING·중고 의료기기 수출·Company Profile)도 통일 연락처·팩스 삭제로 재빌드해 교체(본문 동일, `downloads.html` 용량 표기 3건 보정). `sitemap.xml`에 `global-trading.html` 추가, `llms.txt` 갱신 |
+| 비노출 원칙 | 가격 숫자·마진·원공급처 이름/이메일 0건, `치료·효능·국내최초` 0건. 도식은 연출 이미지(Representative illustration) 1줄 표기. Olympus·Pentax·Fujinon은 `Compatible with Olympus / Pentax / Fujinon series` 호환 설명으로만 표기 |
+
 ## v21 변경 (2026-12-19) — 지식재산권 포트폴리오(IP Portfolio) 섹션 신설 (한·영)
 
 대표님 승인(`그래 있어보이게`)에 따라, `index.html` 회사소개(`#company`)와 FAQ 사이에 **딥네이비 + 화이트 + 실버/골드 포인트의 「지식재산권 포트폴리오」 섹션(`#ip`)** 을 추가했습니다. 근거는 `downloads/세보에너지-김대현-지식재산권-전수조사-2026-12-19.md`(KIPRIS 조회 2026-12-19)이며, 그 문서에 없는 권리·수치는 넣지 않았습니다.
