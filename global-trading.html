@@ -511,6 +511,17 @@ body.en .ecat__en{display:none}
       burger.setAttribute('aria-expanded', 'false');
     });
   });
+
+  /* keep a #hash anchor (e.g. ?lang=en#endoscopy from an email) aligned under the fixed header after the language switch reflows the page */
+  function alignHash() {
+    var h = window.location.hash;
+    if (!h || h.length < 2) return;
+    var t = document.querySelector(h);
+    if (t) t.scrollIntoView();
+  }
+  alignHash();
+  window.addEventListener('load', function () { window.setTimeout(alignHash, 80); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { window.setTimeout(alignHash, 40); });
 })();
 </script>
 </body>
