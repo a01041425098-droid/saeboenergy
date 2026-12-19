@@ -507,17 +507,18 @@ img,svg{display:block;max-width:100%}
 /* ============ HEADER ============ */
 .hdr{position:fixed;top:0;left:0;right:0;z-index:60;transition:background .35s,box-shadow .35s,border-color .35s;border-bottom:1px solid rgba(255,255,255,.08)}
 .hdr.is-solid{background:rgba(9,21,38,.94);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom-color:rgba(255,255,255,.1);box-shadow:0 10px 30px rgba(4,10,20,.28)}
-.hdr__inner{display:flex;align-items:center;gap:30px;height:78px}
+.hdr__inner{display:flex;align-items:center;gap:clamp(16px,2vw,30px);height:78px;min-width:0}
 .logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff;flex:0 0 auto}
 .logo__img{display:block;height:40px;width:auto;flex:0 0 auto}
-.nav{margin-left:auto;display:flex;align-items:center;gap:clamp(16px,1.5vw,26px)}
-.nav a{position:relative;color:rgba(238,244,252,.82);text-decoration:none;font-size:.92rem;font-weight:500;padding:6px 0;letter-spacing:.01em}
+.nav{margin-left:auto;display:flex;align-items:center;gap:clamp(14px,1.5vw,26px);min-width:0}
+/* v22b: cap header text so an enlarged browser/OS text size (root font >16px) cannot push the 9-item menu past the right edge */
+.nav a{position:relative;color:rgba(238,244,252,.82);text-decoration:none;font-size:clamp(12px,.92rem,14.72px);font-weight:500;padding:6px 0;letter-spacing:.01em}
 .nav a::after{content:'';position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--gold);transition:right .3s}
 .nav a:hover{color:#fff}
 .nav a:hover::after{right:0}
-.hdr__right{display:flex;align-items:center;gap:16px}
+.hdr__right{display:flex;align-items:center;gap:16px;flex:0 0 auto}
 .lang{position:relative;display:inline-flex;align-items:center}
-.lang__btn{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.22);color:#EAF1FA;font-family:var(--font-display);font-size:.72rem;font-weight:700;letter-spacing:.08em;padding:.42em .72em;border-radius:999px;cursor:pointer;transition:border-color .25s,color .25s;white-space:nowrap}
+.lang__btn{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.22);color:#EAF1FA;font-family:var(--font-display);font-size:clamp(10px,.72rem,11.52px);font-weight:700;letter-spacing:.08em;padding:.42em .72em;border-radius:999px;cursor:pointer;transition:border-color .25s,color .25s;white-space:nowrap}
 .lang__btn:hover,.lang__btn:focus-visible{border-color:#C9A96A;color:#fff}
 .lang__cur{min-width:1.4em;text-align:center;line-height:1.2}
 .lang__chev{width:10px;height:10px;flex:none;transition:transform .2s}
@@ -562,7 +563,7 @@ html:not([lang="ko"]):not([lang="en"]) .nav a{font-size:.82rem}
 .btn--ghost:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.55)}
 .btn--navy{background:var(--navy);color:#fff}
 .btn--navy:hover{background:var(--navy-3);transform:translateY(-1px)}
-.btn--sm{padding:.58em 1.05em;font-size:.82rem}
+.btn--sm{padding:.58em 1.05em;font-size:clamp(11px,.82rem,13.12px)}
 
 /* ============ HERO ============ */
 .hero{position:relative;background:var(--navy);color:#fff;padding-top:78px;overflow:hidden;isolation:isolate}
@@ -880,7 +881,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
   .hdr__right .btn--sm{display:none}
   .hdr__inner{gap:14px}
   .lang{margin-left:auto}
-  .hdr__right{gap:10px}
+  .hdr__right{gap:10px;margin-left:auto}
 }
 @media (max-width:920px){
   .nav{display:none}
@@ -888,7 +889,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);ba
   .hdr__right .btn--sm{display:none}
   .hdr__inner{gap:14px}
   .lang{margin-left:auto}
-  .hdr__right{gap:10px}
+  .hdr__right{gap:10px;margin-left:auto}
   .sec{padding:82px 0}
   .info__grid{grid-template-columns:1fr;column-gap:0}
 }

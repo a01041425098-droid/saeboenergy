@@ -10,6 +10,21 @@
 - 도메인(saeboenergy.co.kr 등)은 아직 연결하지 않았습니다. 연결하려면 Pages 설정의 Custom domain에 도메인을 넣고 DNS를 잡으면 됩니다.
 - 수정 방법: 이 폴더의 `index.html`을 고치고 `git add -A && git commit -m '...' && git push` → 1~2분 뒤 사이트에 반영됩니다. (Pickle GitHub App에는 저장소 생성·Pages 설정 권한이 없어, 그 두 가지는 브라우저나 대표님이 직접 해야 합니다.)
 
+## v22b 변경 (2026-12-19) — 노트북 오른쪽 잘림 대응(헤더·카드 그리드) + 18개 카테고리 카드 클릭 → 품목 모달
+
+대표님 화면 사진(`sbenergy.co.kr/global-trading.html#endoscopy` 오른쪽 잘림) 확인 후, **1024~1440px 전 폭에서 가로 넘침 0건**이 되도록 헤더·그리드를 손보고, 같은 배포에서 카테고리 카드를 누르면 **품목 리스트 모달**이 열리게 했습니다.
+
+| 항목 | 내용 |
+|---|---|
+| 원인 | ① 헤더가 `.nav` 글자 크기를 `rem`으로 두고 9개 메뉴를 `nowrap`으로 늘어놓아, 브라우저/윈도우 글자 크기가 커지면(root 24px 등) 1200~1440px에서 메뉴가 컨테이너를 넘어 `KO` 토글이 화면 밖으로 밀림(150px까지). ② 카테고리 카드가 `repeat(4,1fr)` 고정 4열이라 폭이 좁아져도 3열·2열로 자연스럽게 줄지 않음. ③ 1140px 이하에서 `.hdr__right`가 오른쪽 정렬되지 않았음(로고 옆에 붙음) |
+| 헤더 수정 (`assets/pages.css`·`index.html`) | `.nav a` → `clamp(12px,.92rem,14.72px)`, `.lang__btn` → `clamp(10px,.72rem,11.52px)`, `.btn--sm` → `clamp(11px,.82rem,13.12px)`, `.hdr__inner` gap `clamp(16px,2vw,30px)`·`min-width:0`, `.hdr__right{flex:0 0 auto}`, 1140px 이하 `.hdr__right{margin-left:auto}`. `.ihero__cta .btn,.cta__btns .btn`도 상한 캡 |
+| 카드 그리드 | `.ecats` → `repeat(auto-fit,minmax(240px,1fr))` (1024~1140px 3열, 1150px 이상 4열, 760px 이하 2열). 카드는 `<button class="ecat">`로 변경, 하단 `품목 보기 →` 표기 추가 |
+| 품목 모달 (`#ecat-modal`) | 18개 카테고리 버튼 → 모달에 카테고리명(KO/EN)·품목 수·**품번·규격·설명·호환 기종** 표(카탈로그 `build_catalog_unified.py`의 `SECTIONS` 114품목 그대로, 18번 스트레스 부트는 직경·호환 기종). **가격·USD·FOB 금액·원공급처(`제이와이피`·`JYP`·`이주형`·`스코프커넥션`) 이름·이메일 0건** (카탈로그 06번 USD 할증 문구는 비가격 문장으로 대체) |
+| 참고 도식 | 기존 사진 없음 → 카테고리별 원본 SVG 선 도식 18종(타사 로고·워터마크 없음) + `대표 참고 이미지(연출 이미지) · 실제 형상은 발송 전 확인` / `Representative illustration only — actual product confirmed before shipment.` 1줄 |
+| 견적 버튼 | 모달 하단 고정 `견적 · 카탈로그 요청` / `Request quote / catalogue` → `mailto:a01041425098@gmail.com` (제목·본문에 카테고리 번호·이름 자동 입력) |
+| 동작 | `×` · `ESC` · 배경 클릭으로 닫기, 열린 동안 배경 스크롤 잠금·포커스 트랩, 닫으면 카드로 포커스 복귀, 열린 상태에서 한·영 전환 시 내용 즉시 전환, 640px 이하에서는 바텀시트 + 표가 카드 목록으로 전환 |
+| 검수 | Playwright: 360·390·760·1024·1100·1140·1141·1150·1170·1200·1280·1366·1440px × 한·영 × 기본(16px)·확대(root 24px) 전 조합에서 `scrollWidth == innerWidth`, 넘치는 요소 0건. 모달 18개 전수 열어 행 수·문구·mailto 확인, 금지어 0건. 라이브 캡처 `browser/sbenergy-gt-fixed-*.png`·`browser/sbenergy-gt-modal-*.png` |
+
 ## v22 변경 (2026-12-19) — 글로벌 트레이딩 내시경 섹션 신설 (`global-trading.html`) · 공식 통일 연락처 반영
 
 대표님 지시(`우리 홈피 글로벌 트레이딩에 내시경관련된 사항을 수출의 한분야로 올려놓고 링크를 메일에 링크를 걸어주면`)에 따라, **글로벌 트레이딩 전용 페이지 `global-trading.html`**을 신설하고 **내시경 수리부품 및 리퍼·중고 장비 수출 섹션(한·영)**을 올렸습니다. 같은 날 확정한 공식 통일 연락처를 사이트 전체에 반영했습니다.

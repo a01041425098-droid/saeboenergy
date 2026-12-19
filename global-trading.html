@@ -56,19 +56,76 @@
 .gt-sub span{font-size:.78rem;font-weight:600;color:#7A6A4A;background:#FDFAF3;border:1px solid #EDE3CE;border-radius:999px;padding:.35em .8em;line-height:1.5}
 .gt-h3{font-size:1.08rem;font-weight:700;color:#fff;margin:0 0 18px;letter-spacing:-.01em}
 .gt-h3 span{color:var(--gold);font-family:var(--font-display);font-size:.72rem;font-weight:700;letter-spacing:.16em;display:block;margin-bottom:6px;text-transform:uppercase}
-.ecats{list-style:none;margin:0 0 26px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.ecat{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 16px 14px;transition:transform .25s,box-shadow .25s,border-color .25s}
-.ecat:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#D6DEE9}
+.ecats{list-style:none;margin:0 0 26px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.ecat-item{display:flex;min-width:0}
+.ecat{display:flex;flex-direction:column;align-items:stretch;width:100%;min-width:0;text-align:left;font:inherit;color:inherit;cursor:pointer;background:#fff;border:1px solid var(--line);border-radius:14px;padding:15px 16px 14px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.ecat:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#D2B57A}
+.ecat:active{transform:translateY(0)}
 .ecat__top{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .ecat__no{font-family:var(--font-display);font-size:.68rem;font-weight:700;letter-spacing:.14em;color:#B08A45}
 .ecat__count{font-family:var(--font-display);font-size:.68rem;font-weight:700;color:#33465E;background:#F3F6FA;border:1px solid #E3E8EF;border-radius:999px;padding:.2em .62em;white-space:nowrap}
 .ecat__count i{font-style:normal;font-weight:600;color:#6B7C93;margin-left:.28em;font-size:.62rem;letter-spacing:.04em}
 .ecat__name{font-family:var(--font-display);font-size:.96rem;font-weight:700;color:var(--ink);line-height:1.32;margin-top:9px;overflow-wrap:anywhere}
 .ecat__en{font-size:.76rem;color:var(--muted);line-height:1.4;margin-top:2px}
+.ecat__more{margin-top:auto;padding-top:12px;display:inline-flex;align-items:center;gap:6px;font-family:var(--font-display);font-size:.72rem;font-weight:700;letter-spacing:.02em;color:#B08A45}
+.ecat__more::after{content:'→';transition:transform .25s}
+.ecat:hover .ecat__more::after,.ecat:focus-visible .ecat__more::after{transform:translateX(3px)}
 body.en .ecat__en{display:none}
-@media (max-width:1080px){.ecats{grid-template-columns:repeat(3,1fr)}}
+.gt-hint{margin:-8px 0 14px;font-size:.8rem;color:var(--muted)}
 @media (max-width:760px){.ecats{grid-template-columns:repeat(2,1fr);gap:10px}.ecat{padding:13px 13px 12px}.ecat__name{font-size:.9rem}.gt-sub{margin-top:40px}}
 @media (max-width:400px){.ecat__name{font-size:.84rem}.ecat__count{font-size:.62rem}}
+/* ===== v22b: category parts modal ===== */
+html.gtm-open,html.gtm-open body{overflow:hidden}
+html.gtm-open body{padding-right:var(--gtm-sbw,0px)}
+.gtm{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:clamp(10px,2.4vw,36px)}
+.gtm[hidden]{display:none}
+.gtm__backdrop{position:absolute;inset:0;background:rgba(6,14,26,.64);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.gtm__dialog{position:relative;display:flex;flex-direction:column;width:min(900px,100%);max-height:min(88vh,920px);background:#fff;border-radius:18px;box-shadow:0 30px 80px rgba(3,10,20,.42);overflow:hidden}
+.gtm__x{position:absolute;top:12px;right:12px;z-index:3;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:border-color .2s,background .2s}
+.gtm__x:hover{border-color:#D2B57A;background:#FDFAF3}
+.gtm__scroll{overflow-y:auto;-webkit-overflow-scrolling:touch;padding:26px clamp(16px,3.2vw,32px) 24px;overscroll-behavior:contain}
+.gtm__eyebrow{display:flex;align-items:center;gap:8px;font-family:var(--font-display);font-size:.72rem;font-weight:700;letter-spacing:.14em;color:#B08A45;text-transform:uppercase;padding-right:48px}
+.gtm__eyebrow b{color:#8494A8;font-weight:600}
+.gtm__title{font-size:clamp(1.3rem,2.6vw,1.72rem);font-weight:800;color:var(--ink);letter-spacing:-.02em;margin:8px 0 0;padding-right:48px;overflow-wrap:anywhere}
+.gtm__sub{font-family:var(--font-display);font-size:.86rem;color:var(--muted);margin-top:2px}
+.gtm__media{margin:18px 0 0;background:#F6F8FB;border:1px solid var(--line);border-radius:14px;padding:10px 14px 8px;display:flex;align-items:center;gap:16px}
+.gtm__art{width:min(300px,46%);height:auto;flex:0 0 auto;border-radius:10px;overflow:hidden}
+.gtm__cap{font-size:.76rem;line-height:1.55;color:var(--muted)}
+.gtm__tblwrap{margin-top:18px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.gtm__tbl{width:100%;border-collapse:collapse;font-size:.86rem}
+.gtm__tbl thead th{background:#F3F6FA;font-family:var(--font-display);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:#51637B;font-weight:700;text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+.gtm__tbl td{padding:11px 14px;border-bottom:1px solid #EDF1F6;vertical-align:top;line-height:1.5;color:var(--body);overflow-wrap:anywhere}
+.gtm__tbl tbody tr:nth-child(even) td{background:#FAFBFD}
+.gtm__tbl tbody tr:last-child td{border-bottom:0}
+.gtm__pn{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;font-size:.8rem;font-weight:600;color:var(--ink);letter-spacing:-.01em;white-space:nowrap}
+.gtm__tbl td:first-child{width:30%}
+.gtm__tbl[data-mode="boot"] td:first-child{width:22%}
+.gtm__tbl td:last-child{color:var(--ink);font-weight:500}
+.gtm__note{margin-top:10px;font-size:.8rem;line-height:1.6;color:var(--muted)}
+.gtm__foot{flex:0 0 auto;padding:14px clamp(16px,3.2vw,32px);border-top:1px solid var(--line);background:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px}
+.gtm__footmail{margin-left:auto;font-size:.78rem;color:var(--muted);font-family:var(--font-display)}
+.gtm__close2{padding:.86em 1.4em;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font-family:var(--font-display);font-weight:700;font-size:.9rem;cursor:pointer}
+.gtm__close2:hover{border-color:#C9D3E0;background:#F6F8FB}
+.gtm-sprite{position:absolute;width:0;height:0;overflow:hidden}
+@media (max-width:640px){
+  .gtm{align-items:flex-end;padding:0}
+  .gtm__dialog{width:100%;max-height:92vh;border-radius:18px 18px 0 0}
+  .gtm__scroll{padding:20px 16px 22px}
+  .gtm__media{flex-direction:column;align-items:flex-start;gap:8px}
+  .gtm__art{width:100%;max-width:280px}
+  .gtm__tbl,.gtm__tbl tbody,.gtm__tbl tr,.gtm__tbl td{display:block;width:100%}
+  .gtm__tbl thead{display:none}
+  .gtm__tbl tr{border-bottom:1px solid var(--line);padding:10px 0 8px}
+  .gtm__tbl tbody tr:last-child{border-bottom:0}
+  .gtm__tbl tbody tr:nth-child(even) td{background:none}
+  .gtm__tbl td{display:flex;justify-content:space-between;gap:14px;padding:3px 14px;border-bottom:0;text-align:right;width:auto !important}
+  .gtm__tbl td::before{content:attr(data-label);flex:0 0 auto;color:#6B7C93;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-align:left;padding-top:.15em}
+  .gtm__tbl td:first-child{display:block;text-align:left;padding-bottom:4px}
+  .gtm__tbl td:first-child::before{display:block;margin-bottom:2px}
+  .gtm__pn{white-space:normal}
+  .gtm__foot .btn,.gtm__close2{flex:1 1 auto;justify-content:center}
+  .gtm__footmail{display:none}
+}
 .gt-chan small{display:block;font-size:.72rem;color:var(--muted);font-weight:500;margin-top:3px;letter-spacing:0;word-break:normal}
 .chan__v.gt-addr{word-break:normal;overflow-wrap:anywhere;font-size:1.02rem;line-height:1.45}
 .chan__v.gt-chan{word-break:normal}
@@ -251,26 +308,27 @@ body.en .ecat__en{display:none}
       <h3 data-en="18 Categories · 114 Compatible Repair Parts">18 Categories · 114 Compatible Repair Parts</h3>
       <span>Compatible with Olympus / Pentax / Fujinon series</span>
     </div>
+    <p class="gt-hint" data-en="Tap a category card to see its part numbers and compatible models.">카테고리 카드를 누르면 해당 품목의 품번과 호환 기종이 열립니다.</p>
 
     <ul class="ecats">
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">01</span><span class="ecat__count">9<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Bending Section">벤딩 섹션</span><span class="ecat__en">Bending Section</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">02</span><span class="ecat__count">10<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Biopsy Channel">생검 채널</span><span class="ecat__en">Biopsy Channel</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">03</span><span class="ecat__count">1<i data-en="item">품목</i></span></div><span class="ecat__name" data-en="Suction Channel">흡인 채널</span><span class="ecat__en">Suction Channel</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">04</span><span class="ecat__count">5<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Air/Water Channel">에어/워터 채널</span><span class="ecat__en">Air / Water Channel</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">05</span><span class="ecat__count">3<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Illumination Bundle">라이트가이드 번들</span><span class="ecat__en">Illumination Bundle</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">06</span><span class="ecat__count">16<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Insertion Tube">삽입관</span><span class="ecat__en">Insertion Tube</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">07</span><span class="ecat__count">3<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Umbilical Light Guide Tube">범용 라이트가이드 튜브</span><span class="ecat__en">Umbilical Light Guide Tube</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">08</span><span class="ecat__count">16<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Bending Rubber">벤딩 러버</span><span class="ecat__en">Bending Rubber</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">09</span><span class="ecat__count">4<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Angulation Coil Pipe">각도 조절 코일파이프</span><span class="ecat__en">Angulation Coil Pipe</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">10</span><span class="ecat__count">13<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Bending Mesh">벤딩 메시</span><span class="ecat__en">Bending Mesh</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">11</span><span class="ecat__count">6<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Angulation Wire">각도 조절 와이어</span><span class="ecat__en">Angulation Wire</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">12</span><span class="ecat__count">2<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Air/Water Nozzle">에어/워터 노즐</span><span class="ecat__en">Air / Water Nozzle</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">13</span><span class="ecat__count">2<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Light Guide Cable">라이트가이드 케이블</span><span class="ecat__en">Light Guide Cable</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">14</span><span class="ecat__count">3<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Leakage Tester">리크 테스터</span><span class="ecat__en">Leakage Tester</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">15</span><span class="ecat__count">2<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Water Bottle">워터 보틀</span><span class="ecat__en">Water Bottle</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">16</span><span class="ecat__count">4<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Air/Water &amp; Suction Valve">에어/워터·흡인 밸브</span><span class="ecat__en">Air / Water &amp; Suction Valve</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">17</span><span class="ecat__count">12<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Coil Pipe Assembly">코일파이프 어셈블리</span><span class="ecat__en">Coil Pipe Assembly</span></li>
-      <li class="ecat"><div class="ecat__top"><span class="ecat__no">18</span><span class="ecat__count">3<i data-en="items">품목</i></span></div><span class="ecat__name" data-en="Stress Boot">스트레스 부트</span><span class="ecat__en">Stress Boot</span></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="01" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">01</span><span class="ecat__count">9<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Bending Section">벤딩 섹션</span><span class="ecat__en">Bending Section</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="02" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">02</span><span class="ecat__count">10<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Biopsy Channel">생검 채널</span><span class="ecat__en">Biopsy Channel</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="03" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">03</span><span class="ecat__count">1<i data-en="item">품목</i></span></span><span class="ecat__name" data-en="Suction Channel">흡인 채널</span><span class="ecat__en">Suction Channel</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="04" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">04</span><span class="ecat__count">5<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Air / Water Channel">에어/워터 채널</span><span class="ecat__en">Air / Water Channel</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="05" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">05</span><span class="ecat__count">3<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Illumination Bundle">라이트가이드 번들</span><span class="ecat__en">Illumination Bundle</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="06" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">06</span><span class="ecat__count">16<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Insertion Tube">삽입관</span><span class="ecat__en">Insertion Tube</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="07" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">07</span><span class="ecat__count">3<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Umbilical Light Guide Tube">범용 라이트가이드 튜브</span><span class="ecat__en">Umbilical Light Guide Tube</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="08" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">08</span><span class="ecat__count">16<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Bending Rubber">벤딩 러버</span><span class="ecat__en">Bending Rubber</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="09" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">09</span><span class="ecat__count">4<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Angulation Coil Pipe">각도 조절 코일파이프</span><span class="ecat__en">Angulation Coil Pipe</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="10" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">10</span><span class="ecat__count">13<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Bending Mesh">벤딩 메시</span><span class="ecat__en">Bending Mesh</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="11" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">11</span><span class="ecat__count">6<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Angulation Wire">각도 조절 와이어</span><span class="ecat__en">Angulation Wire</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="12" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">12</span><span class="ecat__count">2<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Air / Water Nozzle">에어/워터 노즐</span><span class="ecat__en">Air / Water Nozzle</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="13" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">13</span><span class="ecat__count">2<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Light Guide Cable">라이트가이드 케이블</span><span class="ecat__en">Light Guide Cable</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="14" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">14</span><span class="ecat__count">3<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Leakage Tester">리크 테스터</span><span class="ecat__en">Leakage Tester</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="15" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">15</span><span class="ecat__count">2<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Water Bottle">워터 보틀</span><span class="ecat__en">Water Bottle</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="16" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">16</span><span class="ecat__count">4<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Air / Water &amp; Suction Valve">에어/워터·흡인 밸브</span><span class="ecat__en">Air / Water &amp; Suction Valve</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="17" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">17</span><span class="ecat__count">12<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Coil Pipe Assembly">코일파이프 어셈블리</span><span class="ecat__en">Coil Pipe Assembly</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
+      <li class="ecat-item"><button class="ecat" type="button" data-cat="18" aria-haspopup="dialog" aria-controls="ecat-modal"><span class="ecat__top"><span class="ecat__no">18</span><span class="ecat__count">3<i data-en="items">품목</i></span></span><span class="ecat__name" data-en="Stress Boot">스트레스 부트</span><span class="ecat__en">Stress Boot</span><span class="ecat__more" data-en="View items">품목 보기</span></button></li>
     </ul>
 
     <p class="note" data-en="The 8-page English catalogue lists part numbers, compatible models and reference FOB Korea prices. Request it by email and we will send it — the final quotation is confirmed in writing. Compatible parts for the 190 / 290 series and the Pentax / Fujinon series are also available upon request.">
@@ -484,11 +542,58 @@ body.en .ecat__en{display:none}
   </div>
 </footer>
 
+<!-- v22b: category parts modal -->
+<div class="gtm" id="ecat-modal" hidden>
+  <div class="gtm__backdrop" data-close></div>
+  <div class="gtm__dialog" role="dialog" aria-modal="true" aria-labelledby="gtm-title">
+    <button class="gtm__x" type="button" data-close aria-label="닫기" data-en-label="Close"><span aria-hidden="true">×</span></button>
+    <div class="gtm__scroll" id="gtm-scroll">
+      <p class="gtm__eyebrow"><span id="gtm-no">01</span><b aria-hidden="true">·</b><span id="gtm-count">9품목</span></p>
+      <h3 class="gtm__title" id="gtm-title">벤딩 섹션</h3>
+      <p class="gtm__sub" id="gtm-sub">Bending Section</p>
+      <div class="gtm__media">
+        <svg class="gtm__art" viewBox="0 0 240 140" aria-hidden="true"><use id="gtm-use" href="#ill-01"></use></svg>
+        <p class="gtm__cap" id="gtm-cap" data-en="Representative illustration only — actual product confirmed before shipment.">대표 참고 이미지(연출 이미지) · 실제 형상은 발송 전 확인</p>
+      </div>
+      <div class="gtm__tblwrap" id="gtm-tblwrap"></div>
+      <p class="gtm__note" id="gtm-note" hidden></p>
+      <p class="gtm__note" data-en="Prices are quoted, not listed. Send the part number, quantity and endoscope model and we reply within 1 business day with a formal FOB Korea quotation.">가격은 견적 문의로 안내합니다. 품번·수량·내시경 기종을 적어 보내 주시면 영업일 1일 내에 정식 견적으로 회신드립니다.</p>
+    </div>
+    <div class="gtm__foot">
+      <a class="btn btn--gold" id="gtm-quote" href="mailto:a01041425098@gmail.com"><span data-en="Request quote / catalogue">견적 · 카탈로그 요청</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <button class="gtm__close2" type="button" data-close data-en="Close">닫기</button>
+      <span class="gtm__footmail">a01041425098@gmail.com</span>
+    </div>
+  </div>
+</div>
+<svg class="gtm-sprite" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="gtm-g" gradientUnits="userSpaceOnUse" x1="12" y1="14" x2="228" y2="128"><stop offset="0" stop-color="#D9B978"/><stop offset=".55" stop-color="#C9A96A"/><stop offset="1" stop-color="#3E7BFA"/></linearGradient></defs>
+  <symbol id="ill-01" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 84h88"/><path d="M20 96h88"/><path d="M108 84c26 0 46-6 62-22 12-13 26-21 44-23"/><path d="M108 96c28 0 52-8 70-26 10-11 24-19 36-21"/><path d="M130 79v22M152 70v24M172 56v26M190 42v26"/><circle cx="218" cy="38" r="5"/><path d="M20 84v12"/></g></symbol>
+  <symbol id="ill-02" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 64h164a16 16 0 0 1 0 32H22z"/><path d="M46 68l8 24M70 68l8 24M94 68l8 24M118 68l8 24M142 68l8 24M166 68l8 24"/></g></symbol>
+  <symbol id="ill-03" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 58h150a14 14 0 0 1 0 28H22z"/><path d="M60 34h56"/><path d="M116 34l-9-6M116 34l-9 6"/><path d="M180 104h-56"/><path d="M124 104l9-6M124 104l9 6"/></g></symbol>
+  <symbol id="ill-04" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 60h118"/><path d="M22 80h118"/><path d="M140 54v32"/><path d="M156 62l20 8-20 8"/><circle cx="196" cy="48" r="3.2"/><circle cx="208" cy="70" r="3"/><circle cx="194" cy="92" r="3.2"/></g></symbol>
+  <symbol id="ill-05" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 60c30 0 56 4 84 6M22 70c30 0 56 0 84 0M22 80c30 0 56-4 84-6"/><path d="M106 66c30-4 54-24 88-34M106 70c30 0 58 0 92 0M106 74c30 4 54 24 88 34"/><path d="M198 34l14 4M204 70h14M198 106l14-4"/></g></symbol>
+  <symbol id="ill-06" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 60h196"/><path d="M22 80h196"/><path d="M22 60v20M218 60v20"/><path d="M70 52v36M120 52v36M170 52v36"/></g></symbol>
+  <symbol id="ill-07" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 76h60c22 0 36-8 52-22s34-22 62-22h22"/><path d="M22 86h60c24 0 42 16 64 22 14 4 30 6 50 6h22"/><path d="M22 76v10"/></g></symbol>
+  <symbol id="ill-08" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M50 48c44-10 112-10 156 0v44c-44 10-112 10-156 0z"/><path d="M76 41v58M102 38v64M128 37v66M154 38v64M180 41v58"/><path d="M20 70h30M206 70h14"/></g></symbol>
+  <symbol id="ill-09" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 70h200"/><ellipse cx="72" cy="70" rx="7" ry="20"/><ellipse cx="92" cy="70" rx="7" ry="20"/><ellipse cx="112" cy="70" rx="7" ry="20"/><ellipse cx="132" cy="70" rx="7" ry="20"/><ellipse cx="152" cy="70" rx="7" ry="20"/><ellipse cx="172" cy="70" rx="7" ry="20"/></g></symbol>
+  <symbol id="ill-10" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M40 46h160M40 94h160"/><path d="M40 46l24 48 24-48 24 48 24-48 24 48 24-48 24 48"/><path d="M40 94l24-48 24 48 24-48 24 48 24-48 24 48 24-48"/></g></symbol>
+  <symbol id="ill-11" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 74c30-30 60-30 90 0s60 30 90 0"/><path d="M34 56v36M48 52v44"/></g></symbol>
+  <symbol id="ill-12" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M74 100h92l-14-48H88z"/><path d="M60 100h120"/><ellipse cx="104" cy="76" rx="6" ry="10"/><ellipse cx="136" cy="76" rx="6" ry="10"/></g></symbol>
+  <symbol id="ill-13" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="78" width="30" height="26" rx="7"/><rect x="194" y="78" width="30" height="26" rx="7"/><path d="M46 91c40 0 40-46 74-46s44 46 74 46"/></g></symbol>
+  <symbol id="ill-14" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="66" y="62" width="46" height="56" rx="12"/><circle cx="150" cy="46" r="21"/><path d="M150 46l12-12"/><path d="M130 46c-18 0-24 8-24 18"/><path d="M89 118v8h20"/></g></symbol>
+  <symbol id="ill-15" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M94 36h52v12l14 22v54c0 8-6 14-14 14H94c-8 0-14-6-14-14V70l14-22z"/><path d="M93 70h54"/><path d="M120 36V20h20v5"/><path d="M96 104c10 6 26 6 36 0"/></g></symbol>
+  <symbol id="ill-16" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M46 104V84c0-28 10-44 25-44s25 16 25 44v20z"/><path d="M132 104V84c0-28 10-44 25-44s25 16 25 44v20z"/><path d="M54 74h34M140 74h34"/><path d="M28 104h184"/></g></symbol>
+  <symbol id="ill-17" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M196 42C112 42 72 52 72 70s40 28 124 28"/><path d="M196 52C122 52 82 58 82 70s40 18 114 18"/><path d="M196 62C132 62 92 64 92 70s40 10 104 10"/></g></symbol>
+  <symbol id="ill-18" viewBox="0 0 240 140"><g fill="none" stroke="url(#gtm-g)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M56 50c42 4 74 12 144 20"/><path d="M56 90c42-4 74-12 144-20"/><path d="M56 50v40"/><path d="M78 53v34M102 56v28M126 60v20"/></g></symbol>
+</svg>
+<script type="application/json" id="gt-parts-data">[{"no":"01","ko":"벤딩 섹션","en":"Bending Section","boot":false,"items":[{"part":"BSTOLYCFQ14012.9","desc":"AISI 304 stainless steel, Ø 12.9 mm","compat":"Olympus CFQ140"},{"part":"BSTOLYGIFQ14010.5","desc":"AISI 304 stainless steel, Ø 10.5 mm","compat":"Olympus GIFQ140"},{"part":"BSTOLYGIF1409.8","desc":"AISI 304 stainless steel, Ø 9.8 mm","compat":"Olympus GIF140"},{"part":"BSTOLYGIFQ1509.2","desc":"AISI 304 stainless steel, Ø 9.2 mm","compat":"Olympus GIFQ150"},{"part":"BSTOLYGIFP1509.0","desc":"AISI 304 stainless steel, Ø 9.0 mm","compat":"Olympus GIFP150"},{"part":"BSTOLYBFT306.0","desc":"AISI 304 stainless steel, Ø 6.0 mm","compat":"Olympus BFT30"},{"part":"BSTOLYBFP305.0","desc":"AISI 304 stainless steel, Ø 5.0 mm","compat":"Olympus BFP30"},{"part":"BSTOLYENF33.8","desc":"AISI 304 stainless steel, Ø 3.8 mm","compat":"Olympus ENF3"},{"part":"BSTMCHENFP23.2","desc":"AISI 304 stainless steel, Ø 3.2 mm","compat":"Machida ENFP2"}]},{"no":"02","ko":"생검 채널","en":"Biopsy Channel","boot":false,"items":[{"part":"BYCOLYALL2.0","desc":"Teflon reinforced tip, transparent, ID Ø 2.0 mm","compat":"Olympus · all models"},{"part":"BYCOLYALL2.6","desc":"Teflon reinforced tip, transparent, ID Ø 2.6 mm","compat":"Olympus · all models"},{"part":"BYCOLYFUJIALL2.8","desc":"Teflon reinforced tip, transparent, ID Ø 2.8 mm","compat":"Olympus / Fujinon · all models"},{"part":"BYCPTXALL2.8","desc":"Teflon reinforced tip, transparent, ID Ø 2.8 mm","compat":"Pentax · all models"},{"part":"BYCOLYALL3.2","desc":"Teflon reinforced tip, transparent, ID Ø 3.2 mm","compat":"Olympus · all models"},{"part":"BYCOLYPTXALL3.8","desc":"Teflon reinforced tip, transparent, ID Ø 3.8 mm","compat":"Olympus / Pentax · all models"},{"part":"BYCOLYALL2.8","desc":"Teflon reinforced tip, white, ID Ø 2.8 mm","compat":"Olympus · all models"},{"part":"BYCOLYALL3.2","desc":"Teflon reinforced tip, white, ID Ø 3.2 mm","compat":"Olympus · all models"},{"part":"BYCOLYALL3.7","desc":"Teflon reinforced tip, white, ID Ø 3.7 mm","compat":"Olympus · all models"},{"part":"BYCOLYALL4.2","desc":"Teflon reinforced tip, white, ID Ø 4.2 mm","compat":"Olympus · all models"}]},{"no":"03","ko":"흡인 채널","en":"Suction Channel","boot":false,"items":[{"part":"SUCOLYMJT3.7X1850","desc":"Teflon transparent tube, ID Ø 3.7 mm × 1850 mm","compat":"Olympus MJT"}]},{"no":"04","ko":"에어/워터 채널","en":"Air / Water Channel","boot":false,"items":[{"part":"AWCGNRALL1.2X1000","desc":"Transparent Teflon tube, Ø 1.2 mm × 1000 mm","compat":"Universal · all models"},{"part":"AWCGNRALL1.6X1000","desc":"Transparent Teflon tube, Ø 1.6 mm × 1000 mm","compat":"Universal · all models"},{"part":"AWCGNRALL2.0X1000","desc":"Transparent Teflon tube, Ø 2.0 mm × 1000 mm","compat":"Universal · all models"},{"part":"AWCGNRALL2.6X1000","desc":"Transparent Teflon tube, Ø 2.6 mm × 1000 mm","compat":"Universal · all models"},{"part":"AWCOLYGTR1.5X1000","desc":"Teflon reinforced tip, transparent, ID Ø 1.5 mm × 1000 mm","compat":"Olympus GTR"}]},{"no":"05","ko":"라이트가이드 번들","en":"Illumination Bundle","boot":false,"items":[{"part":"ILBGeneralALLBRO","desc":"Fiber-optic illumination bundle, all models — BRO type","compat":"Olympus / Fujinon / Pentax"},{"part":"ILBGeneralALLGAS","desc":"Fiber-optic illumination bundle, all models — GAS type","compat":"Olympus / Fujinon / Pentax"},{"part":"ILBGeneralALLCOL","desc":"Fiber-optic illumination bundle, all models — COL type","compat":"Olympus / Fujinon / Pentax"}]},{"no":"06","ko":"삽입관","en":"Insertion Tube","boot":false,"items":[{"part":"ITOLYCFQ140L12.8X1680","desc":"Coated flexible stainless steel, Ø 12.8 mm × 1680 mm","compat":"Olympus CFQ140L"},{"part":"ITOLYCFQ180I12.8X1240","desc":"Coated flexible stainless steel, Ø 12.8 mm × 1240 mm","compat":"Olympus CFQ180I"},{"part":"ITOLYTJF16011.5X1240","desc":"Coated flexible stainless steel, Ø 11.5 mm × 1240 mm","compat":"Olympus TJF160"},{"part":"ITOLYGIFQ14010.5X1050","desc":"Coated flexible stainless steel, Ø 10.5 mm × 1050 mm","compat":"Olympus GIFQ140"},{"part":"ITOLYGIF1409.8X1050","desc":"Coated flexible stainless steel, Ø 9.8 mm × 1050 mm","compat":"Olympus GIF140"},{"part":"ITOLYGIF1659.2X1030","desc":"Coated flexible stainless steel, Ø 9.2 mm × 1030 mm","compat":"Olympus GIF165"},{"part":"ITPTXEC2700K9.0X1060","desc":"Coated flexible stainless steel, Ø 9.0 mm × 1060 mm","compat":"Pentax EC2700K"},{"part":"ITOLYGIFP1608.6X1030","desc":"Coated flexible stainless steel, Ø 8.6 mm × 1030 mm","compat":"Olympus GIFP160"},{"part":"ITOLYGIF1608.8X1030","desc":"Coated flexible stainless steel, Ø 8.8 mm × 1030 mm","compat":"Olympus GIF160"},{"part":"ITGNRALL7.5X1050","desc":"Coated flexible stainless steel, Ø 7.5 mm × 1050 mm","compat":"Universal · all models"},{"part":"ITOLYBF1T1606.0X600","desc":"Coated flexible stainless steel, Ø 6.0 mm × 600 mm","compat":"Olympus BF1T160"},{"part":"ITOLYBF1605.5X600","desc":"Coated flexible stainless steel, Ø 5.5 mm × 600 mm","compat":"Olympus BF160"},{"part":"ITOLYBFP205.0X600","desc":"Coated flexible stainless steel, Ø 5.0 mm × 600 mm","compat":"Olympus BFP20"},{"part":"ITOLYLF24.0X600","desc":"Coated flexible stainless steel, Ø 4.0 mm × 600 mm","compat":"Olympus LF2"},{"part":"ITOLYENFP43.8X330","desc":"Coated flexible stainless steel, Ø 3.8 mm × 330 mm","compat":"Olympus ENFP4"},{"part":"ITMCHENF33.2X330","desc":"Coated flexible stainless steel, Ø 3.2 mm × 330 mm","compat":"Machida ENF3"}],"note_ko":"Fujinon · Pentax용 메탈 커넥터 사양의 삽입관은 요청 시 견적에 함께 안내드립니다.","note_en":"Insertion tubes with a metal connector for Fujinon / Pentax are available on request — confirmed in the written quotation."},{"no":"07","ko":"범용 라이트가이드 튜브","en":"Umbilical Light Guide Tube","boot":false,"items":[{"part":"LGOLYMJT13.0X1446","desc":"Coated flexible stainless steel, Ø 13.0 mm × 1446 mm","compat":"Olympus MJT"},{"part":"LGPTXMJT14.2X1445","desc":"Coated flexible stainless steel, Ø 14.2 mm × 1445 mm","compat":"Pentax MJT"},{"part":"LGPTXMJT","desc":"Fujinon Y-size, Ø 18.5 mm / 9.5 mm × 1550 mm","compat":"Fujinon · Y-size"}]},{"no":"08","ko":"벤딩 러버","en":"Bending Rubber","boot":false,"items":[{"part":"BRGNRALL12.9","desc":"Bending rubber section, Ø 12.9 mm","compat":"Universal · all models"},{"part":"BRGNRALL10.5","desc":"Bending rubber section, Ø 10.5 mm","compat":"Universal · all models"},{"part":"BRGNRALL9.8","desc":"Bending rubber section, Ø 9.8 mm","compat":"Universal · all models"},{"part":"BRGNRALL9.3","desc":"Bending rubber section, Ø 9.3 mm","compat":"Universal · all models"},{"part":"BRGNRALL9.0","desc":"Bending rubber section, Ø 9.0 mm","compat":"Universal · all models"},{"part":"BRGNRALL8.5","desc":"Bending rubber section, Ø 8.5 mm","compat":"Universal · all models"},{"part":"BRGNRALL8.0","desc":"Bending rubber section, Ø 8.0 mm","compat":"Universal · all models"},{"part":"BRGNRALL7.5","desc":"Bending rubber section, Ø 7.5 mm","compat":"Universal · all models"},{"part":"BRGNRALL7.0","desc":"Bending rubber section, Ø 7.0 mm","compat":"Universal · all models"},{"part":"BRGNRALL6.0","desc":"Bending rubber section, Ø 6.0 mm","compat":"Universal · all models"},{"part":"BRGNRALL5.3","desc":"Bending rubber section, Ø 5.3 mm","compat":"Universal · all models"},{"part":"BRGNRALL5.0","desc":"Bending rubber section, Ø 5.0 mm","compat":"Universal · all models"},{"part":"BRBGNRALL4.0","desc":"Bending rubber section, Ø 4.0 mm","compat":"Universal · all models"},{"part":"BRBGNRALL3.6","desc":"Bending rubber section, Ø 3.6 mm","compat":"Universal · all models"},{"part":"BRBGNRALL3.2","desc":"Bending rubber section, Ø 3.2 mm","compat":"Universal · all models"},{"part":"BRBGNRALL2.3","desc":"Bending rubber section, Ø 2.3 mm","compat":"Universal · all models"}]},{"no":"09","ko":"각도 조절 코일파이프","en":"Angulation Coil Pipe","boot":false,"items":[{"part":"CPGNRALL0.8","desc":"AISI 304 stainless steel coil pipe, Ø 0.8 mm","compat":"Universal · all models"},{"part":"CPGNRALL1.2","desc":"AISI 304 stainless steel coil pipe, Ø 1.2 mm","compat":"Universal · all models"},{"part":"CPGNRALL1.5","desc":"AISI 304 stainless steel coil pipe, Ø 1.5 mm","compat":"Universal · all models"},{"part":"CPGNRALL1.7","desc":"AISI 304 stainless steel coil pipe, Ø 1.7 mm","compat":"Universal · all models"}]},{"no":"10","ko":"벤딩 메시","en":"Bending Mesh","boot":false,"items":[{"part":"BMGNRALL13.8","desc":"AISI 304 stainless steel bending mesh, Ø 13.8 mm","compat":"Universal · all models"},{"part":"BMGNRALL12.9","desc":"AISI 304 stainless steel bending mesh, Ø 12.9 mm","compat":"Universal · all models"},{"part":"BMGNRALL11.5","desc":"AISI 304 stainless steel bending mesh, Ø 11.5 mm","compat":"Universal · all models"},{"part":"BMGNRALL10.5","desc":"AISI 304 stainless steel bending mesh, Ø 10.5 mm","compat":"Universal · all models"},{"part":"BMGNRALL9.8","desc":"AISI 304 stainless steel bending mesh, Ø 9.8 mm","compat":"Universal · all models"},{"part":"BMGNRALL9.5","desc":"AISI 304 stainless steel bending mesh, Ø 9.5 mm","compat":"Universal · all models"},{"part":"BMGNRALL9.2","desc":"AISI 304 stainless steel bending mesh, Ø 9.2 mm","compat":"Universal · all models"},{"part":"BMGNRALL8.5","desc":"AISI 304 stainless steel bending mesh, Ø 8.5 mm","compat":"Universal · all models"},{"part":"BMGNRALL8.0","desc":"AISI 304 stainless steel bending mesh, Ø 8.0 mm","compat":"Universal · all models"},{"part":"BMGNRALL7.5","desc":"AISI 304 stainless steel bending mesh, Ø 7.5 mm","compat":"Universal · all models"},{"part":"BMGNRALL7.0","desc":"AISI 304 stainless steel bending mesh, Ø 7.0 mm","compat":"Universal · all models"},{"part":"BMGNRALL6.5","desc":"AISI 304 stainless steel bending mesh, Ø 6.5 mm","compat":"Universal · all models"},{"part":"BMGNRALL6.0","desc":"AISI 304 stainless steel bending mesh, Ø 6.0 mm","compat":"Universal · all models"}]},{"no":"11","ko":"각도 조절 와이어","en":"Angulation Wire","boot":false,"items":[{"part":"AWGNRALL0.25","desc":"Stainless steel angulation wire, Ø 0.25 mm · per meter","compat":"Universal · all models"},{"part":"AWGNRALL0.30","desc":"Stainless steel angulation wire, Ø 0.30 mm · per meter","compat":"Universal · all models"},{"part":"AWGNRALL0.40","desc":"Stainless steel angulation wire, Ø 0.40 mm · per meter","compat":"Universal · all models"},{"part":"AWGNRALL0.50","desc":"Stainless steel angulation wire, Ø 0.50 mm · per meter","compat":"Universal · all models"},{"part":"AWGNRALL0.55","desc":"Stainless steel angulation wire, Ø 0.55 mm · per meter","compat":"Universal · all models"},{"part":"AWGNRALL0.65","desc":"Stainless steel angulation wire, Ø 0.65 mm · per meter","compat":"Universal · all models"}]},{"no":"12","ko":"에어/워터 노즐","en":"Air / Water Nozzle","boot":false,"items":[{"part":"AWNOLYGAS","desc":"AISI 304 stainless steel — GAS type","compat":"Olympus · all models"},{"part":"AWNOLYCOL","desc":"AISI 304 stainless steel — COL type","compat":"Olympus · all models"}]},{"no":"13","ko":"라이트가이드 케이블","en":"Light Guide Cable","boot":false,"items":[{"part":"LGCSTZGNRMJT","desc":"Light guide cable, 2300 mm","compat":"Universal · MJT"},{"part":"LGCSTZGNRMJT","desc":"Light guide cable, 3000 mm","compat":"Universal · MJT"}]},{"no":"14","ko":"리크 테스터","en":"Leakage Tester","boot":false,"items":[{"part":"LKTOLYHDLALL","desc":"Handle with manometer, Olympus connector tip","compat":"Olympus"},{"part":"LKTPTXHDLALL","desc":"Handle with manometer, Pentax connector tip","compat":"Pentax"},{"part":"LKTFUJHDLALL","desc":"Handle with manometer, Fujinon connector tip","compat":"Fujinon"}]},{"no":"15","ko":"워터 보틀","en":"Water Bottle","boot":false,"items":[{"part":"WBOLY","desc":"Autoclavable — Olympus 140 / 160 / 260 compatible","compat":"Olympus 140 / 160 / 260 series"},{"part":"WBFJ","desc":"Water bottle — Fujinon","compat":"Fujinon"}]},{"no":"16","ko":"에어/워터·흡인 밸브","en":"Air / Water & Suction Valve","boot":false,"items":[{"part":"AW0010","desc":"Air/water valve — Olympus 140 / 160 / 180 series","compat":"Olympus 140 / 160 / 180 series"},{"part":"SW0020","desc":"Suction valve — Olympus 140 / 160 / 180 series","compat":"Olympus 140 / 160 / 180 series"},{"part":"AW0030","desc":"Air/water valve — Olympus 100 / 130 series","compat":"Olympus 100 / 130 series"},{"part":"SW0040","desc":"Suction valve — Olympus 100 / 130 series","compat":"Olympus 100 / 130 series"}]},{"no":"17","ko":"코일파이프 어셈블리","en":"Coil Pipe Assembly","boot":false,"items":[{"part":"OCPA1001","desc":"Coil pipe assembly, insertion tube section","compat":"Olympus GIF-H260"},{"part":"OCPA1002","desc":"Coil pipe assembly, insertion tube section","compat":"Olympus GIF-Q260"},{"part":"OCPA1003","desc":"Coil pipe assembly, insertion tube section","compat":"Olympus GIF-XQ260"},{"part":"OCPA1004","desc":"Coil pipe assembly, insertion tube section","compat":"Olympus GIF-H180"},{"part":"OCPA1005","desc":"Coil pipe assembly, insertion tube section","compat":"Olympus GIF-Q180"},{"part":"OCPA1006","desc":"Coil pipe assembly, insertion tube section","compat":"Olympus GIF-Q160"},{"part":"OCPA1007","desc":"Coil pipe assembly, insertion tube section","compat":"Olympus CF-Q260AI"},{"part":"OCPA1008","desc":"Coil pipe assembly, insertion tube section","compat":"Olympus CF-H260AI"},{"part":"OCPA1009","desc":"Coil pipe assembly, insertion tube section","compat":"Olympus CF-H180"},{"part":"OCPA1010","desc":"Coil pipe assembly, insertion tube section","compat":"Olympus CF-Q180"},{"part":"OCPA1011","desc":"Coil pipe assembly, insertion tube section","compat":"Olympus PCF-Q180"},{"part":"OCPA1012","desc":"Coil pipe assembly, insertion tube section","compat":"Olympus CF-Q160"}]},{"no":"18","ko":"스트레스 부트","en":"Stress Boot","boot":true,"items":[{"size":"9.8 mm","models":"GIF-H260 / GIF-Q240Z / GIF-H180 / GIF-Q145 / GIF-140 / GIF-XQ40 / GIF-E3"},{"size":"9.2 mm","models":"GIF-Q260 / GIF-Q165"},{"size":"9.0 mm","models":"GIF-XQ260 / GIF-P3 / GIF-P10 / GIF-PQ20 / GIF-P30"}],"note_ko":"삽입관과 컨트롤 바디를 이어 주는 스트레스 부트입니다. 호환 기종은 삽입관 직경 기준으로 묶어 표기했습니다.","note_en":"Stress boot — insertion tube to control body. Compatibility is grouped by insertion tube diameter."}]</script>
+
 <script src="assets/i18n.js"></script>
 <script>
 (function () {
   'use strict';
-  var i18n = window.SaeboI18n.init({ page: 'global-trading' });
+  var i18n = window.SaeboI18n.init({ page: 'global-trading', onLang: gtmModalLang });
 
   var hdr = document.getElementById('hdr');
   function onScroll() {
@@ -522,6 +627,103 @@ body.en .ecat__en{display:none}
   alignHash();
   window.addEventListener('load', function () { window.setTimeout(alignHash, 80); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { window.setTimeout(alignHash, 40); });
+  /* ---- v22b: category parts modal (18 categories · 114 items, no prices) ---- */
+  var GTM = document.getElementById('ecat-modal');
+  var gtmData = null, gtmCur = null, gtmLast = null;
+
+  function gtmLoad() {
+    if (gtmData) return gtmData;
+    try { gtmData = JSON.parse(document.getElementById('gt-parts-data').textContent); } catch (e) { gtmData = []; }
+    return gtmData;
+  }
+  function gtmEsc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function gtmIsEn() { return document.body.classList.contains('en'); }
+
+  function gtmRender() {
+    if (!GTM || !gtmCur) return;
+    var en = gtmIsEn(), c = gtmCur, n = c.items.length;
+    document.getElementById('gtm-no').textContent = c.no;
+    document.getElementById('gtm-count').textContent = en ? (n + (n === 1 ? ' item' : ' items')) : (n + '품목');
+    document.getElementById('gtm-title').textContent = en ? c.en : c.ko;
+    document.getElementById('gtm-sub').textContent = en ? ('Category ' + c.no) : c.en;
+    var use = document.getElementById('gtm-use');
+    if (use) use.setAttribute('href', '#ill-' + c.no);
+    var L = en
+      ? { part: 'Part no.', desc: 'Description', compat: 'Compatible models', size: 'Size' }
+      : { part: '품번', desc: '규격 · 설명', compat: '호환 기종', size: '규격(직경)' };
+    var head, rows;
+    if (c.boot) {
+      head = '<tr><th scope="col">' + L.size + '</th><th scope="col">' + L.compat + '</th></tr>';
+      rows = c.items.map(function (it) {
+        return '<tr><td data-label="' + gtmEsc(L.size) + '"><span class="gtm__pn">' + gtmEsc(it.size) + '</span></td><td data-label="' + gtmEsc(L.compat) + '">' + gtmEsc(it.models) + '</td></tr>';
+      }).join('');
+    } else {
+      head = '<tr><th scope="col">' + L.part + '</th><th scope="col">' + L.desc + '</th><th scope="col">' + L.compat + '</th></tr>';
+      rows = c.items.map(function (it) {
+        return '<tr><td data-label="' + gtmEsc(L.part) + '"><span class="gtm__pn">' + gtmEsc(it.part) + '</span></td><td data-label="' + gtmEsc(L.desc) + '">' + gtmEsc(it.desc) + '</td><td data-label="' + gtmEsc(L.compat) + '">' + gtmEsc(it.compat) + '</td></tr>';
+      }).join('');
+    }
+    document.getElementById('gtm-tblwrap').innerHTML = '<table class="gtm__tbl" data-mode="' + (c.boot ? 'boot' : 'part') + '"><thead>' + head + '</thead><tbody>' + rows + '</tbody></table>';
+    var note = document.getElementById('gtm-note');
+    var noteTxt = en ? (c.note_en || '') : (c.note_ko || '');
+    if (noteTxt) { note.textContent = noteTxt; note.hidden = false; } else { note.textContent = ''; note.hidden = true; }
+    var bodyTxt = en
+      ? 'Category: ' + c.no + ' ' + c.en + '\nPart number / quantity / endoscope model:\n\nCompany / country:\n'
+      : '카테고리: ' + c.no + ' ' + c.ko + ' (' + c.en + ')\n품번 / 수량 / 내시경 기종:\n\n회사 / 국가:\n';
+    var subj = '[Endoscope] Quotation / Catalogue request — ' + c.en + ' (' + c.no + ')';
+    document.getElementById('gtm-quote').setAttribute('href',
+      'mailto:a01041425098@gmail.com?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(bodyTxt));
+  }
+
+  function gtmModalLang() { if (GTM && !GTM.hidden) gtmRender(); }
+
+  function gtmClose() {
+    if (!GTM || GTM.hidden) return;
+    GTM.hidden = true;
+    document.documentElement.classList.remove('gtm-open');
+    document.documentElement.style.setProperty('--gtm-sbw', '0px');
+    if (gtmLast && typeof gtmLast.focus === 'function') gtmLast.focus();
+  }
+
+  function gtmKey(e) {
+    if (!GTM || GTM.hidden) return;
+    if (e.key === 'Escape') { e.preventDefault(); gtmClose(); return; }
+    if (e.key === 'Tab') {
+      var f = GTM.querySelectorAll('button, a[href]');
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+
+  function gtmOpen(no, trigger) {
+    var data = gtmLoad(), found = null;
+    for (var i = 0; i < data.length; i++) if (data[i].no === no) found = data[i];
+    if (!found) return;
+    gtmCur = found; gtmLast = trigger || document.activeElement;
+    gtmRender();
+    var sbw = window.innerWidth - document.documentElement.clientWidth;
+    document.documentElement.style.setProperty('--gtm-sbw', (sbw > 0 ? sbw : 0) + 'px');
+    GTM.hidden = false;
+    document.documentElement.classList.add('gtm-open');
+    var sc = document.getElementById('gtm-scroll'); if (sc) sc.scrollTop = 0;
+    var x = GTM.querySelector('.gtm__x'); if (x) x.focus();
+  }
+
+  if (GTM) {
+    Array.prototype.slice.call(document.querySelectorAll('.ecat')).forEach(function (b) {
+      b.addEventListener('click', function () { gtmOpen(b.getAttribute('data-cat'), b); });
+    });
+    GTM.addEventListener('click', function (e) {
+      var t = e.target.closest ? e.target.closest('[data-close]') : null;
+      if (t) { e.preventDefault(); gtmClose(); }
+    });
+    document.addEventListener('keydown', gtmKey);
+  }
+
 })();
 </script>
 </body>
