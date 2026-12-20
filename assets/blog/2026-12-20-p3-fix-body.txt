@@ -1,0 +1,114 @@
+<p>&nbsp;</p><div class="separator" style="clear: both; text-align: center;"><div class="BLOG_html_snippet"><div style="text-align: left;"><p><em>Guest at 11 p.m. wants twenty minutes with the lights down. No attendant on shift. No one at the desk.</em></p>
+
+<p>A hotel spa, a resort lounge or a premium gym does not lose money on wellness because guests do not want it. It loses money because the equipment needs someone standing next to it. A payment module that starts the session, and a machine that ends it by itself, is the difference between a piece of equipment in a back room and a station that earns overnight, on a Sunday, with nobody on the floor.</p>
+
+<p>That is the design brief behind every unit SAEBO&nbsp;ENERGY builds: <strong>BogleBogle O2BOT</strong> self-service oxygen bars, the <strong>O2JOY</strong> 1.3&nbsp;ATA wellness capsule line, and <strong>OXYPET</strong> rest chambers for animals.</p>
+
+<div style="text-align: center;"><img alt="O2JOY 1.3 ATA wellness capsule in a hotel wellness suite — SAEBO ENERGY" border="0" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiN3f5grzG33-1TPd9UfvBRtwae4W8mC4PTKgcBezzUHILVIck7bvkZ32Dku6sS-_qLAdjk6pdoLdIpso7zK2IcxTLYx7IAWVceDuaYIOq4NbByHoSEJlEUTIjXQXcCxSUz9fhFxOclVVbyH_kyHgS_wBPk6O_WSofRKVpURBZ__YYR-UEJEs-74gdEl8Zo/s1200/zenoxy_luxury_01.png" style="height: auto; max-width: 100%;" /></div>
+<p style="color: #555555; font-size: 90%; text-align: center;">Product visual — the O2JOY 1.3&nbsp;ATA capsule in a hotel wellness suite. Ten factory finishes, automatic door on GENOXY, 2.5&nbsp;×&nbsp;1.3&nbsp;m including the concentrator.</p>
+
+<h2>What “unmanned” means in this line</h2>
+<p>Not a coin slot bolted onto a machine that was designed for an attendant. Three steps, run by the guest:</p>
+<ol>
+<li><strong>Payment. Card, bill or coin. The guest pays at the unit — a screen confirms and the session starts.</strong></li>
+<li><strong>Session.</strong> The timer and the unit guide the guest through it. No attendant, no queue, no explanation at the desk.</li>
+<li><strong>End.</strong> When the paid time is over the unit stops itself. On a chamber, it releases pressure and decompresses to ambient automatically.</li>
+</ol>
+<p>Available across the range: BogleBogle O2BOT, the O2JOY chamber models and OXYPET. On the chamber line the module works with the existing controller, so a venue can open with an attended room and turn the same units self-service later without replacing hardware.</p>
+
+<h2>Three ticket sizes for one lounge</h2>
+<p>A lobby does not need a capsule; a VIP spa suite does not need only a counter unit. The point is to put the right ticket in the right square metre.</p>
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; font-size: 95%; width: 100%;">
+<tbody>
+<tr style="background: #f3efe7;">
+<th align="left">Unit</th>
+<th align="left">What the guest gets</th>
+<th align="left">Footprint</th>
+<th align="left">Reference EXW price</th>
+</tr>
+<tr>
+<td><strong>BogleBogle O2BOT</strong><br />model SB-OB-03S</td>
+<td>Four illuminated oxygen water columns — red, blue, green, yellow, each on its own flow dial. Membrane oxygen generator inside, working from room air: no cylinder to deliver or store. Card / bill / coin terminal with a screen.</td>
+<td>Counter-top. Also supplied on a branded cabinet base, or on a wheeled trolley for one or two units.</td>
+<td>from <strong>USD&nbsp;900</strong> ref. ex-works<br />KRW 1.2M ex-VAT</td>
+</tr>
+<tr>
+<td><strong>O2JOY capsule</strong><br />GENOXY · IOXY · FREOXY · CHAMELEON</td>
+<td>One guest, 20–40 minutes, 1.0–1.3&nbsp;atm gauge (up to 1.3&nbsp;ATA, 0.275&nbsp;bar max working pressure), 21–45&nbsp;% oxygen in the chamber with the oxygen concentrator (21–70&nbsp;% with cylinder feed). Automatic door on GENOXY; ten factory colours.</td>
+<td>2,030 × 790 × 850&nbsp;mm body, 185&nbsp;kg steel. 2.5 × 1.3&nbsp;m floor area including the concentrator (≈3.25&nbsp;m²).</td>
+<td><strong>USD&nbsp;13,000</strong> reference<br />MOQ 3 · 30–60 days</td>
+</tr>
+<tr>
+<td><strong>OXYPET</strong><br />pet rest chamber</td>
+<td>One animal, 10–20 minutes, 1.0–1.3&nbsp;atm, clear observation dome and interior light, panel staff can read at a glance. Pet hotels, grooming salons, veterinary practices.</td>
+<td>1,100 × 1,050 × 780&nbsp;mm, 75&nbsp;kg steel. 1.5 × 1.3&nbsp;m including the concentrator.</td>
+<td><strong>USD&nbsp;11,000</strong> reference<br />MOQ 3 · 30–60 days</td>
+</tr>
+</tbody>
+</table>
+<p style="color: #555555; font-size: 90%;">Reference prices, EXW Busan, ex-VAT. Not a firm quotation: unit prices are negotiable by order volume and are confirmed in the proforma invoice. FOB Busan quoted on request. Options (concentrator, interior fit-out, custom colour) are priced separately.</p>
+
+<h2>The arithmetic a hotel actually asks about</h2>
+<p>Three numbers decide whether a unit goes into the lounge: what a session sells for, how many sessions it runs in a week with nobody on the floor, and what the hardware costs before the first session is sold.</p>
+<ul>
+<li><strong>No marginal labour.</strong> The station has no shift cost. Every session sold is revenue minus electricity and filter service — not revenue minus an attendant’s hour.</li>
+<li><strong>Session price benchmark.</strong> Oxygen-bar operators in the US commonly price a session in the USD&nbsp;10–30 band, and published oxygen-bar packages there list from USD&nbsp;1,495 for a single-guest unit to USD&nbsp;11,295–14,795 for four-station counters. A four-column O2BOT at the reference price above sits at roughly a quarter of the smaller of those four-station packages, before a single session is sold.</li>
+<li><strong>An illustration, not a promise.</strong> One O2BOT at USD&nbsp;900 reference: about 45 sessions at USD&nbsp;20, or 90 sessions at USD&nbsp;10, covers the hardware. At two paid sessions a day that is weeks, not seasons. Your pricing, your utilisation, your market — run the arithmetic with your own numbers.</li>
+<li><strong>A chamber is a bigger ticket per session</strong> — a private 20–40 minute capsule in a suite, in ten factory finishes, reading as part of the room rather than as equipment parked in it.</li>
+</ul>
+
+<div style="text-align: center;"><img alt="BogleBogle O2BOT self-service oxygen bar on a hotel spa VIP lounge table — four illuminated water columns and a card/bill/coin payment terminal" border="0" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjF2F1Ls9RUHRzoZXg4-lfDzPhws3alwxw2HwpMSK-FTY56Owkh1HFw5Qxv3OoZKCTktu7Tft-Ot2h70o1_gkYfI04zCZaTgHHwibQtzKuSCWZd5QyafCY9Ow3jMCSCDXBlkLYTuuydgGWeSospaTZtDmLusHWHUyD1hVUUbnf4XaiMCUkBuFPAjupfDycs/s1200/30_%EC%9E%90%EC%82%ACSAEBO_%EC%98%A4%ED%88%AC%EB%B4%87_%ED%98%B8%ED%85%94%EC%8A%A4%ED%8C%8CVIP%EB%9D%BC%EC%9A%B4%EC%A7%80_%EB%9F%AD%EC%85%94%EB%A6%AC%EB%B0%B0%EA%B2%BD.png" style="height: auto; max-width: 100%;" /></div>
+<p style="color: #555555; font-size: 90%; text-align: center;">Product visual — BogleBogle O2BOT on a hotel spa VIP lounge table: four illuminated columns, a card / bill / coin terminal, and the generator inside the housing.</p>
+
+<h2>1.3 ATA — and the 4-layer safety design</h2>
+<p>The pressure band is not a marketing number. It is where single-user wellness chambers are sold and regulated in the markets we export to, and it is where the safety hardware is designed to stop. On the chamber line, the 4-layer safety design:</p>
+<ol>
+<li><strong>Mechanical safety relief valve.</strong> A spring-loaded valve releases at a set pressure, independently of the electronics.</li>
+<li><strong>Electronic auto-release.</strong> The controller vents automatically at the end of a session — including a self-service session whose paid time has run out — or on any out-of-range reading.</li>
+<li><strong>Power-loss auto-release.</strong> If mains power is cut, the chamber returns to ambient pressure without an operator.</li>
+<li><strong>Manual emergency depressurization valve.</strong> A hand-operated valve lets a person lower the pressure at any time, with no power and no electronics involved.</li>
+</ol>
+<p>1.3&nbsp;atm gauge is about 0.3&nbsp;bar — under the 0.5&nbsp;bar line where the EU Pressure Equipment Directive starts to apply, and inside the band single-user chambers are commonly capped at in the US, Japan and Korea. The body is 185&nbsp;kg of steel with a Ø750&nbsp;mm bore; every unit is assembled, inspected and pressure-tested at our Daejeon plant, and the test documentation travels with the unit.</p>
+
+<h2>Quiet rooms, not clinic rooms</h2>
+<p>A spa lounge has a soundtrack, a temperature and a design language. The equipment has to disappear into all three.</p>
+<ul>
+<li><strong>No cylinder logistics, if you choose the concentrator.</strong> The concentrator option removes gas delivery and storage from the property, and with it the cylinder handling in the room. Where cylinder or liquid supply is available it stays the higher-purity route — the chamber line supports both on the same panel.</li>
+<li><strong>The numbers come before the order.</strong> Noise level, heat load and lift access are confirmed by site survey against the final specification sheet, so a hotel engineering team can sign off on what will actually sit in the room.</li>
+<li><strong>Floor area, not floor space.</strong> 2.5 × 1.3&nbsp;m including the concentrator for a chamber — about the footprint of a daybed and a side table.</li>
+<li><strong>220&nbsp;V&nbsp;AC (±10&nbsp;%); 110&nbsp;V build on request.</strong> Ten factory colours including two-tone, with badge and label customisation for the venue.</li>
+</ul>
+
+<h2>What a buyer gets from us</h2>
+<ul>
+<li><strong>Pricing and terms.</strong> Reference EXW Busan prices as above, negotiable by order volume. Chambers: MOQ 3 units, 30–60 days. A first order can be a single unit for demonstration. T/T, terms negotiable by volume and stated in the quotation.</li>
+<li><strong>Installation and training at a distance.</strong> Remote video inspection, operator training for your team, and troubleshooting support — no on-site visit required, so a first unit can be commissioned in a market we have never shipped to.</li>
+<li><strong>Documents.</strong> Specification sheet, drawings, test reports and labelling artwork for your own registration.</li>
+<li><strong>Korean registration.</strong> KC / RRA electromagnetic registration <strong>R-R-S9Z-O2JOY</strong>, granted 11 December 2026, covering O2JOY GENOXY and the derivative models iOXY, FREOXY, Khan-Odyssey, CHAMELEON and OXYPET. Units are built at our KGMP-covered plant in Daejeon. BogleBogle O2BOT is a separate product line — its registration status for your market is confirmed on request rather than assumed.</li>
+<li><strong>Territory.</strong> Non-exclusive to start; exclusive by agreement after an agreed volume.</li>
+</ul>
+
+<h2>How to start</h2>
+<ol>
+<li><strong>Choose the unit</strong> — chamber, counter bar or pet chamber; supply route, colour and voltage for your market.</li>
+<li><strong>Sample or dealer order</strong> — one unit for demonstration, or the first distributor order.</li>
+<li><strong>Quotation and proforma</strong> — written quotation, proforma invoice and shipping schedule.</li>
+</ol>
+
+<h2>Contact</h2>
+<p><strong>SAEBO&nbsp;ENERGY Co., Ltd.</strong><br />
+Robert Kim — Export &amp; overseas partnership<br />
+<a href="mailto:a01041425098@gmail.com">a01041425098@gmail.com</a><br />
+116-1 Beotkkot-gil, Daedeok-gu, Daejeon, South Korea<br />
+T +82-1522-1506<br />
+Buyer catalogue on <strong>buyKOREA</strong> · <a href="https://sebo-o2joy.blogspot.com/">sebo-o2joy.blogspot.com</a></p>
+
+<p style="background:#eef4ff;border-left:4px solid #1c5fd6;padding:12px 16px;margin:20px 0;"><strong>Request a quotation / consultation →</strong> <a href="https://sbenergy.co.kr/?topic=chamber#contact">sbenergy.co.kr — quote &amp; consultation form</a><br /><span style="color:#555555;font-size:90%;">No account or sign-up needed: fill the form, or write to a01041425098@gmail.com. Robert Kim answers in English.</span></p><h2>Also on this blog</h2>
+<ul>
+<li><a href="https://sebo-o2joy.blogspot.com/2026/12/sebo-energy-korean-oxygen-chamber-manufacturer.html">SAEBO ENERGY (Est. 1997): Direct Korean Manufacturer of 1.3 ATA Hard-Type Chambers</a></li>
+<li><a href="https://sebo-o2joy.blogspot.com/2026/12/o2joy-chameleon-oxypet-export-specifications.html">Product Lineup &amp; Export Specs: O2JOY CHAMELEON (10 Custom Colors) &amp; OXYPET</a></li>
+</ul>
+
+<p style="border-top: 1px solid #ddd; color: #555555; font-size: 90%; padding-top: 12px;"><strong>This product is designed for general wellness and relaxation, not as a medical device.</strong> O2JOY, OXYPET and BogleBogle O2BOT are wellness and recovery equipment, and no health outcome is claimed for them. Reference prices are EXW, ex-VAT, and are not an offer; the proforma invoice and sales contract govern.</p>
+</div></div></div><br />
