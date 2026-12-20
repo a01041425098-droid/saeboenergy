@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>세보에너지 SAEBO ENERGY — 홈으로 이동 안내</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://sbenergy.co.kr/">
+<meta http-equiv="refresh" content="0; url=https://sbenergy.co.kr/">
+<meta name="theme-color" content="#0B192C">
+<link rel="icon" href="https://sbenergy.co.kr/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="https://sbenergy.co.kr/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="https://sbenergy.co.kr/assets/apple-touch-icon.png">
+<script>window.location.replace('https://sbenergy.co.kr/');</script>
+<style>
+  :root{
+    --navy:#0B192C; --navy-2:#112542; --navy-3:#16304F;
+    --gold:#C9A96A; --gold-light:#E4CE9E;
+    --ink:#0E1B2C; --body:#4C5D73; --muted:#8494A8;
+    --line:#E3E8EF; --paper:#F6F8FB;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; min-height:100vh; display:flex; flex-direction:column;
+    font-family:'Inter','Noto Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI','Malgun Gothic',sans-serif;
+    color:var(--ink); background:
+      radial-gradient(1100px 520px at 50% -10%, #EAF0F8 0%, rgba(234,240,248,0) 62%),
+      #FFFFFF;
+    font-size:16px; line-height:1.66; word-break:keep-all; overflow-wrap:anywhere;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  img{display:block; max-width:100%}
+  .skip{position:absolute; left:-9999px; top:0; background:#fff; color:var(--navy); padding:10px 16px; z-index:100}
+  .skip:focus{left:16px; top:16px}
+
+  /* header */
+  .hdr{background:var(--navy); border-bottom:1px solid rgba(255,255,255,.08)}
+  .hdr__in{width:min(1120px,90vw); margin:0 auto; height:76px; display:flex; align-items:center; justify-content:space-between; gap:16px}
+  .logo{display:inline-flex; align-items:center; text-decoration:none}
+  .logo img{height:40px; width:auto}
+  .hdr__tel{color:rgba(238,244,252,.82); text-decoration:none; font-size:14px; font-weight:600; letter-spacing:.02em; white-space:nowrap}
+  .hdr__tel b{color:var(--gold-light); font-weight:700; margin-right:6px}
+
+  /* main */
+  main{flex:1; display:flex; align-items:center; justify-content:center; padding:56px 5vw 64px}
+  .card{
+    width:min(640px,100%); background:#fff; border:1px solid var(--line); border-radius:22px;
+    box-shadow:0 22px 48px rgba(11,25,44,.09); padding:clamp(34px,5vw,56px) clamp(24px,4.5vw,52px);
+    text-align:center;
+  }
+  .badge{
+    display:inline-flex; align-items:center; gap:8px; padding:7px 14px; border-radius:999px;
+    background:var(--paper); border:1px solid var(--line); color:var(--navy-3);
+    font-size:12.5px; font-weight:700; letter-spacing:.08em; margin-bottom:22px;
+  }
+  .badge i{width:7px; height:7px; border-radius:50%; background:var(--gold); display:inline-block}
+  .bar{width:52px; height:3px; border-radius:2px; background:var(--gold); margin:0 auto 22px}
+  h1{
+    margin:0 0 14px; color:var(--navy);
+    font-family:'Plus Jakarta Sans','Noto Sans KR',system-ui,sans-serif;
+    font-size:clamp(22px,3.4vw,30px); line-height:1.32; letter-spacing:-.02em; font-weight:800;
+  }
+  .lead{margin:0 auto 30px; max-width:30em; color:var(--body); font-size:clamp(14.5px,1.7vw,16px)}
+  .lead strong{color:var(--navy); font-weight:700}
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:10px;
+    min-height:52px; padding:0 30px; border-radius:999px;
+    background:var(--navy); color:#fff; text-decoration:none;
+    font-size:15.5px; font-weight:700; letter-spacing:.01em;
+    box-shadow:0 12px 26px rgba(11,25,44,.22);
+    transition:background .22s, transform .22s, box-shadow .22s;
+  }
+  .btn svg{width:16px; height:16px; flex:0 0 auto}
+  .btn:hover{background:var(--navy-3); transform:translateY(-1px); box-shadow:0 16px 30px rgba(11,25,44,.26)}
+  .btn:focus-visible{outline:2px solid var(--gold); outline-offset:3px}
+  .hint{margin:16px 0 0; color:var(--muted); font-size:13px}
+  .hint a{color:var(--navy-3); font-weight:600; text-decoration:underline; text-underline-offset:3px}
+
+  /* footer */
+  .ftr{background:var(--navy); color:rgba(226,235,247,.72); font-size:12.5px}
+  .ftr__in{width:min(1120px,90vw); margin:0 auto; padding:18px 0; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px 18px}
+  .ftr b{color:#fff; font-weight:600}
+  .ftr a{color:rgba(226,235,247,.82); text-decoration:none}
+  .ftr a:hover{color:var(--gold-light)}
+
+  @media (max-width:560px){
+    .hdr__in{height:64px}
+    .logo img{height:34px}
+    .hdr__tel{display:none}
+    main{padding:36px 5vw 44px}
+    .btn{width:100%; padding:0 18px}
+  }
+  @media (prefers-reduced-motion:reduce){ .btn{transition:none} }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="hdr">
+  <div class="hdr__in">
+    <a class="logo" href="https://sbenergy.co.kr/" aria-label="세보에너지 SAEBO ENERGY 홈">
+      <img src="https://sbenergy.co.kr/assets/logo-saebo-horizontal-reverse.png" alt="세보에너지 SAEBO ENERGY" width="172" height="40">
+    </a>
+    <a class="hdr__tel" href="tel:+8215221506"><b>TEL</b>1522-1506</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="card" aria-labelledby="ttl">
+    <span class="badge"><i></i>SAEBO ENERGY</span>
+    <div class="bar" aria-hidden="true"></div>
+    <h1 id="ttl">세보에너지 홈페이지로 이동합니다</h1>
+    <p class="lead">요청하신 주소는 변경되었거나 <strong>찾을 수 없는 페이지</strong>입니다.<br>잠시 후 세보에너지 공식 홈페이지로 자동으로 이동합니다.</p>
+    <a class="btn" href="https://sbenergy.co.kr/">
+      세보에너지 홈으로 이동하기
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>
+    </a>
+    <p class="hint">자동으로 이동하지 않으면 <a href="https://sbenergy.co.kr/">https://sbenergy.co.kr/</a> 를 눌러 주세요.</p>
+  </section>
+</main>
+
+<footer class="ftr">
+  <div class="ftr__in">
+    <span>© 2026 <b>SAEBO ENERGY Co., Ltd.</b> All rights reserved.</span>
+    <span>대전광역시 대덕구 벚꽃길 116-1 · <a href="tel:+8215221506">T. 1522-1506</a></span>
+  </div>
+</footer>
+</body>
+</html>
