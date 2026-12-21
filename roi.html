@@ -176,8 +176,8 @@
       <!-- INPUTS -->
       <div class="panel">
         <h2 data-en="1 · Choose a model and set the numbers">1 · 모델을 고르고 숫자를 넣으세요</h2>
-        <p class="panel__hint" data-en="Preset values are reference examples, not quotations. Change any field to match your site.">
-          프리셋은 참고 예시값이며 견적가가 아닙니다. 운영하실 조건으로 값을 바꿔 보세요.
+        <p class="panel__hint" data-en="Preset values are reference examples, not quotations. The equipment cost is left blank — enter the amount from your quotation. Change any field to match your site.">
+          프리셋은 참고 예시값이며 견적가가 아닙니다. 장비 도입가는 공개하지 않으므로 비워 두었으니, 견적서에 적힌 금액을 넣어 보세요. 운영하실 조건으로 값을 바꿔 보십시오.
         </p>
 
         <div class="presets" role="group" aria-label="모델 선택 / Model preset">
@@ -201,11 +201,11 @@
         <div class="fld">
           <div class="fld__top">
             <label for="in-capex" data-en="Equipment cost (KRW, per unit)">장비 도입가 (원, 1대 기준)</label>
-            <output id="out-capex" for="in-capex">22,000,000</output>
+            <output id="out-capex" for="in-capex">견적 문의</output>
           </div>
           <div class="fld__row">
-            <input id="in-capex" type="range" min="1000000" max="60000000" step="500000" value="22000000" aria-describedby="hint-capex">
-            <input id="num-capex" type="number" min="0" max="500000000" step="100000" value="22000000" aria-label="장비 도입가 직접 입력 / Equipment cost">
+            <input id="in-capex" type="range" min="1000000" max="60000000" step="500000" value="1000000" aria-describedby="hint-capex">
+            <input id="num-capex" type="number" min="0" max="500000000" step="100000" placeholder="견적 문의 — 견적서 금액을 입력" data-en-ph="Price on request — enter the quoted amount" aria-label="장비 도입가 직접 입력 / Equipment cost">
           </div>
         </div>
 
@@ -271,12 +271,12 @@
           </li>
           <li class="hi">
             <span class="outs__k"><em data-en="Payback">예상 투자 회수</em><span data-en="months to break even">본전까지</span></span>
-            <span class="outs__v"><span id="res-payback">9.2</span><i data-en="months">개월</i></span>
+            <span class="outs__v"><span id="res-payback">—</span><i data-en="months">개월</i></span>
           </li>
         </ul>
         <div class="assume">
           <b data-en="Current assumptions">지금 넣은 가정</b>
-          <p id="res-assume">1회 25,000원 · 하루 4세션 · 월 24일 · 도입가 22,000,000원</p>
+          <p id="res-assume">1회 25,000원 · 하루 4세션 · 월 24일 · 도입가 견적 문의</p>
         </div>
         <div class="result__cta">
           <a class="btn btn--gold" id="cta-quote" href="index.html?topic=roi#contact" data-en="Ask for a quote with these numbers">이 조건으로 견적 문의하기
@@ -298,8 +298,8 @@
     <div class="shead">
       <p class="eyebrow"><span class="eyebrow__line"></span>PRESET ASSUMPTIONS</p>
       <h2 data-en="What each preset assumes">프리셋마다 넣어 둔 가정</h2>
-      <p data-en="Starting points for the calculator. None of these are quoted prices — the equipment cost shown is a reference figure to be replaced by your actual quotation.">
-        계산기의 출발점입니다. 어느 값도 견적가가 아니며, 장비 도입가는 실제 견적으로 바꿔 넣으시면 됩니다.
+      <p data-en="Starting points for the calculator. Equipment prices are not published — request a quotation and enter the quoted amount to see the payback period.">
+        계산기의 출발점입니다. 장비 도입가는 공개하지 않으며, 견적으로 받은 금액을 넣으시면 회수 기간이 계산됩니다.
       </p>
     </div>
     <table class="tbl">
@@ -308,46 +308,47 @@
         <tr>
           <th data-en="Model">모델</th>
           <th data-en="Typical site">주 용도</th>
-          <th data-en="Equipment (ref.)">장비 도입가(예시)</th>
+          <th data-en="Equipment">장비 도입가</th>
           <th data-en="Per session">1회 이용료</th>
           <th data-en="Sessions / day">일 세션</th>
           <th data-en="Days / month">월 운영일</th>
-          <th data-en="Payback">회수(예시)</th>
+          <th data-en="Payback">회수</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <th>O2JOY 1.3 ATA</th>
           <td data-label="주 용도" data-label-en="Typical site" data-en="Wellness lounge, spa, hotel">웰니스 라운지·스파·호텔</td>
-          <td data-label="장비 도입가" data-label-en="Equipment (ref.)" data-en="22,000,000">22,000,000</td>
+          <td data-label="장비 도입가" data-label-en="Equipment (ref.)" data-en="Price on request">견적 문의</td>
           <td data-label="1회 이용료" data-label-en="Per session" data-en="25,000">25,000</td>
           <td data-label="일 세션" data-label-en="Sessions / day" data-en="4">4</td>
           <td data-label="월 운영일" data-label-en="Days / month" data-en="24">24</td>
-          <td data-label="회수(예시)" data-label-en="Payback"><span>9.2 <span data-en="mo">개월</span></span></td>
+          <td data-label="회수" data-label-en="Payback"><span>—</span></td>
         </tr>
         <tr>
           <th>OXYPET</th>
           <td data-label="주 용도" data-label-en="Typical site" data-en="Animal clinic, pet care facility">동물병원·펫케어 시설</td>
-          <td data-label="장비 도입가" data-label-en="Equipment (ref.)" data-en="16,500,000">16,500,000</td>
+          <td data-label="장비 도입가" data-label-en="Equipment (ref.)" data-en="Price on request">견적 문의</td>
           <td data-label="1회 이용료" data-label-en="Per session" data-en="30,000">30,000</td>
           <td data-label="일 세션" data-label-en="Sessions / day">4</td>
           <td data-label="월 운영일" data-label-en="Days / month" data-en="22">22</td>
-          <td data-label="회수(예시)" data-label-en="Payback"><span>6.3 <span data-en="mo">개월</span></span></td>
+          <td data-label="회수" data-label-en="Payback"><span>—</span></td>
         </tr>
         <tr>
           <th>BogleBogle O2BOT</th>
           <td data-label="주 용도" data-label-en="Typical site" data-en="Hotel, resort, lounge (unmanned)">호텔·리조트·라운지 (무인)</td>
-          <td data-label="장비 도입가" data-label-en="Equipment (ref.)" data-en="2,000,000">2,000,000</td>
+          <td data-label="장비 도입가" data-label-en="Equipment (ref.)" data-en="Price on request">견적 문의</td>
           <td data-label="1회 이용료" data-label-en="Per session" data-en="3,000">3,000</td>
           <td data-label="일 세션" data-label-en="Sessions / day" data-en="12">12</td>
           <td data-label="월 운영일" data-label-en="Days / month" data-en="26">26</td>
-          <td data-label="회수(예시)" data-label-en="Payback"><span>2.1 <span data-en="mo">개월</span></span></td>
+          <td data-label="회수" data-label-en="Payback"><span>—</span></td>
         </tr>
       </tbody>
     </table>
-    <p class="calc-note" data-en="O2JOY figures follow the 2025 catalogue specification (1.0–1.3 ATA, 20–30 minute session, about 2.5 m × 1.3 m of floor space). OXYPET follows its catalogue (1.0–1.3 ATA, 10–20 minutes per session, about 1.5 m × 1.3 m). O2BOT is quoted per unit with a built-in oxygen generator.">
+    <p class="calc-note" data-en="O2JOY figures follow the 2025 catalogue specification (1.0–1.3 ATA, 20–30 minute session, about 2.5 m × 1.3 m of floor space). OXYPET follows its catalogue (1.0–1.3 ATA, 10–20 minutes per session, about 1.5 m × 1.3 m). O2BOT is quoted per unit with a built-in oxygen generator. Equipment prices are not published — enter your quoted amount in the calculator to see the payback period.">
       O2JOY는 2025 카탈로그 기준(1.0~1.3 ATA, 20~30분, 설치 공간 약 2.5m×1.3m), OXYPET은 카탈로그 기준(1.0~1.3 ATA, 1회 10~20분, 약 1.5m×1.3m)입니다.
       O2BOT은 산소발생기 내장형 1대 기준입니다.
+      장비 도입가는 공개하지 않으므로 회수 기간은 견적 금액을 계산기에 넣어 확인합니다.
     </p>
   </div>
 </section>
@@ -502,7 +503,7 @@
     try { localStorage.setItem('saebo-lang', lang); } catch (e) {}
     /* model name/use are drawn by JS, so redraw them in the new language */
     paintModel();
-    syncQuoteLink();
+    render();
   }
 
   document.querySelectorAll('.lang__btn').forEach(function (b) {
@@ -527,17 +528,17 @@
     o2joy: {
       name: { ko: 'O2JOY 1.3 ATA 캡슐', en: 'O2JOY 1.3 ATA capsule' },
       use: { ko: '웰니스 라운지·스파·호텔', en: 'Wellness lounge · spa · hotel' },
-      capex: 22000000, fee: 25000, sessions: 4, days: 24
+      capex: null, fee: 25000, sessions: 4, days: 24
     },
     oxypet: {
       name: { ko: 'OXYPET 반려동물 챔버', en: 'OXYPET animal chamber' },
       use: { ko: '동물병원·펫케어 시설', en: 'Animal clinic · pet care facility' },
-      capex: 16500000, fee: 30000, sessions: 4, days: 22
+      capex: null, fee: 30000, sessions: 4, days: 22
     },
     o2bot: {
       name: { ko: 'BogleBogle O2BOT 무인 산소바', en: 'BogleBogle O2BOT oxygen bar' },
       use: { ko: '호텔·리조트·라운지 (무인)', en: 'Hotel · resort · lounge (unmanned)' },
-      capex: 2000000, fee: 3000, sessions: 12, days: 26
+      capex: null, fee: 3000, sessions: 12, days: 26
     }
   };
   var model = 'o2joy';
@@ -578,9 +579,15 @@
     el.resModel.textContent = en ? m.name.en : m.name.ko;
     el.resUse.textContent = en ? m.use.en : m.use.ko;
   }
+  function capexNum() {
+    var s = el.capexN.value.trim();
+    if (s === '') return null;
+    var v = parseFloat(s);
+    return isFinite(v) && v > 0 ? v : null;
+  }
   function readInputs() {
     return {
-      capex: num(el.capexN),
+      capex: capexNum(),
       fee: num(el.feeN),
       sessions: num(el.sessionsN),
       days: num(el.daysN)
@@ -598,11 +605,11 @@
     var en = currentLang() === 'en';
     var month = v.fee * v.sessions * v.days;
     var year = month * 12;
-    var pb = month > 0 ? v.capex / month : 0;
+    var pb = (month > 0 && v.capex) ? v.capex / month : 0;
     var lines = en ? [
       '[ROI estimate]',
       'Model: ' + m.name.en + ' (' + m.use.en + ')',
-      'Equipment cost: KRW ' + nf(v.capex),
+      'Equipment cost: ' + (v.capex ? 'KRW ' + nf(v.capex) : 'price on request'),
       'Price per session: KRW ' + nf(v.fee),
       'Sessions per day: ' + v.sessions,
       'Days open per month: ' + v.days,
@@ -612,7 +619,7 @@
     ] : [
       '[ROI 계산 결과]',
       '모델: ' + m.name.ko + ' (' + m.use.ko + ')',
-      '장비 도입가: ' + nf(v.capex) + '원',
+      '장비 도입가: ' + (v.capex ? nf(v.capex) + '원' : '견적 문의'),
       '1회 이용료: ' + nf(v.fee) + '원',
       '일 평균 세션: ' + v.sessions + '회',
       '월 운영일: ' + v.days + '일',
@@ -631,14 +638,14 @@
     var year = month * 12;
     el.resMonth.textContent = nf(month);
     el.resYear.textContent = nf(year);
-    el.resPayback.textContent = month > 0 ? paybackText(v.capex / month) : (en ? '—' : '—');
-    el.outCapex.textContent = nf(v.capex);
+    el.resPayback.textContent = (month > 0 && v.capex) ? paybackText(v.capex / month) : '—';
+    el.outCapex.textContent = v.capex ? nf(v.capex) : (en ? 'Price on request' : '견적 문의');
     el.outFee.textContent = nf(v.fee);
     el.outSessions.textContent = nf(v.sessions);
     el.outDays.textContent = nf(v.days);
     el.resAssume.textContent = en
-      ? 'KRW ' + nf(v.fee) + ' per session · ' + v.sessions + ' sessions/day · ' + v.days + ' days/month · equipment KRW ' + nf(v.capex)
-      : '1회 ' + nf(v.fee) + '원 · 하루 ' + v.sessions + '세션 · 월 ' + v.days + '일 · 도입가 ' + nf(v.capex) + '원';
+      ? 'KRW ' + nf(v.fee) + ' per session · ' + v.sessions + ' sessions/day · ' + v.days + ' days/month · equipment ' + (v.capex ? 'KRW ' + nf(v.capex) : 'price on request')
+      : '1회 ' + nf(v.fee) + '원 · 하루 ' + v.sessions + '세션 · 월 ' + v.days + '일 · 도입가 ' + (v.capex ? nf(v.capex) + '원' : '견적 문의');
     syncQuoteLink();
   }
 
@@ -660,7 +667,21 @@
       render();
     });
   }
-  bind(el.capex, el.capexN);
+  /* equipment cost is not published: blank until the user enters a quoted amount */
+  el.capex.addEventListener('input', function () {
+    el.capexN.value = el.capex.value;
+    render();
+  });
+  el.capexN.addEventListener('input', function () {
+    var v = parseFloat(el.capexN.value);
+    if (isFinite(v) && v >= 0) el.capex.value = v;
+    render();
+  });
+  el.capexN.addEventListener('blur', function () {
+    var v = parseFloat(el.capexN.value);
+    if (!isFinite(v) || v <= 0) el.capexN.value = '';
+    render();
+  });
   bind(el.fee, el.feeN);
   bind(el.sessions, el.sessionsN);
   bind(el.days, el.daysN);
@@ -675,7 +696,8 @@
         b.classList.toggle('is-on', on);
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
-      el.capex.value = m.capex; el.capexN.value = m.capex;
+      if (m.capex) { el.capex.value = m.capex; el.capexN.value = m.capex; }
+      else { el.capex.value = el.capex.min; el.capexN.value = ''; }
       el.fee.value = m.fee; el.feeN.value = m.fee;
       el.sessions.value = m.sessions; el.sessionsN.value = m.sessions;
       el.days.value = m.days; el.daysN.value = m.days;
