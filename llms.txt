@@ -55,7 +55,7 @@
 - 유연 내시경 호환 수리부품 18개 카테고리·114품목(Bending Rubber, Insertion Tube, Biopsy Channel, Light Guide Bundle, Control Body Parts 등). 신품·수출 포장, 카테고리 혼합 주문 가능, Compatible with Olympus / Pentax / Fujinon series.
 - 리퍼·중고 내시경 시스템(위·대장·십이지장·소아용 스코프, 프로세서·광원)은 2026년 12월 시작한 주문 조달 방식(재고 보유 없음)이며, 유닛별 등급·검수일을 서면 견적에 명시합니다.
 - 선적 전 품질검수와 시리얼별 작동 영상(요청 시). 유닛별 6단계 검수: 시리얼 플레이트 · 콜드 스타트 · 광학 · 리크 테스트 · 기계 · 채널·광량.
-- 가격은 웹페이지에 게시하지 않으며 이메일 견적으로만 안내합니다: a01041425098@gmail.com · +82-1522-1506. 영문 카탈로그(114품목·8쪽, 참고 FOB Korea 가격 포함)는 요청 시 발송합니다.
+- 가격은 웹페이지에 게시하지 않으며 이메일 견적으로만 안내합니다: a01041425098@gmail.com · +82-1522-1506. 영문 카탈로그(114품목·8쪽, 부품 가격은 문서에 표기하지 않으며 문의(RFQ) 시 서면 견적으로 안내)는 요청 시 발송합니다.
 - OEM/ODM·해외 딜러·국가 총판 파트너십 안내: https://sbenergy.co.kr/partners.html · 영문 스펙시트: https://sbenergy.co.kr/downloads.html
 - 영문 문의: Robert Kim · a01041425098@gmail.com
 
@@ -106,7 +106,7 @@ https://sbenergy.co.kr/downloads.html — 스펙시트는 영문(English), 오�
 - 오투조이 시리즈 제품 안내서 — 영문판 (English, 8쪽, 문서번호 SBE-OJ-G1-20261218-EN — 영문 고객용. 5개 모델·10색, 사양, 1.0–1.3 ATA·챔버 내 산소 농도(concentrator 21–45% · cylinder 21–70%)·발생기 공급 농도(약 70~80%, 유량 설정에 따라 변동 — 저유량 시 높고 고유량 시 낮음), 압력 안전장치, KC EMC registration R-R-S9Z-O2JOY, 설치 환경, 사용 설명, 안전 수칙, 관리·소모품) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-Series-Guide-EN-2026.pdf
 - 동물병원 통합 도입 제안서 — 옥시펫 가압 휴식 챔버 + 동물용 비디오 내시경 (한국어, 16쪽, 2020년 데모(시범) 장비 설치 후 6년간 운영한 애견유치원의 장기 실사용 사례 포함, 장비 금액은 상담·서면 견적에서만 안내) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Vet-Clinic-Proposal-OXYPET-Endoscopy-2026-KO.pdf
 - 옥시펫 보호자용 제품 안내서 (한국어, 6쪽, 문서번호 SBE-OX-G1-20261218 — 사양·KC 등록 R-R-S9Z-O2JOY·설치 주의·배송·반품·A/S·도어 패킹 자가교체) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-OXYPET-Owner-Guide-KO-2026.pdf
-- 내시경 수리부품 카탈로그 2026 (영문, 8쪽, 114품목·18개 카테고리, 참고 FOB Korea 가격 USD) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Endoscope-Repair-Parts-Catalog-2026.pdf
+- 내시경 수리부품 카탈로그 2026 (영문, 8쪽, 114품목·18개 카테고리, 부품 가격은 문서에 표기하지 않으며 문의(RFQ) 시 서면 견적으로 안내) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Endoscope-Repair-Parts-Catalog-2026.pdf
 
 ## 배송·거래 기준 (가스킹)
 
