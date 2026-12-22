@@ -1,0 +1,188 @@
+<p>&nbsp;</p><div class="separator" style="clear: both; text-align: left;"><div class="BLOG_html_snippet"><p><em>A buyer's engineer opens the quotation, finds “1.3&nbsp;ATA”, and asks the question that actually decides the order: what happens when something fails?</em></p>
+
+<p>Not “how much pressure does it make”, but “what stops it”. A mild-pressure chamber is a pressure vessel standing in a room where the staff are not engineers, the shift changes at midnight, and nobody is watching the gauge all afternoon. That is the operating environment a facility buyer is signing up for, and it is the one the O2JOY and OXYPET designs are built around.</p>
+
+<p>This page sets out the 4-layer safety design in the detail a technical buyer asks for: four independent ways for the chamber to come back to ambient — the mechanical safety relief valve, electronic auto-release, power-loss auto-release and manual emergency depressurization valve — what each one covers, how the oxygen supply is integrated, and the questions worth putting to any supplier before a purchase order — ours included.</p>
+
+<h2>What 0.275&nbsp;bar actually means</h2>
+<p>1.3&nbsp;ATA is about 0.3&nbsp;bar above ambient, roughly 30&nbsp;kPa. It sounds small, and compared with a hospital chamber at 2–3&nbsp;ATA it is. But pressure is force per area, and area is what a chamber has a lot of:</p>
+<ul>
+<li>At 30&nbsp;kPa, <strong>every square metre of surface carries about three tonnes</strong>.</li>
+<li>A door of roughly half a square metre still carries <strong>about 1.5 tonnes</strong> — held by the shell, the hinges and the seal.</li>
+<li>The same pressure acts on every joint, window and gasket in the assembly, every session, hundreds of times a year.</li>
+</ul>
+<p>So the design question is not “is 1.3&nbsp;ATA safe” but “what is the maximum working pressure, and what limits it”. On OXYPET the maximum working pressure stated in the specification is <strong>0.275&nbsp;bar</strong>, with an adjustable band of 1.0–1.3&nbsp;ATA. The band is kept deliberately low for two reasons: the purpose is a rest session, not a pressure exposure; and the lower the working pressure, the larger the margin every layer of relief has to work with.</p>
+<p>One further point buyers in Europe raise early: 0.5&nbsp;bar is the pressure at which the EU Pressure Equipment Directive begins to apply. A maximum working pressure of 0.275&nbsp;bar sits below that threshold, which changes the paperwork a hotel or spa needs before opening. Whether and how that applies to a given installation is for your own importer or notified body to confirm — we supply the specification and the test report, not the legal opinion — but it is a question worth asking before the equipment is ordered, not after.</p>
+
+<h2>4-layer safety design: four ways back to ambient</h2>
+<p>The architecture is a 4-layer safety design: three automatic pressure-relief functions — the mechanical safety relief valve, electronic auto-release and power-loss auto-release — plus one that a person operates by hand, the manual emergency depressurization valve. Each was chosen for a different failure, and each is able to bring the chamber to ambient on its own, without the other three.</p>
+
+<div style="text-align: center;"><img alt="Diagram: 4-layer safety design of the O2JOY and OXYPET 1.3 ATA chamber — mechanical safety relief valve, electronic auto-release, power-loss auto-release and manual emergency depressurization valve — SAEBO ENERGY" src="https://sbenergy.co.kr/assets/blog/2026-12-20-o2joy-safety-architecture-4layer.png" style="height: auto; max-width: 100%;" /></div>
+<p style="color: #555555; font-size: 90%; text-align: center;">4-layer safety design — each layer works with the others absent.</p>
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; font-size: 95%; width: 100%;">
+<tbody>
+<tr style="background: #f3efe7;">
+<th align="left" style="width: 26%;">Layer</th>
+<th align="left" style="width: 24%;">What triggers it</th>
+<th align="left" style="width: 14%;">Needs power?</th>
+<th align="left">Failure it covers</th>
+</tr>
+<tr>
+<td><strong>1. Mechanical safety relief valve</strong></td>
+<td>Pressure reaching the set point, by itself</td>
+<td>No</td>
+<td>Overpressure whatever the electronics are doing: stuck contactor, sensor fault, an operator setting the wrong target.</td>
+</tr>
+<tr>
+<td><strong>2. Electronic auto-release</strong></td>
+<td>Set point reached, or the session timer ending</td>
+<td>Yes</td>
+<td>Normal operation, and the everyday case: nobody has to remember to vent the chamber at the end of a session.</td>
+</tr>
+<tr>
+<td><strong>3. Power-loss auto-release</strong></td>
+<td>Loss of supply to the exhaust valve</td>
+<td>No — absence of power is the trigger</td>
+<td>Blackout, pulled plug, tripped breaker, a cleaner switching off the wrong socket. The chamber depressurises instead of holding.</td>
+</tr>
+<tr>
+<td><strong>4. Manual emergency depressurization valve</strong></td>
+<td>A person opening the valve by hand</td>
+<td>No</td>
+<td>Everything else: a vent line blocked, a valve stuck, a gauge that does not come down, or an attendant who simply wants it open now.</td>
+</tr>
+</tbody>
+</table>
+
+<h3>Why a mechanical valve still comes first</h3>
+<p>A spring-loaded safety valve is the least clever part of the machine and the reason the rest can be trusted. It has no sensor to drift, no firmware to update, no relay to weld shut. Set at the maximum working pressure at the factory, it opens on pressure alone, and it will still do that on the day the controller is dead and the site has no power.</p>
+<p>The value of that is not the day everything works. It is the day two things go wrong at once — a pressure switch sticks <em>and</em> the operator is not looking — which is exactly the combination a single electronic cut-out does not survive.</p>
+
+<h3>The electronic layer does the everyday work</h3>
+<p>The controller reads the pressure sensor, holds the chamber at the set point, and opens the exhaust at the end of the cycle. That is the layer a guest or a staff member actually experiences: press start, the chamber ramps up gently, the timer runs 20 to 40 minutes on O2JOY and 10 to 20 minutes on OXYPET, the chamber vents itself, and the door can be opened once the gauge reads ambient.</p>
+<p>Because this layer depends on a sensor, it is also the layer most likely to be wrong quietly. That is why it is not the only one.</p>
+
+<h3>The vent that opens when the power fails</h3>
+<p>The exhaust valve is held closed electrically. Remove the power and it opens. This is a deliberate inversion of the usual arrangement: a valve that needs power to <em>open</em> is a valve that can trap a person or an animal in a pressurised chamber during a power cut, and no amount of training makes that acceptable in an unmanned wellness room or a pet salon at 9&nbsp;p.m.</p>
+<p>It also means the failure mode of the building’s electrical system is a depressurisation, not a pressure hold. For a hotel or a resort, where the chamber may sit on a circuit shared with lighting or a pool pump, that matters more than it sounds.</p>
+
+<h3>The manual valve is for the person standing there</h3>
+<p>The fourth layer is the manual emergency depressurization valve, hand-operated, no power, no electronics. It exists for the case where the gauge does not come down as expected, and for the operator’s judgement: open it, confirm ambient on the gauge with your own eyes, then open the door.</p>
+<p>The door itself is part of this logic. It opens outward, and internal pressure holds it against its seal, so it cannot be pulled open while the chamber is pressurised. The opening sequence is: vent, read the gauge, then open — and the sequence is what we train the operator on, remote or on site.</p>
+
+<h2>The oxygen side: one panel, two supply options</h2>
+<p>Pressure and oxygen are two separate settings on the same panel, and both are visible to whoever is running the session: pressure on one display, oxygen concentration on another, session time on a third.</p>
+<ul>
+<li><strong>On-site generator.</strong> An oxygen generator (230&nbsp;×&nbsp;560&nbsp;×&nbsp;580&nbsp;mm, approx. 30&nbsp;kg) works from room air, so there is no cylinder to order, deliver, store or run out of mid-session.</li>
+<li><strong>Cylinder supply.</strong> Where a site already has a gas supply and prefers it, the same chamber accepts a cylinder feed through the panel. Same chamber, both configurations.</li>
+<li><strong>Concentration is a dial, not a fixed specification.</strong> The band is 21–45&nbsp;% with the oxygen concentrator and 21–70&nbsp;% with cylinder feed, adjustable at the panel, so one unit serves a small room and a large one without a second machine.</li>
+</ul>
+<p>An oxygen-enriched room is a different site-planning problem from a sauna, and it should be planned as one. That means no smoking or open flame in the room, oil-free hands and tools around the equipment, ventilation suited to the room, a clean air intake for the generator, and a session log that records the concentration used. None of that is exotic, but all of it is easier to write into the opening checklist than to retrofit after the first fire-safety inspection.</p>
+
+<h2>What field service has added to the design</h2>
+<p>SAEBO&nbsp;ENERGY started as a gas equipment maker in 1997 and was incorporated under its present name in 2008. The chambers are built in our own plant in Daejeon, not assembled from a third party’s kit and rebadged, which is what makes the following possible:</p>
+<ul>
+<li><strong>Every unit is pressure-tested before it leaves, and the test report ships with it.</strong> That is the document a facility’s safety officer will ask for, and it is easier to hand over than to explain.</li>
+<li><strong>An installation abroad, documented.</strong> A 2022 installation in Vietnam: the unit put in, the pressure controller checked and set after installation, the panel labelled in Vietnamese (ĐIỀU ÁP XUẤT — pressure adjustment). The unit has been in service since. What that installation taught us went into the operating routine, and into the questions below — and it is why we now commission new markets over video rather than waiting for a flight.</li>
+<li><strong>Korean installations in daily commercial use.</strong> Fitness, spa and aesthetic settings, and pet clinics that run the OXYPET version, which is where the operating routine — not the brochure — was worked out: what staff actually forget, which steps need a sticker on the machine, how long a reset really takes.</li>
+</ul>
+
+<div style="text-align: center;"><img alt="Pressure controller being set during commissioning in Vietnam, 2022 — PSA-D1 controller, Vietnamese label reading pressure adjustment — SAEBO ENERGY" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwsFP_RxyB6QQLa13gf9R33R0Sdr4iJbHQ5laMcXB6czidre7wkb74oucIBesGyo2ruI7KwhyphenhyphenI5fk1ZEM_OCBe9NkSfIfE0YB7u5aIvTG7nn0ziQKHHJQ-1wkZzKcMN9LFS2glWBKXEyKppPSgy7dv-EDucp4tGqURi71JhUxrPxNzcGc6OAvwsjyU4nlM/s1600/h10.jpg" style="height: auto; max-width: 60%;" /></div>
+<p style="color: #555555; font-size: 90%; text-align: center;">Commissioning, Vietnam, 2022 — the pressure controller verified after installation. The panel label is Vietnamese: <em>ĐIỀU ÁP XUẤT</em>, pressure adjustment.</p>
+
+<h2>Ten questions to ask any supplier, including us</h2>
+<ol>
+<li><strong>Is the maximum working pressure stated in gauge or absolute pressure?</strong> A factor that buyers and vendors mix up more often than either would like.</li>
+<li><strong>What is the spring safety valve set at, and is it certified?</strong> Ask for the set pressure in writing, not “factory set”.</li>
+<li><strong>What happens on power loss?</strong> Vents or holds — the answer should be a mechanism, not an assurance.</li>
+<li><strong>Can the chamber be vented by hand, without power?</strong> And where is that valve relative to the person operating the session?</li>
+<li><strong>How is pressure displayed, and is it logged?</strong> A gauge the operator reads beats a number in a manual.</li>
+<li><strong>Can the door be opened while pressurised?</strong> The good answer explains why not, mechanically.</li>
+<li><strong>Is there a factory pressure test report for this serial number?</strong></li>
+<li><strong>Who trains the staff, and what happens when the first operator leaves?</strong></li>
+<li><strong>What does the electrical and radio registration actually cover in my market?</strong> Our KC registration number <strong>R-R-S9Z-O2JOY</strong> was granted in Korea on 11&nbsp;December&nbsp;2026 and covers the O2JOY line, OXYPET included as a derivative model. It is a Korean registration; your market will have its own requirements, and we supply the file rather than assume the answer.</li>
+<li><strong>Which approvals are mine to obtain, and which documents will you give me?</strong> Specification sheet, dimensional drawings, test reports and labelling artwork are the minimum.</li>
+</ol>
+
+<h2>Specifications relevant to safety and site planning</h2>
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; font-size: 95%; width: 100%;">
+<tbody>
+<tr style="background: #f3efe7;">
+<th align="left" style="width: 34%;">Item</th>
+<th align="left">O2JOY (standard)</th>
+<th align="left">OXYPET</th>
+</tr>
+<tr>
+<td><strong>Working pressure</strong></td>
+<td>1.0–1.3&nbsp;ATA, adjustable</td>
+<td>1.0–1.3&nbsp;ATA, adjustable · max. working 0.275&nbsp;bar</td>
+</tr>
+<tr>
+<td><strong>Relief</strong></td>
+<td colspan="2">4-layer safety design: mechanical safety relief valve · electronic auto-release · power-loss auto-release · manual emergency depressurization valve</td>
+</tr>
+<tr>
+<td><strong>Oxygen concentration</strong></td>
+<td colspan="2">21–45&nbsp;% (concentrator) / 21–70&nbsp;% (cylinder), adjustable at the panel</td>
+</tr>
+<tr>
+<td><strong>Session</strong></td>
+<td>20–40 minutes, timer with automatic vent</td>
+<td>10–20 minutes, timer with automatic vent</td>
+</tr>
+<tr>
+<td><strong>Chamber body</strong></td>
+<td>2,030 × 790 × 850&nbsp;mm · approx. 185&nbsp;kg · steel shell</td>
+<td>1,100 × 1,050 × 780&nbsp;mm · approx. 75&nbsp;kg · steel shell</td>
+</tr>
+<tr>
+<td><strong>Oxygen generator</strong></td>
+<td colspan="2">230 × 560 × 580&nbsp;mm · approx. 30&nbsp;kg · works from room air; cylinder feed available through the same panel</td>
+</tr>
+<tr>
+<td><strong>Installation space</strong></td>
+<td>approx. 2.5 × 1.3&nbsp;m</td>
+<td>approx. 1.5 × 1.3&nbsp;m</td>
+</tr>
+<tr>
+<td><strong>Power</strong></td>
+<td colspan="2">220&nbsp;V AC, 50/60&nbsp;Hz · other voltages quoted per market</td>
+</tr>
+<tr>
+<td><strong>Registration</strong></td>
+<td colspan="2">KC / RRA <strong>R-R-S9Z-O2JOY</strong> (Korea, 11&nbsp;December&nbsp;2026)</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Supply terms for distributors and facility projects</h2>
+<ul>
+<li><strong>Price.</strong> Price confirmed in the written quotation &mdash; EXW Busan, ex-VAT, negotiable by volume. MOQ 3 units, 30–60 days. A single unit can ship first as a demonstration unit. FOB Busan quoted on request.</li>
+<li><strong>OEM / ODM.</strong> Badge, colour, labelling, manual and packaging under your brand, at volumes agreed in the contract.</li>
+<li><strong>Documents.</strong> Specification sheet, dimensional drawings, factory test reports, labelling artwork and the manuals — written for your importer and your safety officer.</li>
+<li><strong>Service.</strong> Remote video inspection before commissioning, operator training for your team, spare parts and troubleshooting afterwards.</li>
+<li><strong>Territory.</strong> Non-exclusive to begin with, exclusive by agreement after an agreed annual volume.</li>
+</ul>
+
+<h2>Contact for distributors, hotels, spas and clinics</h2>
+<p><strong>SAEBO&nbsp;ENERGY Co., Ltd.</strong><br />
+Robert Kim — Head of Global B2B<br />
+<a href="mailto:a01041425098@gmail.com">a01041425098@gmail.com</a><br />
+116-1 Beotkkot-gil, Daedeok-gu, Daejeon, South Korea<br />
+T +82-1522-1506<br />
+Buyer catalogue on <strong>buyKOREA</strong> · <a href="https://sebo-o2joy.blogspot.com/">sebo-o2joy.blogspot.com</a></p>
+
+<p style="background: #eef4ff; border-left: 4px solid #1c5fd6; margin: 20px 0; padding: 12px 16px;"><strong>Request a quotation / consultation →</strong> <a href="https://sbenergy.co.kr/?topic=chamber#contact">sbenergy.co.kr — quote &amp; consultation form</a><br /><span style="color: #555555; font-size: 90%;">No account or sign-up needed: fill the form, or write to a01041425098@gmail.com. Robert Kim answers in English.</span></p>
+
+<h2>Also on this blog</h2>
+<ul>
+<li><a href="https://sebo-o2joy.blogspot.com/2026/12/sebo-energy-korean-oxygen-chamber-manufacturer.html">SAEBO ENERGY (Est. 1997): Direct Korean Manufacturer of 1.3 ATA Hard-Type Chambers</a></li>
+<li><a href="https://sebo-o2joy.blogspot.com/2026/12/o2joy-chameleon-oxypet-export-specifications.html">Product Lineup &amp; Export Specs: O2JOY CHAMELEON (10 Custom Colors) &amp; OXYPET</a></li>
+<li><a href="https://sebo-o2joy.blogspot.com/2026/12/unmanned-wellness-revenue-for-hotels.html">Unmanned Wellness Revenue for Hotels, Spas &amp; Resorts: O2JOY 1.3 ATA Capsule &amp; BogleBogle O2BOT</a></li>
+<li><a href="https://sebo-o2joy.blogspot.com/2026/12/oxypet-13-ata-pet-oxygen-rest-chamber.html">OXYPET 1.3 ATA Pet Oxygen Rest Chamber: Specifications, Daily Session Workflow &amp; B2B Guide</a></li>
+</ul>
+
+<p style="border-top: 1px solid #ddd; color: #555555; font-size: 90%; padding-top: 12px;"><strong>This product is designed for general wellness and relaxation, not as a medical device.</strong></p>
+<p style="color: #555555; font-size: 90%;"><em>* Disclaimer: O2JOY and OXYPET are built for wellness, relaxation and physical comfort. They are not clinical equipment, no clinical outcome is claimed for them, and the information on this page is technical and commercial rather than clinical advice.</em></p>
+<p style="color: #666666; font-size: 88%; text-align: center;">SAEBO&nbsp;ENERGY Co., Ltd. · buyKOREA · a01041425098@gmail.com</p></div></div><br />
