@@ -15,7 +15,6 @@
 <title>고압가스 압력조절기 설치·안전 가이드 | 가스킹 GASKING · ㈜세보에너지</title>
 <link rel="canonical" href="https://sbenergy.co.kr/gasking-guide/">
 <link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/gasking-guide/">
-<link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/gasking-guide/?lang=en">
 <link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/gasking-guide/">
 <meta name="description" content="고압가스 실린더에 압력조절기(레귤레이터)를 장착하고 밸브 조작·튜브·차단밸브를 연결하는 기본 절차 영상과 안전 체크 3가지를 무료로 안내합니다. 실전 배관·피팅 조립 기술 가이드와 방문 점검은 유료 서비스입니다. 가스킹 GASKING · 1522-1506." data-en-content="Free basic guide: mounting a pressure regulator on a high-pressure gas cylinder and connecting the valve, tube and shut-off valve, with three safety checks. Advanced piping and fitting guides and on-site inspection are provided as a paid service. GASKING · 1522-1506.">
 <meta name="keywords" content="가스킹, GASKING, 고압가스, 압력조절기, 레귤레이터, 조정기 장착, 실린더, 튜브 연결, 차단밸브, 가스 안전, 누설 확인, 비눗물 점검, CGA, 퍼징, SAEBO ENERGY, 세보에너지">
@@ -467,7 +466,7 @@ img,svg,video{display:block;max-width:100%}
       el.setAttribute('content', en ? el.getAttribute('data-en-content') : koContent.get(el));
     });
     if (baseUrl) {
-      var u = en ? baseUrl + (baseUrl.indexOf('?') === -1 ? '?' : '&') + 'lang=en' : baseUrl;
+      var u = baseUrl; /* ?lang=en은 같은 페이지의 UI 언어 전환(JS)이므로 canonical·og:url은 항상 한국어 원문 URL 유지 */
       if (canonicalEl) canonicalEl.setAttribute('href', u);
       if (ogUrlEl) ogUrlEl.setAttribute('content', u);
     }

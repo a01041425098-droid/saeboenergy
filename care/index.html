@@ -15,7 +15,6 @@
 <title>A/S 요청 전 잠깐 확인하실 사항 — 자가점검 가이드 | ㈜세보에너지 SAEBO ENERGY</title>
 <link rel="canonical" href="https://sbenergy.co.kr/care/">
 <link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/care/">
-<link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/care/?lang=en">
 <link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/care/">
 <meta name="description" content="세보에너지 오투조이 O2JOY·옥시펫 OXYPET 챔버 A/S 자가점검 허브. 간단한 외관·소모품 점검은 무료로 공개하고, 내부 부품·압력·전장 점검 등 전문 기술 영역은 유상 방문 A/S와 파트너 전용 안내로 제공합니다. 문의 1522-1506." data-en-content="SAEBO ENERGY self-check hub for O2JOY and OXYPET chambers. Simple exterior and consumable checks are free; advanced technical work such as internal parts, pressure and electrical checks is provided through paid on-site A/S and partner-only access. Contact 1522-1506.">
 <meta name="theme-color" content="#0B192C">
@@ -415,7 +414,7 @@ img,svg,video{display:block;max-width:100%}
       el.setAttribute('content', en ? el.getAttribute('data-en-content') : koContent.get(el));
     });
     if (baseUrl) {
-      var u = en ? baseUrl + (baseUrl.indexOf('?') === -1 ? '?' : '&') + 'lang=en' : baseUrl;
+      var u = baseUrl; /* ?lang=en은 같은 페이지의 UI 언어 전환(JS)이므로 canonical·og:url은 항상 한국어 원문 URL 유지 */
       if (canonicalEl) canonicalEl.setAttribute('href', u);
       if (ogUrlEl) ogUrlEl.setAttribute('content', u);
     }

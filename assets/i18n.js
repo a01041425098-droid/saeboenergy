@@ -7,7 +7,8 @@
  * - The zh / vi / es / ja / uz / ru dictionaries were removed on 2026-12-18; an old ?lang=zh link
  *   is ignored and the saved language (Korean when none is saved) is shown instead of erroring.
  * - ?lang=xx is honoured on load; selecting a language updates the URL, <html lang>, <title>,
- *   meta description, og:*, twitter:* and the self-referencing canonical / og:url.
+ *   meta description, og:*, twitter:*. The canonical / og:url always stays the Korean page URL
+ *   (the English view is a client-side toggle of the same document; hreflang=en was removed on 2026-12-23).
  */
 (function () {
   'use strict';
@@ -170,7 +171,8 @@
       if (ogLocaleEl) ogLocaleEl.setAttribute('content', lm.og);
       rebuildLocaleAlternates(lm);
       if (baseUrl) {
-        var u = lang === 'ko' ? baseUrl : baseUrl + (baseUrl.indexOf('?') === -1 ? '?' : '&') + 'lang=' + lang;
+        /* ?lang=en is a client-side UI language toggle of the same document; the canonical / og:url stays the Korean URL */
+        var u = baseUrl;
         if (canonicalEl) canonicalEl.setAttribute('href', u);
         if (ogUrlEl) ogUrlEl.setAttribute('content', u);
       }

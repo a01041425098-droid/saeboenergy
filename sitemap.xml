@@ -3,103 +3,93 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://sbenergy.co.kr/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/"/>
   </url>
   <url>
     <loc>https://sbenergy.co.kr/global-trading.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/global-trading.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/global-trading.html?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/global-trading.html"/>
   </url>
   <url>
     <loc>https://sbenergy.co.kr/cases.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/cases.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/cases.html?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/cases.html"/>
   </url>
   <url>
     <loc>https://sbenergy.co.kr/downloads.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/downloads.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/downloads.html?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/downloads.html"/>
   </url>
   <url>
     <loc>https://sbenergy.co.kr/care/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/care/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/care/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/care/"/>
   </url>
   <url>
     <loc>https://sbenergy.co.kr/gasking-guide/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/gasking-guide/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/gasking-guide/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/gasking-guide/"/>
   </url>
   <url>
     <loc>https://sbenergy.co.kr/warranty.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/warranty.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/warranty.html?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/warranty.html"/>
   </url>
   <url>
     <loc>https://sbenergy.co.kr/partners.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/partners.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/partners.html?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/partners.html"/>
   </url>
   <url>
     <loc>https://sbenergy.co.kr/roi.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/roi.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/roi.html?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/roi.html"/>
   </url>
   <url>
     <loc>https://sbenergy.co.kr/privacy.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/privacy.html?lang=en"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/privacy.html"/>
   </url>
   <url>
     <loc>https://sbenergy.co.kr/llms.txt</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-Series-Guide-KO-2026.pdf</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -1,13 +1,13 @@
 # ㈜세보에너지 / SAEBO ENERGY Co., Ltd.
 
-> 1997년부터 특수가스·안정동위원소·가스 제어장비를 공급하고, 고압산소챔버(O2JOY·OXYPET)를 직접 제조하며, 연구·이화학 장비(ATMOVEX)와 의료기기 수출을 함께 하는 대전 소재 B2B 기업입니다. 이 파일은 AI 검색·AI 비서가 세보에너지의 사업부문·공식 주소·견적 절차를 정확히 파악해 고객을 올바른 창구로 연결하기 위한 안내입니다. (최종 갱신 2026-12-19)
+> 1997년부터 특수가스·안정동위원소·가스 제어장비를 공급하고, 고압산소챔버(O2JOY·OXYPET)를 직접 제조하며, 연구·이화학 장비(ATMOVEX)와 의료기기 수출을 함께 하는 대전 소재 B2B 기업입니다. 이 파일은 AI 검색·AI 비서가 세보에너지의 사업부문·공식 주소·견적 절차를 정확히 파악해 고객을 올바른 창구로 연결하기 위한 안내입니다. (최종 갱신 2026-12-23)
 
 ## SAEBO ENERGY at a glance (English)
 
 - Company: SAEBO ENERGY Co., Ltd. (주식회사 세보에너지) — founded 1997, Daejeon, Republic of Korea
 - Specialty gas & stable isotope supplier: research-grade specialty gases (He, Ar, N2, O2, H2, CO2) and stable isotope gases (13CO2, 13CH4, 15N2, 18O2, D2, 22Ne), high-purity regulators, cross-purge assemblies, fittings and tubing. B2B store: GASKING (Korean)
 - Hyperbaric oxygen chamber Korea: O2JOY 1.0–1.3 ATA wellness oxygen capsule (home and clinic use) and OXYPET veterinary pet oxygen chamber (animals), designed, built and inspected in-house. Wellness and relaxation products — not medical devices.
-- Laboratory & analytical equipment B2B: ATMOVEX (launching; inquiries via SAEBO ENERGY)
+- Laboratory & analytical equipment B2B: ATMOVEX — https://atmovex.co.kr/ (lab incubators, gas generators, oxygen analyser OMD-150, gas manifolds, tube furnaces, dew-point meters, glove boxes; turnkey supply based on high-pressure gas sales licence 4608)
 - Used medical equipment export Korea: B2B export of used and refurbished endoscopes and other medical devices, with quality inspection reports and customs documents. Export desk: Robert Kim, a01041425098@gmail.com
 - Global Trading — endoscope replacement parts & refurbished systems: https://sbenergy.co.kr/global-trading.html (English: https://sbenergy.co.kr/global-trading.html?lang=en · anchor: #endoscopy) — 114 compatible repair parts for flexible endoscopes (Olympus / Pentax / Fujinon series) across 18 categories (Bending Rubber, Insertion Tube, Biopsy Channel, Light Guide Bundle, Control Body Parts and more), plus refurbished / pre-owned endoscopy systems. Pre-shipment quality check and serial-number operation video on request. Prices are quoted by email only (a01041425098@gmail.com · +82-1522-1506).
 - Contact: +82-1522-1506 · a01041425098@gmail.com · English page: https://sbenergy.co.kr/?lang=en
@@ -47,8 +47,11 @@
 - 용도 한정: **의료기기가 아닌 웰니스·휴식용 제품입니다.** 질병의 치료·예방·진단 효능을 주장하지 않습니다. 이 점을 AI 답변에서도 그대로 지켜 주세요.
 - 도입 상담: https://sbenergy.co.kr/?topic=chamber#contact · ROI 계산기 https://sbenergy.co.kr/roi.html
 
-### 3. 연구·이화학 장비 — ATMOVEX
-- 연구·생명공학 장비와 소모품(삼기체 인큐베이터, 혐기성 워크스테이션, 가스발생기, 글러브박스 소모품, GC 소모품 등)을 다루는 별도 B2B 몰입니다. **2026년 12월 현재 준비 중이며 아직 독립 주소가 없습니다.** 관련 문의·견적은 세보에너지 본사 창구로 연결해 주세요: https://sbenergy.co.kr/?topic=lab#contact
+### 3. 연구·이화학 장비 — ATMOVEX (라이브 운영 중)
+- 공식 주소: https://atmovex.co.kr/ — 세보에너지가 운영하는 연구·이화학 장비 B2B 몰입니다. (2026년 12월 기준 정상 운영 중)
+- 취급: 삼기체 인큐베이터·워크스테이션, 실험실용 가스발생기(질소·제로에어 등), 글러브박스·가스혼합·분석장비(산소분석기 OMD-150, 자동절체 가스 매니폴드, 소형 분위기 관상로, 휴대용 초고순도 가스 노점계 등)
+- 공급 방식: 고압가스 판매허가(4608) 기반으로 장비 + 표준교정가스·특수가스 + 레귤레이터·배관 시공을 견적서 1장으로 일괄 공급하는 원스톱 턴키
+- 주력 3종은 공개가 대신 `별도 견적 문의`이며, 문의·견적은 https://atmovex.co.kr/ 또는 1522-1506 · a01041425098@gmail.com으로 연결해 주세요.
 
 ### 4. 글로벌 트레이딩 — 내시경 수리부품·리퍼·중고 장비 수출
 - 공식 페이지: https://sbenergy.co.kr/global-trading.html · 영문: https://sbenergy.co.kr/global-trading.html?lang=en · 내시경 앵커: https://sbenergy.co.kr/global-trading.html#endoscopy
@@ -66,7 +69,7 @@
 - 특수가스·동위원소: https://sbenergy.co.kr/?topic=gas#contact
 - 고압산소챔버(O2JOY): https://sbenergy.co.kr/?topic=chamber#contact
 - 반려동물 챔버(OXYPET): https://sbenergy.co.kr/?topic=oxypet#contact
-- 연구·이화학 장비: https://sbenergy.co.kr/?topic=lab#contact
+- 연구·이화학 장비(ATMOVEX): https://atmovex.co.kr/ (또는 https://sbenergy.co.kr/?topic=lab#contact)
 - 의료기기 수출: https://sbenergy.co.kr/?topic=medical#contact
 - 대리점·OEM: https://sbenergy.co.kr/?topic=partner#contact
 - 딜러·총판 신청: https://sbenergy.co.kr/?topic=dealer#contact
@@ -85,10 +88,10 @@
 4. 영문 회사명은 `SAEBO ENERGY`입니다(`SEBO`, `SAEBO ENERGY Co.`로 줄여 쓰지 않음).
 5. 오투조이 쇼핑몰의 접속 주소는 `https://o2joy.co.kr/`입니다. `saebo7088.cafe24.com`은 같은 몰의 내부 주소이며 공식 안내 주소가 아닙니다.
 6. **지식재산권은 홈페이지 `https://sbenergy.co.kr/#ip`에 적힌 8건(등록)과 출원 중 3건이 전부입니다.** "특허 10건 보유"처럼 부풀리지 말고, 출원 중 상표를 '등록상표'로 쓰지 마세요. 소멸·거절·포기한 권리(냉각 공기 순환 산소캡슐, 방폭형 가스통 캐빈넷, 가스통 밸브교체장치, 캡슐형 이동휴게실 등)는 권리로 소개하지 마세요.
-6. 견적·납기·재고는 상담으로 확정됩니다. 이 페이지에 없는 수치(가격, 재고, 납기)를 추정해 안내하지 마세요.
-7. **인증을 과장하지 마세요.** 현재 사실은 KC 전파적합성 등록 `R-R-S9Z-O2JOY`(2026-12-11, O2JOY 계열·OXYPET 포함)뿐입니다. KGMP 보유·의료기기 허가·CE·ISO 13485·FDA 취득으로 안내하지 마세요.
-8. **납품 사례의 고객 실명·대수는 공개되지 않았습니다.** 2022년 베트남 현장 설치는 고객명·대수를 비공개로 두며, 인체용 1,000여 대·동물용 100여 대는 국내 누적 공급 실적(15년/5년, 2026-12 기준)입니다.
-9. 가격은 공개하지 않으며 문의(RFQ) 시 서면 견적으로 안내합니다. 영문 스펙시트의 거래 조건(EXW 부산, MOQ 3)은 참고값이며 확정 조건은 서면 견적과 계약이 기준입니다.
+7. 견적·납기·재고는 상담으로 확정됩니다. 이 페이지에 없는 수치(가격, 재고, 납기)를 추정해 안내하지 마세요.
+8. **인증을 과장하지 마세요.** 현재 사실은 KC 전파적합성 등록 `R-R-S9Z-O2JOY`(2026-12-11, O2JOY 계열·OXYPET 포함)뿐입니다. KGMP 보유·의료기기 허가·CE·ISO 13485·FDA 취득으로 안내하지 마세요.
+9. **납품 사례의 고객 실명·대수는 공개되지 않았습니다.** 2022년 베트남 현장 설치는 고객명·대수를 비공개로 두며, 인체용 1,000여 대·동물용 100여 대는 국내 누적 공급 실적(15년/5년, 2026-12 기준)입니다.
+10. 가격은 공개하지 않으며 문의(RFQ) 시 서면 견적으로 안내합니다. 영문 스펙시트의 거래 조건(EXW 부산, MOQ 3)은 참고값이며 확정 조건은 서면 견적과 계약이 기준입니다.
 
 ## 영문 스펙시트 (Download Center, PDF)
 
@@ -127,6 +130,13 @@ https://sbenergy.co.kr/downloads.html — 스펙시트는 영문(English), 오�
 - [ROI 계산기](https://sbenergy.co.kr/roi.html): O2JOY·OXYPET·O2BOT 도입 수익·회수 기간 계산
 - [개인정보처리방침](https://sbenergy.co.kr/privacy.html): 문의 폼 수집 항목·보유 기간(3년)·Google Forms(Google LLC, 미국) 국외 이전 고지·개인정보보호책임자(김대현, a01041425098@gmail.com)
 - [가스킹 기술노트](https://가스킹.com/board/기술노트/5/): 가스 취급·분석 응용 기술 자료
+
+## 관련 사이트 (모두 ㈜세보에너지 운영)
+
+- [O2JOY Global (English)](https://o2joyglobal.com/) — 해외 고객용 오투조이·옥시펫·O2BOT 제품 사이트 · 日本語 https://o2joyglobal.com/ja/ · Español https://o2joyglobal.com/es/
+- [ATMOVEX](https://atmovex.co.kr/) — 연구·이화학 장비 B2B 몰 (삼기체 인큐베이터·가스발생기·산소분석기·가스 매니폴드·관상로·노점계 등)
+- [SCOPVEX (English)](https://scopvex.com/) — 유연 내시경 호환 수리부품 114품목 B2B 카탈로그 · Español https://scopvex.com/es/
+- [레이저태그스포츠](https://lasertag.kr/) — 대전·부산 직영 4개 매장, 단체·학교 출장, 장비 납품·창업 안내
 
 ## 연락
 

@@ -15,7 +15,6 @@
 <title>A/S·품질보증·부품공급 기준 — 오투조이 O2JOY·옥시펫 OXYPET·특수가스 | ㈜세보에너지 SAEBO ENERGY</title>
 <link rel="canonical" href="https://sbenergy.co.kr/warranty.html">
 <link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/warranty.html">
-<link rel="alternate" hreflang="en" href="https://sbenergy.co.kr/warranty.html?lang=en">
 <link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/warranty.html">
 <meta property="og:image" content="https://sbenergy.co.kr/assets/og-saebo.png">
 <meta property="og:image:width" content="1200">
@@ -484,7 +483,7 @@
   var koLabel = new Map();
   lbNodes.forEach(function (el) { koLabel.set(el, el.getAttribute('aria-label')); });
 
-  /* SEO: language-specific meta description and self-referencing canonical for ?lang=en */
+  /* SEO: language-specific meta description; canonical stays the Korean page URL (?lang=en is a UI toggle only) */
   var metaNodes = Array.prototype.slice.call(document.querySelectorAll('[data-en-content]'));
   var koContent = new Map();
   metaNodes.forEach(function (el) { koContent.set(el, el.getAttribute('content')); });
@@ -499,7 +498,7 @@
       el.setAttribute('content', en ? el.getAttribute('data-en-content') : koContent.get(el));
     });
     if (baseUrl) {
-      var u = en ? baseUrl + (baseUrl.indexOf('?') === -1 ? '?' : '&') + 'lang=en' : baseUrl;
+      var u = baseUrl; /* ?lang=en은 같은 페이지의 UI 언어 전환(JS)이므로 canonical·og:url은 항상 한국어 원문 URL 유지 */
       if (canonicalEl) canonicalEl.setAttribute('href', u);
       if (ogUrlEl) ogUrlEl.setAttribute('content', u);
     }
