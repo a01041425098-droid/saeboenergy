@@ -246,6 +246,7 @@
         return switchLang(lang).then(function (done) { syncUrl(done); return done; });
       },
       missing: function () { return missing.slice(); },
+      registerKo: function (el, txt) { koText.set(el, txt); },
       ready: null
     };
 

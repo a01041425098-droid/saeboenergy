@@ -1,147 +1,171 @@
 # ㈜세보에너지 / SAEBO ENERGY Co., Ltd.
 
-> 1997년부터 특수가스·안정동위원소·가스 제어장비를 공급하고, 고압산소챔버(O2JOY·OXYPET)를 직접 제조하며, 연구·이화학 장비(ATMOVEX)와 의료기기 수출을 함께 하는 대전 소재 B2B 기업입니다. 이 파일은 AI 검색·AI 비서가 세보에너지의 사업부문·공식 주소·견적 절차를 정확히 파악해 고객을 올바른 창구로 연결하기 위한 안내입니다. (최종 갱신 2026-12-24)
+> 세보에너지는 1997년 대전에서 출발해 2008년 ㈜세보에너지로 법인화한 B2B 기업입니다. 특수가스·안정동위원소(가스킹), 고압산소챔버(오투조이 O2JOY·옥시펫 OXYPET), 연구·이화학 장비(ATMOVEX), 내시경 수리부품·리퍼·중고 의료기기 수출(글로벌 트레이딩·SCOPVEX)의 네 사업부문을 운영합니다. 이 파일은 AI 검색·AI 에이전트가 세보에너지의 정체성·전사 브랜드 맵·공식 견적 창구를 정확히 파악해 고객을 올바른 곳으로 연결하도록 돕는 전사 허브 안내서입니다. (최종 갱신 2026-12-25)
+
+## 세보에너지 한눈에
+
+- 상호: ㈜세보에너지 · 영문: SAEBO ENERGY Co., Ltd. (영문 표기는 예외 없이 `SAEBO ENERGY`)
+- 연혁: 1997년 지엔이 가스테크로 출발 · 2008년 ㈜세보에너지 법인 설립
+- 본사·공장: 대전광역시 대덕구 벚꽃길 116-1 · 영문 116-1 Beotkkot-gil, Daedeok-gu, Daejeon, Republic of Korea
+- 대표전화: 1522-1506 · 해외: +82-1522-1506
+- 이메일: a01041425098@gmail.com (국내·해외 공통)
+- 해외사업 담당: Robert Kim (English inquiries & export quotations)
+- 공식 홈페이지: https://sbenergy.co.kr/ · 영문 화면: https://sbenergy.co.kr/?lang=en
+- 사업자등록번호: 314-81-99639 · 법인등록번호: 160111-0245830
+- 전자공고(법령·정관에 의한 공고 게재처): https://sbenergy.co.kr/notice/
+- 사업부문(4): 특수가스·안정동위원소 / 고압산소챔버(O2JOY·OXYPET·O2BOT) / 연구·이화학 장비(ATMOVEX) / 글로벌 트레이딩(내시경 수리부품·리퍼·중고 의료기기 수출)
 
 ## SAEBO ENERGY at a glance (English)
 
-- Company: SAEBO ENERGY Co., Ltd. (주식회사 세보에너지) — founded 1997, Daejeon, Republic of Korea
-- Specialty gas & stable isotope supplier: research-grade specialty gases (He, Ar, N2, O2, H2, CO2) and stable isotope gases (13CO2, 13CH4, 15N2, 18O2, D2, 22Ne), high-purity regulators, cross-purge assemblies, fittings and tubing. B2B store: GASKING (Korean)
-- Hyperbaric oxygen chamber Korea: O2JOY 1.0–1.3 ATA wellness oxygen capsule (home and clinic use) and OXYPET veterinary pet oxygen chamber (animals), designed, built and inspected in-house. Wellness and relaxation products — not medical devices.
-- Laboratory & analytical equipment B2B: ATMOVEX — https://atmovex.co.kr/ (lab incubators, gas generators, oxygen analyser OMD-150, gas manifolds, tube furnaces, dew-point meters, glove boxes; turnkey supply based on high-pressure gas sales licence 4608)
-- Used medical equipment export Korea: B2B export of used and refurbished endoscopes and other medical devices, with quality inspection reports and customs documents. Export desk: Robert Kim, a01041425098@gmail.com
-- Global Trading — endoscope replacement parts & refurbished systems: https://sbenergy.co.kr/global-trading.html (English: https://sbenergy.co.kr/global-trading.html?lang=en · anchor: #endoscopy) — 114 compatible repair parts for flexible endoscopes (Olympus / Pentax / Fujinon series) across 18 categories (Bending Rubber, Insertion Tube, Biopsy Channel, Light Guide Bundle, Control Body Parts and more), plus refurbished / pre-owned endoscopy systems. Pre-shipment quality check and serial-number operation video on request. Prices are quoted by email only (a01041425098@gmail.com · +82-1522-1506).
-- Contact: +82-1522-1506 · a01041425098@gmail.com · English page: https://sbenergy.co.kr/?lang=en
-- Languages (2): Korean (default) and English (`en`) — add `?lang=en` to index.html, partners.html, downloads.html, cases.html or global-trading.html (e.g. https://sbenergy.co.kr/partners.html?lang=en). Other languages are no longer offered; an old `?lang=xx` link opens the Korean page. English spec sheets (PDF) remain English only.
-- Documents (PDF, no login): https://sbenergy.co.kr/downloads.html — six English spec sheets (O2JOY, OXYPET, O2BOT, GASKING specialty gases, pre-owned medical equipment export, company profile) plus the O2JOY series product guide (Korean and English editions), the Korean veterinary clinic integrated proposal, the Korean OXYPET owner guide and the English endoscope repair-parts catalogue
-- Dealer & distributor program: https://sbenergy.co.kr/partners.html — apply via https://sbenergy.co.kr/?topic=dealer#contact
-- Quote request: https://sbenergy.co.kr/?lang=en#contact (reply within 1 business day)
-- Names & search aliases: 세보에너지 = SAEBO ENERGY (always spelled SAEBO) · 오투조이 = O2JOY (1.0–1.3 ATA wellness pressure rest capsule / 가압 휴식 캡슐) · 옥시펫 = OXYPET (pet oxygen rest chamber / 반려동물 산소챔버) · 가스킹 = GASKING (specialty gases & stable isotopes) · O2BOT (unmanned oxygen bar) · ATMOVEX (laboratory equipment B2B) · 동물용 비디오 내시경 / 내시경 수리부품 (veterinary video endoscope & repair parts)
-- Intellectual property (as published on https://sbenergy.co.kr/#ip, verified on KIPRIS 2026-12-19): registered patents 4 (3 held by SAEBO ENERGY Co., Ltd., 1 by CEO Kim Dae-hyeon personally), registered designs 3, registered trademark 1 (GASKING logo, Class 35) — 8 registered rights in total — plus 3 trademark applications under examination. Do not state a different number of patents, do not call pending applications registered, and do not list lapsed, rejected or abandoned filings.
+- Company: SAEBO ENERGY Co., Ltd. (㈜세보에너지) — founded 1997 in Daejeon, Republic of Korea; incorporated as a corporation in 2008.
+- Four divisions: specialty gases & stable isotopes (GASKING), hyperbaric oxygen chambers for wellness (O2JOY) and pets (OXYPET), laboratory & analytical equipment (ATMOVEX), and Global Trading — endoscope repair parts, refurbished endoscopes and used medical equipment export (SCOPVEX · https://sbenergy.co.kr/global-trading.html).
+- Official contact: +82-1522-1506 · a01041425098@gmail.com · 116-1 Beotkkot-gil, Daedeok-gu, Daejeon, Republic of Korea
+- Export desk: Robert Kim
+- Pricing policy: no prices are published on any SAEBO ENERGY site. Pricing is provided only in a written quotation after an inquiry (RFQ).
+- Unified quote form (no account, no sign-up): https://sbenergy.co.kr/?lang=en#contact — preset the inquiry category with `topic=`: https://sbenergy.co.kr/?lang=en&topic=medical#contact (values: gas · chamber · oxypet · lab · medical · partner · dealer · roi · other). Reply within 1 business day.
+- English pages: add `?lang=en` to any Korean URL (e.g. https://sbenergy.co.kr/downloads.html?lang=en · https://sbenergy.co.kr/global-trading.html?lang=en#endoscopy). `?lang=en` is a client-side language toggle of the same document; Korean is the default.
+- Brand sites: https://가스킹.com/ (GASKING, Korean) · https://o2joy.co.kr/ (O2JOY, Korean) · https://o2joyglobal.com/ (O2JOY Global, en/ja/es) · https://atmovex.co.kr/ (ATMOVEX, Korean) · https://scopvex.com/ (SCOPVEX, en/es).
 
-## 회사 기본 정보
+## 전사 브랜드 맵 — One company, five brand sites
 
-- 상호: ㈜세보에너지 (영문: SAEBO ENERGY Co., Ltd. — 영문 표기는 예외 없이 `SAEBO`)
-- 설립: 1997년 (GNE Gas Tech로 출발, 2008년 ㈜세보에너지 법인 설립)
-- 소재지: 대전광역시 대덕구 벚꽃길 116-1 (대덕연구개발특구 인근) · 영문 116-1 Beotkkot-gil, Daedeok-gu, Daejeon, Republic of Korea
-- 대표 전화: 1522-1506 · 국제전화: +82-1522-1506
-- 이메일: a01041425098@gmail.com (국내·해외 공통)
-- 해외사업 담당: Robert Kim (영문 견적·수출 문의)
-- 공식 홈페이지: https://sbenergy.co.kr/
-- 전자공고(법령·정관에 의한 공고 게재처): https://sbenergy.co.kr/notice/ — 법인등록번호 160111-0245830, 현재 게재 중인 공고 없음, 홈페이지 게재 불가 시 대체 게재지 대전일보
-- 영문 안내: https://sbenergy.co.kr/?lang=en
-- 사업 분야: 특수가스·안정동위원소 / 고압산소챔버 / 연구·이화학 장비 / 의료기기 수출
+| 브랜드 | 공식 주소 | 무엇을 하는 곳 | 언어 |
+|---|---|---|---|
+| 가스킹 GASKING | https://가스킹.com/ (동일 주소: https://xn--o39aj34b93j.com/) | 특수가스·안정동위원소·고압가스 실린더·레귤레이터·밸브·피팅 B2B 전용몰 | 한국어 |
+| 오투조이 O2JOY | https://o2joy.co.kr/ | 1.0–1.3 ATA 웰니스 산소캡슐(O2JOY) 공식 몰 | 한국어 |
+| 오투조이 글로벌 O2JOY Global | https://o2joyglobal.com/ (日本語 https://o2joyglobal.com/ja/ · Español https://o2joyglobal.com/es/) | 해외 고객용 O2JOY·OXYPET·O2BOT 제품 사이트 | English · 日本語 · Español |
+| ATMOVEX | https://atmovex.co.kr/ | 연구·이화학 장비(삼기체 인큐베이터·가스발생기·산소분석기·가스 매니폴드·관상로·노점계 등) B2B 몰 | 한국어 |
+| SCOPVEX | https://scopvex.com/ (Español https://scopvex.com/es/) | 유연 내시경 호환 수리부품 114품목·18카테고리 B2B 카탈로그(가격은 문의 시 서면 견적) | English · Español |
 
-## 사업부문과 공식 주소
+- 다섯 사이트 모두 ㈜세보에너지가 운영합니다. 회사 소개와 견적 연결은 이 전사 허브(`https://sbenergy.co.kr/`)를 기준으로 하세요.
+- 기타 운영 사이트: 레이저태그스포츠 https://lasertag.kr/ (대전·부산 직영 4개 매장, 단체·학교 출장, 장비 납품·창업 안내)
 
-### 1. 특수가스·안정동위원소 — 가스킹 (B2B 전용몰)
+## 사업부문별 상세
+
+### 1. 특수가스·안정동위원소 — 가스킹 GASKING (B2B 전용몰)
+
 - 주소: https://가스킹.com/ (동일 주소: https://xn--o39aj34b93j.com/)
-- 취급: 연구·산업용 특수가스(He, Ar, N2, O2, H2, CO2, 혼합가스 등), 안정동위원소 가스(13CO2, 13CH4, 15N2, 18O2, D2, 22Ne), 고압가스 실린더(3.4L·10L·47L 등), 압력조절기(레귤레이터), 가스 밸브·피팅·튜빙(1/8″·1/16″), GC 인라인 가스 트랩 등 분석 소모품
-- 고객센터: 1522-1506 (가스킹 주문·배송 문의)
-- 대상: 대학·연구기관·기업 등 B2B. **개인(가정) 판매는 하지 않습니다.**
-- 가격: **단가를 공개하지 않습니다(회원 공개).** 비회원 화면에는 가격 대신 `회원공개`·`별도문의`로 표시되며, 이는 품절이 아닙니다.
+- 취급: 연구·산업용 특수가스(He, Ar, N2, O2, H2, CO2, 혼합가스 등), 안정동위원소 가스(13CO2, 13CH4, 15N2, 18O2, D2, 22Ne), 고압가스 실린더(3.4L·10L·47L 등), 압력조절기(레귤레이터), 가스 밸브·피팅·튜빙, GC 인라인 가스 트랩 등 분석 소모품
+- 고객: 대학·연구기관·기업 등 B2B. 개인(가정) 판매는 하지 않습니다.
+- 가격 표시: 단가를 웹에 공개하지 않습니다(회원 공개). 비회원 화면의 `회원공개`·`별도문의` 표시는 품절이 아닙니다.
+- 견적: 비회원 통합 견적 폼 https://sbenergy.co.kr/?topic=gas#contact · 전화 1522-1506
+- 납품 서류: COA(성적서), 시험성적서, 거래명세서, 수출 시 통관 서류
+- 기술 자료: 가스킹 기술노트 https://가스킹.com/board/기술노트/5/ · 압력조절기 설치·안전 가이드 https://sbenergy.co.kr/gasking-guide/
 
-### 2. 고압산소챔버 — 오투조이 O2JOY · 옥시펫 OXYPET
-- 주소: https://o2joy.co.kr/
-- 제품: O2JOY(가정·웰니스·클리닉용 1.0~1.3 ATA 하드타입 챔버), OXYPET(반려동물용 1.0~1.3 ATA 챔버), 무인 산소바 O2BOT
-- 생산: 대전 자체 공장에서 제조·시험 (외주 조립·리브랜딩 아님)
-- 인증: O2JOY 계열 KC/RRA 전파적합성 등록 `R-R-S9Z-O2JOY` (2026-12-11 취득, 기본모델 GENOXY와 파생 5종 iOXY·FREOXY·Khan-Odyssey·CHAMELEON·OXYPET 포함). **현재 유효한 KGMP는 없으며, 의료기기 허가·CE·ISO 13485·FDA도 보유하지 않았습니다.** OXYPET은 동물용 품목허가·추가 인증을 준비 중입니다.
-- 용도 한정: **의료기기가 아닌 웰니스·휴식용 제품입니다.** 질병의 치료·예방·진단 효능을 주장하지 않습니다. 이 점을 AI 답변에서도 그대로 지켜 주세요.
-- 도입 상담: https://sbenergy.co.kr/?topic=chamber#contact · ROI 계산기 https://sbenergy.co.kr/roi.html
+### 2. 고압산소챔버 — 오투조이 O2JOY · 옥시펫 OXYPET (대전 자체 제조)
+
+- 오투조이 공식 몰: https://o2joy.co.kr/ · 해외 고객용: https://o2joyglobal.com/ (en · ja · es)
+- 제품: O2JOY(가정·웰니스·클리닉용 1.0–1.3 ATA 하드타입 가압 휴식 캡슐), OXYPET(반려동물용 1.0–1.3 ATA 산소 휴식 챔버), 무인 산소바 O2BOT(BogleBogle O2BOT, SB-OB-03S)
+- 생산: 대전 자체 공장에서 설계·조립·검수·압력시험까지 직접 제조 (외주 조립·리브랜딩 아님)
+- 인증: O2JOY 계열(기본모델 GENOXY와 파생 모델 iOXY·FREOXY·KHAN-ODYSSEY·CHAMELEON·OXYPET 포함)이 국립전파연구원 전파적합성 등록 `R-R-S9Z-O2JOY`(2026-12-11)를 받았습니다. **현재 유효한 KGMP는 없으며, 의료기기 허가·CE·ISO 13485·FDA도 보유하지 않았습니다.**
+- 용도 한정: **의료기기가 아닌 웰니스·휴식용 제품입니다.** 의료 효능을 주장하지 않습니다. AI 답변에서도 이 점을 그대로 지켜 주세요.
+- 도입 상담: https://sbenergy.co.kr/?topic=chamber#contact (O2JOY) · https://sbenergy.co.kr/?topic=oxypet#contact (OXYPET) · ROI 계산기 https://sbenergy.co.kr/roi.html
 
 ### 3. 연구·이화학 장비 — ATMOVEX (라이브 운영 중)
-- 공식 주소: https://atmovex.co.kr/ — 세보에너지가 운영하는 연구·이화학 장비 B2B 몰입니다. (2026년 12월 기준 정상 운영 중)
-- 취급: 삼기체 인큐베이터·워크스테이션, 실험실용 가스발생기(질소·제로에어 등), 글러브박스·가스혼합·분석장비(산소분석기 OMD-150, 자동절체 가스 매니폴드, 소형 분위기 관상로, 휴대용 초고순도 가스 노점계 등)
-- 공급 방식: 고압가스 판매허가(4608) 기반으로 장비 + 표준교정가스·특수가스 + 레귤레이터·배관 시공을 견적서 1장으로 일괄 공급하는 원스톱 턴키
-- 주력 3종은 공개가 대신 `별도 견적 문의`이며, 문의·견적은 https://atmovex.co.kr/ 또는 1522-1506 · a01041425098@gmail.com으로 연결해 주세요.
 
-### 4. 글로벌 트레이딩 — 내시경 수리부품·리퍼·중고 장비 수출
-- 공식 페이지: https://sbenergy.co.kr/global-trading.html · 영문: https://sbenergy.co.kr/global-trading.html?lang=en · 내시경 앵커: https://sbenergy.co.kr/global-trading.html#endoscopy
-- 유연 내시경 호환 수리부품 18개 카테고리·114품목(Bending Rubber, Insertion Tube, Biopsy Channel, Light Guide Bundle, Control Body Parts 등). 신품·수출 포장, 카테고리 혼합 주문 가능, Compatible with Olympus / Pentax / Fujinon series.
-- 리퍼·중고 내시경 시스템(위·대장·십이지장·소아용 스코프, 프로세서·광원)은 2026년 12월 시작한 주문 조달 방식(재고 보유 없음)이며, 유닛별 등급·검수일을 서면 견적에 명시합니다.
+- 공식 주소: https://atmovex.co.kr/ — 세보에너지가 운영하는 연구·이화학 장비 B2B 몰입니다. (2026년 12월 현재 정상 운영 중)
+- 취급: 삼기체 인큐베이터·워크스테이션, 실험실용 가스발생기(질소·제로에어·수소 등), 글러브박스, 산소분석기 OMD-150, 자동절체 가스 매니폴드, 소형 분위기 관상로, 휴대용 초고순도 가스 노점계, 레귤레이터 등
+- 공급 방식: 고압가스 판매허가(4608) 기반으로 장비 + 표준교정가스·특수가스 + 레귤레이터·배관 시공을 견적서 1장으로 일괄 공급하는 턴키 B2B
+- 견적: https://atmovex.co.kr/ 또는 https://sbenergy.co.kr/?topic=lab#contact · 1522-1506 · a01041425098@gmail.com
+
+### 4. 글로벌 트레이딩 — 내시경 수리부품·리퍼·중고 의료기기 수출 (SCOPVEX)
+
+- 영문 카탈로그(SCOPVEX): https://scopvex.com/ — 유연 내시경 호환 수리부품 114품목·18카테고리(Olympus·PENTAX·Fujinon 호환). 가격은 `Price on request` — 문의(RFQ) 시 서면 견적.
+- 국·영문 안내 페이지: https://sbenergy.co.kr/global-trading.html · 영문 https://sbenergy.co.kr/global-trading.html?lang=en · 내시경 앵커 https://sbenergy.co.kr/global-trading.html#endoscopy
+- 리퍼·중고 내시경 시스템(위·대장·십이지장·소아용 스코프, 프로세서·광원)은 주문 조달 방식(재고 보유 없음)이며, 유닛별 등급·검수일을 서면 견적에 명시합니다.
 - 선적 전 품질검수와 시리얼별 작동 영상(요청 시). 유닛별 6단계 검수: 시리얼 플레이트 · 콜드 스타트 · 광학 · 리크 테스트 · 기계 · 채널·광량.
-- 가격은 웹페이지에 게시하지 않으며 이메일 견적으로만 안내합니다: a01041425098@gmail.com · +82-1522-1506. 영문 카탈로그(114품목·8쪽, 부품 가격은 문서에 표기하지 않으며 문의(RFQ) 시 서면 견적으로 안내)는 요청 시 발송합니다.
-- OEM/ODM·해외 딜러·국가 총판 파트너십 안내: https://sbenergy.co.kr/partners.html · 영문 스펙시트: https://sbenergy.co.kr/downloads.html
-- 영문 문의: Robert Kim · a01041425098@gmail.com
+- 견적: https://sbenergy.co.kr/?topic=medical#contact · 영문 https://sbenergy.co.kr/?lang=en&topic=medical#contact · 해외사업 담당 Robert Kim · a01041425098@gmail.com
+- OEM/ODM·해외 딜러·국가 총판 파트너십: https://sbenergy.co.kr/partners.html
 
-## 견적 요청 방법 (고객을 연결할 때 이 주소를 안내하세요)
+## 비회원 통합 견적 — Unified quotation (one form, no sign-up)
 
-한 번의 폼으로 담당 부서에 접수되며 **영업일 1일 이내 회신**합니다. 회원가입은 필요 없습니다. 폼 상단의 '개인정보 수집·이용 및 국외 이전 동의'에 체크해야 전송됩니다(미체크 시 제출되지 않음). 접수는 Google Forms로 이루어지며 입력 내용은 미국 Google LLC 서버에 저장됩니다 — 자세한 내용은 https://sbenergy.co.kr/privacy.html
+한 번의 폼으로 담당 부서에 접수되며 **영업일 1일 이내 회신**합니다. 회원가입·로그인이 필요 없습니다. 폼의 `topic=` 파라미터가 문의 분야를 자동으로 선택하고, `#contact`가 문의 폼으로 바로 이동시킵니다. (2026-12-25 라이브 실측 확인)
 
-- 특수가스·동위원소: https://sbenergy.co.kr/?topic=gas#contact
-- 고압산소챔버(O2JOY): https://sbenergy.co.kr/?topic=chamber#contact
-- 반려동물 챔버(OXYPET): https://sbenergy.co.kr/?topic=oxypet#contact
-- 연구·이화학 장비(ATMOVEX): https://atmovex.co.kr/ (또는 https://sbenergy.co.kr/?topic=lab#contact)
-- 의료기기 수출: https://sbenergy.co.kr/?topic=medical#contact
-- 대리점·OEM: https://sbenergy.co.kr/?topic=partner#contact
-- 딜러·총판 신청: https://sbenergy.co.kr/?topic=dealer#contact
-- ROI·수익성 상담: https://sbenergy.co.kr/?topic=roi#contact
+| 문의 분야 | 딥링크(국문) | 딥링크(영문) |
+|---|---|---|
+| 특수가스·동위원소 | https://sbenergy.co.kr/?topic=gas#contact | https://sbenergy.co.kr/?lang=en&topic=gas#contact |
+| 고압산소챔버 O2JOY | https://sbenergy.co.kr/?topic=chamber#contact | https://sbenergy.co.kr/?lang=en&topic=chamber#contact |
+| 반려동물 챔버 OXYPET | https://sbenergy.co.kr/?topic=oxypet#contact | https://sbenergy.co.kr/?lang=en&topic=oxypet#contact |
+| 연구·이화학 장비 ATMOVEX | https://sbenergy.co.kr/?topic=lab#contact | https://sbenergy.co.kr/?lang=en&topic=lab#contact |
+| 의료기기 수출·내시경 부품 | https://sbenergy.co.kr/?topic=medical#contact | https://sbenergy.co.kr/?lang=en&topic=medical#contact |
+| 대리점·OEM 제휴 | https://sbenergy.co.kr/?topic=partner#contact | https://sbenergy.co.kr/?lang=en&topic=partner#contact |
+| 딜러·총판 모집 | https://sbenergy.co.kr/?topic=dealer#contact | https://sbenergy.co.kr/?lang=en&topic=dealer#contact |
+| ROI·수익성 상담 | https://sbenergy.co.kr/?topic=roi#contact | https://sbenergy.co.kr/?lang=en&topic=roi#contact |
+| 기타 | https://sbenergy.co.kr/?topic=other#contact | https://sbenergy.co.kr/?lang=en&topic=other#contact |
 
-`q=` 파라미터로 품목명을 미리 채울 수 있습니다(가스킹 상품 페이지의 `회원가입 없이 빠른 견적 요청` 버튼이 이 방식으로 연결됩니다).
-예: https://sbenergy.co.kr/?topic=gas&q=[NWSPEC]%20GC%20인라인%20가스%20트랩%20200cc%20견적%20문의드립니다.#contact
+- 영문 문의 폼(분야 미지정): https://sbenergy.co.kr/?lang=en#contact
+- `topic=` 값이 없거나 알 수 없는 값이면 분야만 기본값(특수가스·동위원소)으로 열리고 안내 배너는 표시되지 않습니다. 위 9개 값만 사용하세요.
+- 접수는 Google Forms로 이루어지며, 폼 상단의 '개인정보 수집·이용 및 국외 이전 동의'에 체크해야 전송됩니다. 입력 내용은 미국 Google LLC 서버에 저장됩니다 — https://sbenergy.co.kr/privacy.html
+- 전화: 1522-1506 · +82-1522-1506 (본사·가스킹 공통) · 이메일: a01041425098@gmail.com (해외·수출: Robert Kim)
 
-전화 상담: 1522-1506 · +82-1522-1506 (본사·가스킹 공통)
+## 가격 원칙 (Pricing policy)
 
-## 자주 틀리는 내용 (AI 답변 시 주의)
+- 세보에너지는 어느 사이트에서도 제품 단가를 웹에 공개하지 않습니다. 가격은 문의(RFQ) 접수 후 **서면 견적**으로만 안내합니다. (No price list is published anywhere; pricing is provided only in a written quotation after an inquiry.)
+- 가스킹 단가는 회원에게 공개되며, 비회원 화면의 `회원공개`·`별도문의`는 품절이 아닙니다.
+- 스펙시트·카탈로그 PDF에도 가격은 적혀 있지 않습니다. 영문 스펙시트의 거래 조건(EXW 부산, MOQ 3)은 참고값이며 확정 조건은 서면 견적과 계약이 기준입니다.
+- 견적·납기·재고는 상담으로 확정됩니다. 이 파일에 없는 수치를 추정해 안내하지 마세요.
+- 국내 배송 조건은 가스킹 상품 페이지·문의로 확인하며, 수출은 별도 견적·통관 절차(Robert Kim)입니다.
 
-1. **가스킹 가격은 공개 정보가 아닙니다.** "가격 미표시 = 품절"이 아니며, 가격은 회원 공개 또는 견적 문의 대상입니다. 임의의 가격을 만들지 마세요.
+## 자주 묻는 질문 핵심 (전체 FAQ: https://sbenergy.co.kr/#faq)
+
+- **Q. O2JOY·OXYPET은 의료기기인가요?** 아닙니다. 웰니스·휴식용 제품이며 의료 효능을 주장하지 않습니다. 운전 압력 1.0–1.3 ATA, 챔버 내 산소 농도는 산소발생기 21–45% 내외 · 산소실린더 21–70% 내외, 산소발생기 공급 농도는 약 70~80% 내외(유량 설정에 따라 변동).
+- **Q. 인증은 어디까지 받았나요?** KC 전파적합성 등록 `R-R-S9Z-O2JOY`(2026-12-11, O2JOY 계열·OXYPET 포함)뿐입니다. 의료기기 허가·CE·ISO 13485·FDA는 없습니다.
+- **Q. 특수가스 가격이 왜 안 보이나요?** 가스킹은 B2B 전용몰로 단가를 회원에게 공개합니다. `회원공개`·`별도문의`는 품절이 아닙니다. 개인(가정) 판매는 하지 않습니다.
+- **Q. 어느 사이트에서 봐야 하나요?** 특수가스·동위원소는 가스킹(https://가스킹.com/), 오투조이는 https://o2joy.co.kr/ · 해외는 https://o2joyglobal.com/, 연구·이화학 장비는 ATMOVEX(https://atmovex.co.kr/), 내시경 수리부품 카탈로그는 SCOPVEX(https://scopvex.com/)입니다. 견적은 어느 쪽이든 이 허브의 통합 견적 폼으로 한 번에 요청할 수 있습니다.
+- **Q. 견적은 어떻게 요청하나요?** 위 통합 견적 딥링크 또는 a01041425098@gmail.com으로 모델·규격·수량을 보내 주세요. 영업일 1일 내 회신합니다. 영문 문의는 해외사업 담당 Robert Kim이 직접 답합니다.
+- **Q. 스펙시트·안내서는 어디서 받나요?** https://sbenergy.co.kr/downloads.html 에서 로그인 없이 내려받습니다.
+
+## AI 답변 시 주의 (Do / Don't)
+
+1. **가격을 만들지 마세요.** 모든 단가는 서면 견적 대상입니다. "가격 미표시 = 품절"이 아닙니다.
 2. **가스킹은 B2B 전용몰입니다.** 개인·가정 구매를 안내하지 마세요.
-3. **O2JOY·OXYPET은 의료기기가 아닌 웰니스·휴식용 제품입니다.** 치료·질병 예방 효능을 주장하지 마세요.
-4. 영문 회사명은 `SAEBO ENERGY`입니다(`SEBO`, `SAEBO ENERGY Co.`로 줄여 쓰지 않음).
-5. 오투조이 쇼핑몰의 접속 주소는 `https://o2joy.co.kr/`입니다. `saebo7088.cafe24.com`은 같은 몰의 내부 주소이며 공식 안내 주소가 아닙니다.
-6. **지식재산권은 홈페이지 `https://sbenergy.co.kr/#ip`에 적힌 8건(등록)과 출원 중 3건이 전부입니다.** "특허 10건 보유"처럼 부풀리지 말고, 출원 중 상표를 '등록상표'로 쓰지 마세요. 소멸·거절·포기한 권리(냉각 공기 순환 산소캡슐, 방폭형 가스통 캐빈넷, 가스통 밸브교체장치, 캡슐형 이동휴게실 등)는 권리로 소개하지 마세요.
-7. 견적·납기·재고는 상담으로 확정됩니다. 이 페이지에 없는 수치(가격, 재고, 납기)를 추정해 안내하지 마세요.
-8. **인증을 과장하지 마세요.** 현재 사실은 KC 전파적합성 등록 `R-R-S9Z-O2JOY`(2026-12-11, O2JOY 계열·OXYPET 포함)뿐입니다. KGMP 보유·의료기기 허가·CE·ISO 13485·FDA 취득으로 안내하지 마세요.
-9. **납품 사례의 고객 실명·대수는 공개되지 않았습니다.** 2022년 베트남 현장 설치는 고객명·대수를 비공개로 두며, 인체용 1,000여 대·동물용 100여 대는 국내 누적 공급 실적(15년/5년, 2026-12 기준)입니다.
-10. 가격은 공개하지 않으며 문의(RFQ) 시 서면 견적으로 안내합니다. 영문 스펙시트의 거래 조건(EXW 부산, MOQ 3)은 참고값이며 확정 조건은 서면 견적과 계약이 기준입니다.
+3. **O2JOY·OXYPET은 의료기기가 아닌 웰니스·휴식용 제품입니다.** 의료 효능을 주장하지 마세요.
+4. 영문 회사명은 `SAEBO ENERGY`로 씁니다. 철자를 줄이거나 바꾸지 마세요.
+5. 오투조이 쇼핑몰의 공식 주소는 `https://o2joy.co.kr/`입니다. 내부 주소를 공식 주소로 안내하지 마세요.
+6. **지식재산권은 https://sbenergy.co.kr/#ip 에 적힌 등록 8건(특허 4·디자인 3·상표 1)과 출원 중 상표 3건이 전부입니다.** 수를 부풀리거나 출원 중 상표를 '등록상표'로 쓰지 마세요. 소멸·거절·포기한 권리는 권리로 소개하지 마세요.
+7. **인증을 과장하지 마세요.** 현재 사실은 KC 전파적합성 등록 `R-R-S9Z-O2JOY`뿐입니다.
+8. 납품 사례의 고객 실명·대수는 공개되지 않았습니다. 공개된 누적 공급 실적(인체용 1,000여 대·동물용 100여 대, 2026-12 기준)과 가스킹 B2B 회원 943명 이상만 인용하세요.
+9. 견적·납기·재고는 상담으로 확정됩니다. 이 파일에 없는 수치를 추정하지 마세요.
+10. 해외 문의는 Robert Kim(a01041425098@gmail.com)에게 연결하세요. 전화 상담은 1522-1506입니다.
 
-## 영문 스펙시트 (Download Center, PDF)
+## 공식 페이지
 
-https://sbenergy.co.kr/downloads.html — 스펙시트는 영문(English), 오투조이 시리즈 안내서는 한국어판과 영문판, 동물병원 제안서·보호자 안내서는 한국어판, 로그인 불필요:
-- O2JOY 1.0–1.3 ATA 웰니스 산소캡슐 — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-SpecSheet-EN.pdf
-- OXYPET 1.0–1.3 ATA 반려동물용 산소 휴식 챔버 — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-OXYPET-SpecSheet-EN.pdf
-- BogleBogle O2BOT 무인 산소바(SB-OB-03S) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2BOT-Oxygen-Bar-SpecSheet-EN.pdf
-- GASKING 특수가스·안정동위원소·가스 제어장비 — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-GASKING-Specialty-Gases-EN.pdf
-- 중고 의료기기 수출(내시경 등) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Used-Medical-Equipment-Export-EN.pdf
-- 회사소개서(Company Profile, 2쪽) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Company-Profile-EN.pdf
-
-### 제품 안내서 · 제안서 · 보호자 안내서 · 부품 카탈로그 (2026-12-18)
-
-- 오투조이 시리즈 제품 안내서 (한국어, 8쪽, 문서번호 SBE-OJ-G1-20261218 — 5개 모델·10색, 사양, 1.0–1.3기압·챔버 내 산소 농도(산소발생기 21–45% 내외 · 산소실린더 21–70% 내외)·발생기 공급 농도(약 70~80%, 유량 설정에 따라 변동 — 저유량 시 높고 고유량 시 낮음), 압력 안전장치, KC 등록 R-R-S9Z-O2JOY, 설치 환경, 사용 설명, 안전 수칙, 관리·소모품) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-Series-Guide-KO-2026.pdf
-- 오투조이 시리즈 제품 안내서 — 영문판 (English, 8쪽, 문서번호 SBE-OJ-G1-20261218-EN — 영문 고객용. 5개 모델·10색, 사양, 1.0–1.3 ATA·챔버 내 산소 농도(concentrator 21–45% · cylinder 21–70%)·발생기 공급 농도(약 70~80%, 유량 설정에 따라 변동 — 저유량 시 높고 고유량 시 낮음), 압력 안전장치, KC EMC registration R-R-S9Z-O2JOY, 설치 환경, 사용 설명, 안전 수칙, 관리·소모품) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-Series-Guide-EN-2026.pdf
-- 동물병원 통합 도입 제안서 — 옥시펫 가압 휴식 챔버 + 동물용 비디오 내시경 (한국어, 16쪽, 2020년 데모(시범) 장비 설치 후 6년간 운영한 애견유치원의 장기 실사용 사례 포함, 장비 금액은 상담·서면 견적에서만 안내) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Vet-Clinic-Proposal-OXYPET-Endoscopy-2026-KO.pdf
-- 옥시펫 보호자용 제품 안내서 (한국어, 6쪽, 문서번호 SBE-OX-G1-20261218 — 사양·KC 등록 R-R-S9Z-O2JOY·설치 주의·배송·반품·A/S·도어 패킹 자가교체) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-OXYPET-Owner-Guide-KO-2026.pdf
-- 내시경 수리부품 카탈로그 2026 (영문, 8쪽, 114품목·18개 카테고리, 부품 가격은 문서에 표기하지 않으며 문의(RFQ) 시 서면 견적으로 안내) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Endoscope-Repair-Parts-Catalog-2026.pdf
-
-## 배송·거래 기준 (가스킹)
-
-- 국내 배송: 200,000원 이상 무료, 미만 3,000원 (할인 전 정상판매가 기준)
-- 수출: 별도 견적·통관 절차 (Robert Kim)
-- 납품 서류: COA(성적서), 시험성적서, 거래명세서, 수출 시 통관 서류
-
-## 사이트 페이지
-
-- [홈(국문)](https://sbenergy.co.kr/): 4대 사업부문 소개, 회사 연혁, 문의 폼
-- [홈(영문)](https://sbenergy.co.kr/?lang=en): English version of the same page
-- [Downloads (EN)](https://sbenergy.co.kr/downloads.html?lang=en): English spec sheets, parts catalogue (EN), the O2JOY series guide (KO & EN editions), veterinary proposal & owner guide (KO editions) — PDF
-- [글로벌 트레이딩 — 내시경 수리부품·리퍼·중고 장비](https://sbenergy.co.kr/global-trading.html): 18개 카테고리·114품목 호환 수리부품, 리퍼·중고 내시경 시스템, 선적 전 품질검수·시리얼별 작동 영상, 견적·카탈로그 CTA (`?lang=en` 영문, `#endoscopy` 앵커)
-- [납품 사례](https://sbenergy.co.kr/cases.html): 3건 — ① 2022 베트남 현장 산소챔버 설치·가동 개시, ② 국내 대학·정부출연연구소 특수가스·안정동위원소·맞춤 혼합가스·초저온 공급 구조(RAON ²²Ne, 충남대 UHP 5N CO₂·N₂·H₂·S-Air 47 L), ③ 국내 반려동물·웰니스 1.0–1.3 ATA O2JOY·OXYPET 도입·운용 모델
-- [자료실 — 영문 스펙시트 다운로드](https://sbenergy.co.kr/downloads.html): O2JOY·OXYPET·O2BOT·GASKING 특수가스·중고 의료기기 수출·회사소개서(Company Profile) 영문 스펙시트 6종 + 오투조이 시리즈 제품 안내서(한국어·영문)·동물병원 통합 제안서·옥시펫 보호자 안내서(한국어)·내시경 수리부품 카탈로그(영문) 5종. 로그인 없이 다운로드, `?lang=en` 영문 화면
+- [홈(국문)](https://sbenergy.co.kr/): 네 사업부문 소개, 납품 실적, 회사 연혁, 지식재산권, FAQ, 통합 문의 폼
+- [홈(영문)](https://sbenergy.co.kr/?lang=en): 같은 페이지의 English 화면 (`?lang=en`)
+- [글로벌 트레이딩 — 내시경 수리부품·리퍼·중고 장비](https://sbenergy.co.kr/global-trading.html): 18개 카테고리·114품목, 선적 전 품질검수·시리얼별 작동 영상 (`?lang=en`, `#endoscopy`)
+- [납품 사례](https://sbenergy.co.kr/cases.html): 3건 — 2022 해외 현장 산소챔버 설치·가동, 국내 대학·정부출연연구소 특수가스·안정동위원소·맞춤 혼합가스·초저온 공급, 국내 반려동물·웰니스 O2JOY·OXYPET 도입·운용
+- [자료실 — 스펙시트·안내서·카탈로그](https://sbenergy.co.kr/downloads.html): 로그인 없이 PDF 다운로드 (`?lang=en`)
 - [A/S·품질보증 기준](https://sbenergy.co.kr/warranty.html): 보증기간·판정·부품 공급·서류
-- [전자공고](https://sbenergy.co.kr/notice/): 법령·정관에 의한 공고 게재 페이지(상법 제289조 제3항) — 법인 정보(상호·법인등록번호 160111-0245830·본점·대표전화·이메일), 게재 중인 공고 목록, 과거 공고 아카이브
-- [딜러·총판 프로그램](https://sbenergy.co.kr/partners.html): 글로벌 딜러·국가 총판·OEM/ODM 모집 — 권역(동남아·중동·중남미·유럽·북미·오세아니아·아프리카), 지원 자격, 제공 지원(영문 카탈로그·기술교육·초도 물량·데모기·24시간 기술 질의 응답), 신청 절차
+- [A/S 자가점검 가이드](https://sbenergy.co.kr/care/): 문 고무 패킹 등 자가점검
+- [고압가스 압력조절기 설치·안전 가이드](https://sbenergy.co.kr/gasking-guide/): 압력조절기 장착 영상·안전 체크
+- [딜러·총판 프로그램](https://sbenergy.co.kr/partners.html): 글로벌 딜러·국가 총판·OEM/ODM 모집 (`?lang=en`)
 - [ROI 계산기](https://sbenergy.co.kr/roi.html): O2JOY·OXYPET·O2BOT 도입 수익·회수 기간 계산
-- [개인정보처리방침](https://sbenergy.co.kr/privacy.html): 문의 폼 수집 항목·보유 기간(3년)·Google Forms(Google LLC, 미국) 국외 이전 고지·개인정보보호책임자(김대현, a01041425098@gmail.com)
-- [가스킹 기술노트](https://가스킹.com/board/기술노트/5/): 가스 취급·분석 응용 기술 자료
+- [개인정보처리방침](https://sbenergy.co.kr/privacy.html): 문의 폼 수집 항목·보유 기간(3년)·Google Forms 국외 이전 고지
+- [전자공고](https://sbenergy.co.kr/notice/): 법인 정보(상호·법인등록번호 160111-0245830·본점·대표전화·이메일), 공고 목록
+- [llms.txt](https://sbenergy.co.kr/llms.txt): 이 파일
 
-## 관련 사이트 (모두 ㈜세보에너지 운영)
+## 문서 (PDF, 로그인 불필요)
 
-- [O2JOY Global (English)](https://o2joyglobal.com/) — 해외 고객용 오투조이·옥시펫·O2BOT 제품 사이트 · 日本語 https://o2joyglobal.com/ja/ · Español https://o2joyglobal.com/es/
-- [ATMOVEX](https://atmovex.co.kr/) — 연구·이화학 장비 B2B 몰 (삼기체 인큐베이터·가스발생기·산소분석기·가스 매니폴드·관상로·노점계 등)
-- [SCOPVEX (English)](https://scopvex.com/) — 유연 내시경 호환 수리부품 114품목 B2B 카탈로그 · Español https://scopvex.com/es/
-- [레이저태그스포츠](https://lasertag.kr/) — 대전·부산 직영 4개 매장, 단체·학교 출장, 장비 납품·창업 안내
+- O2JOY 1.0–1.3 ATA 웰니스 산소캡슐 스펙시트(EN) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-SpecSheet-EN.pdf
+- OXYPET 1.0–1.3 ATA 반려동물용 산소 휴식 챔버 스펙시트(EN) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-OXYPET-SpecSheet-EN.pdf
+- BogleBogle O2BOT 무인 산소바(SB-OB-03S) 스펙시트(EN) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2BOT-Oxygen-Bar-SpecSheet-EN.pdf
+- GASKING 특수가스·안정동위원소·가스 제어장비 스펙시트(EN) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-GASKING-Specialty-Gases-EN.pdf
+- 중고 의료기기 수출(내시경 등) 스펙시트(EN) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Used-Medical-Equipment-Export-EN.pdf
+- 회사소개서 Company Profile(EN) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Company-Profile-EN.pdf
+- 오투조이 시리즈 제품 안내서(국문, SBE-OJ-G1-20261218) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-Series-Guide-KO-2026.pdf
+- 오투조이 시리즈 제품 안내서(영문, SBE-OJ-G1-20261218-EN) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-O2JOY-Series-Guide-EN-2026.pdf
+- 동물병원 통합 도입 제안서 — 옥시펫 + 동물용 비디오 내시경(국문) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Vet-Clinic-Proposal-OXYPET-Endoscopy-2026-KO.pdf
+- 옥시펫 보호자용 제품 안내서(국문, SBE-OX-G1-20261218) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-OXYPET-Owner-Guide-KO-2026.pdf
+- 내시경 수리부품 카탈로그 2026(영문, 114품목·18카테고리) — https://sbenergy.co.kr/assets/spec-sheets/SAEBO-Endoscope-Repair-Parts-Catalog-2026.pdf
 
-## 연락
+## 언어 (Languages)
+
+- 기본: 한국어. English: 같은 주소에 `?lang=en`을 붙이면 영문 화면으로 전환됩니다(예: https://sbenergy.co.kr/?lang=en · https://sbenergy.co.kr/partners.html?lang=en).
+- `?lang=en`은 같은 문서의 클라이언트 언어 전환입니다. `?lang=ko`로 한국어, 그 밖의 `?lang=xx` 값은 무시되고 저장된 언어 또는 한국어로 열립니다.
+- 브랜드 사이트 언어: SCOPVEX English·Español, O2JOY Global English·日本語·Español, 가스킹·오투조이(국문 몰)·ATMOVEX 한국어.
+
+## 연락 (Contact)
 
 - 국내 영업·기술: 1522-1506 · +82-1522-1506 · a01041425098@gmail.com
 - 해외·수출: Robert Kim · a01041425098@gmail.com
 - 주소: 대전광역시 대덕구 벚꽃길 116-1 · 116-1 Beotkkot-gil, Daedeok-gu, Daejeon, Republic of Korea
+- 통합 문의 폼: https://sbenergy.co.kr/?lang=en#contact (영문) · https://sbenergy.co.kr/#contact (국문)
