@@ -130,9 +130,51 @@ html.gtm-open body{padding-right:var(--gtm-sbw,0px)}
 .chan__v.gt-addr{word-break:normal;overflow-wrap:anywhere;font-size:1.02rem;line-height:1.45}
 .chan__v.gt-chan{word-break:normal}
 </style>
+<style id="ny2027-css">
+/* ===== NY2027 greeting bar — added 2026-12-25, remove on/after 2027-01-05 =====
+   Backup + removal guide: downloads/newyear-banner-backup-2026-12-25/README.md */
+:root{--ny27-h:36px}
+html{scroll-padding-top:calc(90px + var(--ny27-h))}
+html body{padding-top:var(--ny27-h)}
+html body .hdr{top:var(--ny27-h)}
+.ny27{position:fixed;top:0;left:0;right:0;z-index:70;display:flex;align-items:center;justify-content:center;gap:12px;min-height:var(--ny27-h);padding:4px 46px;background:#0f1f3a;color:#ffffff;font-family:'Inter','Noto Sans KR',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12.5px;font-weight:500;letter-spacing:.045em;line-height:1.4;text-align:center;border-bottom:1px solid rgba(232,201,122,.6)}
+.ny27__orn{flex:none;color:#e8c97a;font-size:9px;line-height:1;letter-spacing:0}
+.ny27__txt{margin:0;white-space:nowrap}
+.ny27__em{color:#e8c97a;font-weight:600}
+.ny27__x{position:absolute;right:12px;top:50%;transform:translateY(-50%);display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;padding:0;border:0;background:none;color:#e8c97a;font-size:18px;line-height:1;cursor:pointer;opacity:.85}
+.ny27__x:hover,.ny27__x:focus-visible{opacity:1;color:#fff}
+.ny27__br{display:none}
+@media (max-width:720px){
+  :root{--ny27-h:40px}
+  .ny27{gap:0;padding:5px 34px 5px 12px;font-size:11px;letter-spacing:.01em}
+  .ny27__orn{display:none}
+  .ny27__txt{white-space:normal}
+  .ny27__br{display:inline}
+}
+html.ny27-off{--ny27-h:0px}
+html.ny27-off .ny27{display:none}
+</style>
+<script>try{if(sessionStorage.getItem('ny27d')==='1')document.documentElement.classList.add('ny27-off');}catch(e){}</script>
 </head>
 <body>
 <a class="skip" href="#main" data-en="Skip to content">본문 바로가기</a>
+<!-- NY2027 greeting bar — remove on/after 2027-01-05 (backup: downloads/newyear-banner-backup-2026-12-25/) -->
+<div class="ny27" id="ny27" role="region" aria-label="Season’s Greetings &amp; Happy New Year 2027">
+  <span class="ny27__orn" aria-hidden="true">✦</span>
+  <p class="ny27__txt">Season’s Greetings &amp; Happy New Year 2027<br class="ny27__br"> <span class="ny27__em">— Warm Wishes from SAEBO Energy</span></p>
+  <span class="ny27__orn" aria-hidden="true">✦</span>
+  <button type="button" class="ny27__x" id="ny27-x" aria-label="Dismiss greeting" title="Dismiss">&times;</button>
+</div>
+<script id="ny27-js">
+(function(){var h=document.documentElement,b=document.getElementById('ny27');if(!b)return;
+function sz(){h.style.setProperty('--ny27-h',(h.classList.contains('ny27-off')?0:b.offsetHeight)+'px');}
+sz();window.addEventListener('resize',sz);window.addEventListener('load',sz);
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(sz);}
+var x=document.getElementById('ny27-x');
+if(x){x.addEventListener('click',function(){h.classList.add('ny27-off');try{sessionStorage.setItem('ny27d','1');}catch(e){}sz();});}
+})();
+</script>
+
 
 <header class="hdr" id="hdr">
   <div class="container hdr__inner">
