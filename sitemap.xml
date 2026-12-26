@@ -58,6 +58,22 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/gasking-guide/"/>
   </url>
   <url>
+    <loc>https://sbenergy.co.kr/matcher/gas/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/matcher/gas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/matcher/gas/"/>
+  </url>
+  <url>
+    <loc>https://sbenergy.co.kr/matcher/o2joy/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/matcher/o2joy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/matcher/o2joy/"/>
+  </url>
+  <url>
     <loc>https://sbenergy.co.kr/warranty.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>

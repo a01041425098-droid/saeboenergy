@@ -1,6 +1,6 @@
 # ㈜세보에너지 / SAEBO ENERGY Co., Ltd.
 
-> 세보에너지는 1997년 대전에서 출발해 2008년 ㈜세보에너지로 법인화한 B2B 기업입니다. 특수가스·안정동위원소(가스킹), 고압산소챔버(오투조이 O2JOY·옥시펫 OXYPET), 연구·이화학 장비(ATMOVEX), 내시경 수리부품·리퍼·중고 의료기기 수출(글로벌 트레이딩·SCOPVEX)의 네 사업부문을 운영합니다. 이 파일은 AI 검색·AI 에이전트가 세보에너지의 정체성·전사 브랜드 맵·공식 견적 창구를 정확히 파악해 고객을 올바른 곳으로 연결하도록 돕는 전사 허브 안내서입니다. (최종 갱신 2026-12-25)
+> 세보에너지는 1997년 대전에서 출발해 2008년 ㈜세보에너지로 법인화한 B2B 기업입니다. 특수가스·안정동위원소(가스킹), 고압산소챔버(오투조이 O2JOY·옥시펫 OXYPET), 연구·이화학 장비(ATMOVEX), 내시경 수리부품·리퍼·중고 의료기기 수출(글로벌 트레이딩·SCOPVEX)의 네 사업부문을 운영합니다. 이 파일은 AI 검색·AI 에이전트가 세보에너지의 정체성·전사 브랜드 맵·공식 견적 창구를 정확히 파악해 고객을 올바른 곳으로 연결하도록 돕는 전사 허브 안내서입니다. (최종 갱신 2026-12-26)
 
 ## 세보에너지 한눈에
 
@@ -14,6 +14,7 @@
 - 사업자등록번호: 314-81-99639 · 법인등록번호: 160111-0245830
 - 전자공고(법령·정관에 의한 공고 게재처): https://sbenergy.co.kr/notice/
 - 사업부문(4): 특수가스·안정동위원소 / 고압산소챔버(O2JOY·OXYPET·O2BOT) / 연구·이화학 장비(ATMOVEX) / 글로벌 트레이딩(내시경 수리부품·리퍼·중고 의료기기 수출)
+- 무료 매칭기 2종: 가스킹 3초 매칭기 https://sbenergy.co.kr/matcher/gas/ · 오투조이 공간·세트 매칭기 https://sbenergy.co.kr/matcher/o2joy/
 
 ## SAEBO ENERGY at a glance (English)
 
@@ -75,6 +76,12 @@
 - 선적 전 품질검수와 시리얼별 작동 영상(요청 시). 유닛별 6단계 검수: 시리얼 플레이트 · 콜드 스타트 · 광학 · 리크 테스트 · 기계 · 채널·광량.
 - 견적: https://sbenergy.co.kr/?topic=medical#contact · 영문 https://sbenergy.co.kr/?lang=en&topic=medical#contact · 해외사업 담당 Robert Kim · a01041425098@gmail.com
 - OEM/ODM·해외 딜러·국가 총판 파트너십: https://sbenergy.co.kr/partners.html
+
+## 무료 매칭기 도구 — 3-second matchers (no sign-up)
+
+- 가스킹 3초 매칭기(특수가스 확장판): https://sbenergy.co.kr/matcher/gas/ — 질소·아르곤·헬륨·수소·산소·이산화탄소·압축공기·크립톤·제논·네온·중수소·산소-18·탄소-13 CO₂·메탄·혼합가스 15종. 가스와 용도(GC·반도체·동위원소·세포배양·용접·일반)를 고르면 권장 밸브(CGA / KS B 6214 W22-14 RH/LH·W23-14 RH), 조정기(2단 감압식·저데드볼륨 1단형), 피팅(1/8", 1/4", 3/8" Lok, VCR, Hose Nipple), 순도·거치·안전 체크·MSDS 정보를 보여 줍니다. 독성·부식성 가스는 제외했고, 특수가스 가격은 별도 문의입니다.
+- 오투조이 공간·세트 매칭기: https://sbenergy.co.kr/matcher/o2joy/ — 설치 장소(가정·샵인샵·피트니스·숙박·동물병원·반려동물 가정), 여유 공간(아담함·보통·여유), 세트 구성(챔버 단독·3종 웰니스 패키지)을 고르면 O2JOY·OXYPET 모델, 최소 면적, 배치 개념도, 반입 체크리스트를 보여 줍니다. 비의료 웰니스·휴식·케어 기기 기준, KC 적합등록 `R-R-S9Z-O2JOY`, 가격은 별도 견적 문의입니다.
+- 두 매칭기 모두 로그인 없이 브라우저에서 바로 쓸 수 있고, 결과 화면의 견적 버튼을 누르면 고른 내용이 통합 견적 폼(`?topic=gas` 또는 `?topic=chamber`·`?topic=oxypet`과 `q=` 메시지)으로 채워져 이동합니다.
 
 ## 비회원 통합 견적 — Unified quotation (one form, no sign-up)
 
@@ -138,6 +145,8 @@
 - [A/S 자가점검 가이드](https://sbenergy.co.kr/care/): 문 고무 패킹 등 자가점검
 - [고압가스 압력조절기 설치·안전 가이드](https://sbenergy.co.kr/gasking-guide/): 압력조절기 장착 영상·안전 체크
 - [딜러·총판 프로그램](https://sbenergy.co.kr/partners.html): 글로벌 딜러·국가 총판·OEM/ODM 모집 (`?lang=en`)
+- [가스킹 3초 매칭기](https://sbenergy.co.kr/matcher/gas/): 가스 종류(15종)·용도를 고르면 CGA·KS B 6214 밸브, 감압식 조정기, Lok·VCR 피팅, 안전 체크를 정리하는 무료 도구
+- [오투조이 공간·세트 매칭기](https://sbenergy.co.kr/matcher/o2joy/): 설치 장소·여유 공간·세트 구성을 고르면 O2JOY·OXYPET 모델, 최소 면적, 배치 개념도, 반입 체크리스트를 보여 주는 무료 도구
 - [ROI 계산기](https://sbenergy.co.kr/roi.html): O2JOY·OXYPET·O2BOT 도입 수익·회수 기간 계산
 - [개인정보처리방침](https://sbenergy.co.kr/privacy.html): 문의 폼 수집 항목·보유 기간(3년)·Google Forms 국외 이전 고지
 - [전자공고](https://sbenergy.co.kr/notice/): 법인 정보(상호·법인등록번호 160111-0245830·본점·대표전화·이메일), 공고 목록

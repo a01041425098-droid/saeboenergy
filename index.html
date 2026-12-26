@@ -911,6 +911,23 @@ html:not([lang="ko"]):not([lang="en"]) .nav a{font-size:.82rem}
 .card__pill:hover svg{transform:translate(2px,-2px);opacity:1}
 .card__pill--pdf svg{width:13px;height:13px}
 
+/* ============ MATCHER TOOLS ============ */
+.mtools{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.mtool{position:relative;display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px 30px 26px;text-decoration:none;color:inherit;transition:transform .3s,box-shadow .3s,border-color .3s;overflow:hidden}
+.mtool::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--blue));opacity:0;transition:opacity .3s}
+.mtool:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#D6DEE9}
+.mtool:hover::before{opacity:1}
+.mtool__brand{font-family:var(--font-display);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#B08A45;font-weight:700}
+.mtool h3{font-size:1.2rem;font-weight:700;letter-spacing:-.012em;color:var(--ink);margin:0}
+.mtool p{color:var(--body);font-size:.93rem;line-height:1.72;margin:0}
+.mtool__cta{margin-top:auto;padding-top:14px;display:inline-flex;align-items:center;gap:.45em;color:#2559B8;font-weight:700;font-size:.88rem;font-family:var(--font-display)}
+.mtool__cta svg{width:14px;height:14px;transition:transform .25s}
+.mtool:hover .mtool__cta svg{transform:translateX(3px)}
+@media (max-width:760px){
+  .mtools{grid-template-columns:1fr}
+  .mtool{padding:24px 22px 22px}
+}
+
 /* ============ PROOF ============ */
 .proof{display:grid;grid-template-columns:.82fr 1.18fr;gap:64px;align-items:start}
 .proof__aside{position:sticky;top:110px}
@@ -1249,6 +1266,7 @@ if(x){x.addEventListener('click',function(){h.classList.add('ny27-off');try{sess
 
     <nav class="nav" aria-label="주요 메뉴" data-en-label="Main menu">
       <a href="#business" data-en="Divisions">사업부문</a>
+      <a href="#matcher" data-en="Matchers">매칭기</a>
       <a href="cases.html" data-en="Cases">납품사례</a>
       <a href="downloads.html" data-en="Downloads">자료실</a>
       <a href="warranty.html" data-en="A/S &amp; warranty">A/S·보증</a>
@@ -1278,6 +1296,8 @@ if(x){x.addEventListener('click',function(){h.classList.add('ny27-off');try{sess
   <div class="mnav" id="mnav">
     <div class="mnav__in">
       <a href="#business" data-en="Divisions">사업부문</a>
+      <a href="matcher/gas/" data-en="GASKING 3-second gas matcher">가스킹 3초 매칭기</a>
+      <a href="matcher/o2joy/" data-en="O2JOY space &amp; set matcher">오투조이 공간·세트 매칭기</a>
       <a href="global-trading.html#endoscopy" data-en="Global Trading — endoscopes">글로벌 트레이딩 — 내시경</a>
       <a href="cases.html" data-en="Cases">납품사례</a>
       <a href="downloads.html" data-en="Downloads">자료실</a>
@@ -1451,6 +1471,9 @@ if(x){x.addEventListener('click',function(){h.classList.add('ny27-off');try{sess
           <a class="card__link" href="https://xn--o39aj34b93j.com" target="_blank" rel="noopener"><span data-en="GASKING.com">가스킹.com</span>
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
+          <a class="card__link" href="matcher/gas/"><span data-en="3-second matcher">3초 매칭기</span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
           <a class="card__link" href="?topic=gas#contact" data-en="Request a gas quote">가스 견적 문의</a>
           <span class="card__note" data-en="B2B store">B2B 전용몰</span>
         </div>
@@ -1500,6 +1523,9 @@ if(x){x.addEventListener('click',function(){h.classList.add('ny27-off');try{sess
           </a>
         </div>
         <div class="card__foot">
+          <a class="card__link" href="matcher/o2joy/"><span data-en="Space &amp; set matcher">공간·세트 매칭기</span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
           <a class="card__link" href="?topic=chamber#contact"><span data-en="Chamber inquiry">챔버 도입 문의</span>
             <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
@@ -1573,6 +1599,36 @@ if(x){x.addEventListener('click',function(){h.classList.add('ny27-off');try{sess
         </div>
       </article>
 
+    </div>
+  </div>
+</section>
+
+<!-- ============ MATCHERS ============ -->
+<section class="sec sec--tint" id="matcher">
+  <div class="container">
+    <div class="shead">
+      <p class="eyebrow"><span class="eyebrow__line"></span>3-SECOND MATCHERS</p>
+      <h2 data-en="Pick a few conditions — get the specification in 3 seconds">고르기만 하면 사양이 나옵니다 — 3초 매칭기</h2>
+      <p data-en="Choose the gas and its use, or the installation place and available space. The matchers show the recommended valve, regulator and fittings, or the chamber model and minimum room size. No sign-up — your selection is carried straight into the inquiry form.">가스 종류와 용도, 설치할 곳과 공간 크기만 고르면 권장 밸브·조정기·피팅 또는 챔버 모델·최소 면적을 바로 보여 드립니다. 회원가입 없이 고르신 내용이 그대로 통합 견적 폼으로 넘어갑니다.</p>
+    </div>
+
+    <div class="mtools">
+      <a class="mtool" href="matcher/gas/">
+        <span class="mtool__brand" data-en="GASKING · Specialty gases">GASKING · 특수가스</span>
+        <h3 data-en="GASKING 3-second matcher">가스킹 3초 매칭기 · 특수가스 확장판</h3>
+        <p data-en="Nitrogen, argon, helium, hydrogen, oxygen, high-purity, rare gases, stable isotopes, methane and custom mixtures — 15 gases. Pick a gas and its use to get the CGA / KS B 6214 valve, regulator, piping fittings and safety checks in one view.">질소·아르곤·헬륨·수소·산소부터 희귀가스·안정동위원소·메탄·혼합가스까지 15종.<br>가스와 용도를 고르면 CGA·KS B 6214 밸브, 조정기, 배관·피팅, 안전 체크를 한 번에 정리합니다.</p>
+        <span class="mtool__cta"><span data-en="Open the matcher">매칭기 열기</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
+      <a class="mtool" href="matcher/o2joy/">
+        <span class="mtool__brand" data-en="O2JOY · OXYPET">O2JOY · OXYPET</span>
+        <h3 data-en="O2JOY space &amp; set matcher">오투조이 공간·세트 매칭기</h3>
+        <p data-en="Choose where it will be installed, how much space is free and which set you want — the matcher shows the right chamber model, the minimum room size, a simple layout sketch and a delivery check-list.">설치할 곳과 여유 공간 크기, 세트 구성을 고르면 맞는 챔버 모델·최소 면적·간단 배치도·반입 체크리스트를 바로 확인합니다.<br>비의료 웰니스·휴식·케어 기기 기준 · KC 적합등록 R-R-S9Z-O2JOY.</p>
+        <span class="mtool__cta"><span data-en="Open the matcher">매칭기 열기</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
+      </a>
     </div>
   </div>
 </section>
@@ -2170,6 +2226,8 @@ if(x){x.addEventListener('click',function(){h.classList.add('ny27-off');try{sess
           <li><a href="global-trading.html#endoscopy" data-en="Global Trading — endoscope parts">글로벌 트레이딩 — 내시경 부품</a></li>
           <li><a href="https://scopvex.com/" target="_blank" rel="noopener" data-en="SCOPVEX — endoscope parts catalogue">SCOPVEX — 내시경 부품 카탈로그</a></li>
           <li><a href="https://o2joyglobal.com/" target="_blank" rel="noopener" data-en="O2JOY Global — export site">오투조이 글로벌 — 해외 사이트</a></li>
+          <li><a href="matcher/gas/" data-en="GASKING 3-second gas matcher">가스킹 3초 매칭기</a></li>
+          <li><a href="matcher/o2joy/" data-en="O2JOY space &amp; set matcher">오투조이 공간·세트 매칭기</a></li>
         </ul>
       </div>
 
