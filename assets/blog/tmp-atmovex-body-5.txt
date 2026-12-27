@@ -93,7 +93,7 @@
 <figure class="atv-fig" style="margin:14px 0 22px;padding:14px 12px 10px;background:#f7fafc;border:1px solid #d5dde5;border-radius:8px;">
 <svg viewBox="0 0 900 540" role="img" aria-label="실험실 진공펌프 계통도: 관상로 3존 쿼츠관·진공 플랜지 → 진공게이지 → 격리 밸브 → 콜드 트랩·파티클 필터 → 진공펌프(오일 베인 또는 드라이) → 미스트 필터 → 배기, 글러브박스·혐기성 워크스테이션 에어락 진공 배기 → N₂·Ar 백필 3회 반복 → 반입, 가스·증기별 선택(수증기·유기용제·부식성·산소·수소), 목표 진공도·배기 시간 계산·게이지·밸브·트랩·유지관리 점검" style="display:block;width:100%;height:auto;font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;" xmlns="http://www.w3.org/2000/svg">
 <defs>
-<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"/></marker>
+<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"></path></marker>
 </defs>
 
 <text x="150" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 01 · 진공 챔버</text>
@@ -101,106 +101,106 @@
 <text x="730" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 03 · 펌프 · 배기 · 퍼지</text>
 
 <!-- ROW 1 : tube furnace vacuum line -->
-<rect x="4" y="30" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"/>
+<rect x="4" y="30" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
 <text x="16" y="46" font-size="10" font-weight="700" fill="#009ABD">관상로 진공 라인 — 1,200℃ 3존 · 쿼츠관 · 스테인리스 진공 플랜지 (진공 펌프·게이지 별도 견적)</text>
-<rect x="12" y="52" width="110" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="12" y="52" width="110" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="67" y="71" text-anchor="middle" font-size="11" font-weight="700" fill="#101C3F">관상로 3존</text>
 <text x="67" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">쿼츠관 · 플랜지</text>
 <text x="67" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">1,200℃</text>
-<line x1="122" y1="81" x2="138" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="140" y="52" width="92" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="122" y1="81" x2="138" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="140" y="52" width="92" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="186" y="73" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">진공게이지</text>
 <text x="186" y="93" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">러프~파인</text>
-<line x1="232" y1="81" x2="248" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="250" y="52" width="86" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="232" y1="81" x2="248" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="250" y="52" width="86" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="293" y="73" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">격리 밸브</text>
 <text x="293" y="93" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">정지 전 잠금</text>
-<line x1="336" y1="81" x2="352" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="354" y="52" width="92" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="336" y1="81" x2="352" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="354" y="52" width="92" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="400" y="73" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">콜드 트랩</text>
 <text x="400" y="93" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">파티클 필터</text>
-<line x1="446" y1="81" x2="462" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="464" y="52" width="112" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="446" y1="81" x2="462" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="464" y="52" width="112" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="520" y="71" text-anchor="middle" font-size="11" font-weight="700" fill="#101C3F">진공펌프</text>
 <text x="520" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">오일·드라이</text>
 <text x="520" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">별도 견적</text>
-<line x1="576" y1="81" x2="592" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="594" y="52" width="100" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="576" y1="81" x2="592" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="594" y="52" width="100" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="644" y="73" text-anchor="middle" font-size="10.5" font-weight="700" fill="#101C3F">미스트 필터</text>
 <text x="644" y="93" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">배기 → 후드</text>
-<line x1="694" y1="81" x2="710" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="712" y="52" width="176" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="694" y1="81" x2="710" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="712" y="52" width="176" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="800" y="71" text-anchor="middle" font-size="10.5" font-weight="700" fill="#101C3F">배기 · 진공게이지 확인</text>
 <text x="800" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">Ar·N₂ 백필 → 재배기 ×3</text>
 <text x="800" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">승온 중 진공 해제</text>
 
 <!-- ROW 2 : glovebox / anaerobic airlock -->
-<rect x="4" y="122" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"/>
+<rect x="4" y="122" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
 <text x="16" y="138" font-size="10" font-weight="700" fill="#009ABD">글러브박스 · 혐기성 워크스테이션 에어락 — 진공 배기 → N₂/Ar 백필 반복 (오일 프리 펌프 권장)</text>
-<rect x="12" y="144" width="136" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="12" y="144" width="136" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="80" y="165" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">에어락 (Airlock)</text>
 <text x="80" y="185" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">챔버 분위기 유지</text>
-<line x1="148" y1="173" x2="164" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="166" y="144" width="90" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="148" y1="173" x2="164" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="166" y="144" width="90" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="211" y="165" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">진공 배기</text>
 <text x="211" y="185" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">러프 진공</text>
-<line x1="256" y1="173" x2="272" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="274" y="144" width="148" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="256" y1="173" x2="272" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="274" y="144" width="148" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="348" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">에어락 펌프</text>
 <text x="348" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">오일 프리 권장</text>
 <text x="348" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">오일 미스트 차단</text>
-<line x1="422" y1="173" x2="438" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="440" y="144" width="118" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="422" y1="173" x2="438" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="440" y="144" width="118" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="499" y="165" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">N₂ / Ar 백필</text>
 <text x="499" y="185" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">대기압 가까이</text>
-<line x1="558" y1="173" x2="574" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="576" y="144" width="140" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="558" y1="173" x2="574" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="576" y="144" width="140" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="646" y="165" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">3회 반복</text>
 <text x="646" y="185" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">안쪽 문 열고 반입</text>
-<line x1="716" y1="173" x2="732" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="734" y="144" width="154" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="716" y1="173" x2="732" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="734" y="144" width="154" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="811" y="165" text-anchor="middle" font-size="10.5" font-weight="700" fill="#101C3F">글러브박스 &lt;1 ppm</text>
 <text x="811" y="185" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">혐기성 &lt;5 ppm</text>
 
 <!-- ROW 3 : gas / vapor selection -->
-<rect x="4" y="214" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"/>
+<rect x="4" y="214" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
 <text x="16" y="230" font-size="10" font-weight="700" fill="#009ABD">가스 · 증기별 선택 — 같은 진공도라도 가스가 다르면 펌프·보호 장치가 달라진다</text>
-<rect x="12" y="236" width="212" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="12" y="236" width="212" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="118" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">수증기</text>
 <text x="118" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">가스 볼라스트 · 콜드 트랩</text>
 <text x="118" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">오일 흰색 변색 주의</text>
-<rect x="232" y="236" width="212" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="232" y="236" width="212" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="338" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">유기용제 · 부식성</text>
 <text x="338" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">콜드 트랩 · 내식 사양</text>
 <text x="338" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">배기 후드 · 활성탄</text>
-<rect x="452" y="236" width="212" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="452" y="236" width="212" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="558" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">산소(O₂)</text>
 <text x="558" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">오일 프리 · 산소 대응</text>
 <text x="558" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">탄화수소 오일 금지</text>
-<rect x="672" y="236" width="216" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="672" y="236" width="216" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="780" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">수소(H₂)</text>
 <text x="780" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">N₂ 퍼지 후 배기</text>
 <text x="780" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">누설 감지 · 환기</text>
 
 <!-- CHECK band -->
-<rect x="4" y="312" width="892" height="134" rx="10" fill="#101C3F"/>
+<rect x="4" y="312" width="892" height="134" rx="10" fill="#101C3F"></rect>
 <text x="24" y="336" font-size="11" font-weight="700" fill="#7fd3e6" letter-spacing="1.2">CHECK · 목표 진공도 · 배기 시간 · 게이지·밸브·트랩 · 유지관리</text>
-<rect x="22" y="348" width="205" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<rect x="22" y="348" width="205" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
 <text x="124.5" y="370" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">목표 진공도</text>
 <text x="124.5" y="388" text-anchor="middle" font-size="9.3" fill="#c7d6e6">러프 1~10 mbar → 다이아프램</text>
 <text x="124.5" y="403" text-anchor="middle" font-size="9.3" fill="#c7d6e6">파인 → 2단 베인·스크롤</text>
 <text x="124.5" y="418" text-anchor="middle" font-size="9.3" fill="#c7d6e6">고진공 → 터보+백킹</text>
-<rect x="238" y="348" width="205" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<rect x="238" y="348" width="205" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
 <text x="340.5" y="370" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">배기 시간 계산</text>
 <text x="340.5" y="388" text-anchor="middle" font-size="9.3" fill="#c7d6e6">t ≈ (V/S) × ln(P₀/P₁)</text>
 <text x="340.5" y="403" text-anchor="middle" font-size="9.3" fill="#c7d6e6">10 L · 50 L/min → 1 mbar 약 83초</text>
 <text x="340.5" y="418" text-anchor="middle" font-size="9.3" fill="#c7d6e6">100 L · 50 L/min → 약 14분</text>
-<rect x="454" y="348" width="205" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<rect x="454" y="348" width="205" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
 <text x="556.5" y="370" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">게이지·밸브·트랩</text>
 <text x="556.5" y="388" text-anchor="middle" font-size="9.3" fill="#c7d6e6">게이지 → 격리 밸브</text>
 <text x="556.5" y="403" text-anchor="middle" font-size="9.3" fill="#c7d6e6">→ 콜드 트랩 → 펌프</text>
 <text x="556.5" y="418" text-anchor="middle" font-size="9.3" fill="#c7d6e6">정지 전 격리 밸브 잠금</text>
-<rect x="670" y="348" width="208" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<rect x="670" y="348" width="208" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
 <text x="774" y="370" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">유지관리</text>
 <text x="774" y="388" text-anchor="middle" font-size="9.3" fill="#c7d6e6">오일 교체 1,000~2,000 h</text>
 <text x="774" y="403" text-anchor="middle" font-size="9.3" fill="#c7d6e6">다이아프램 10,000~15,000 h</text>

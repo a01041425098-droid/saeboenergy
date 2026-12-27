@@ -85,7 +85,7 @@
 <figure class="atv-fig" style="margin:14px 0 22px;padding:14px 12px 10px;background:#f7fafc;border:1px solid #d5dde5;border-radius:8px;">
 <svg viewBox="0 0 900 540" role="img" aria-label="GC·LC-MS 가스 트랩·필터·배관 계통도: He·H2·N2 실린더 → R11 레귤레이터 → 수분 → 탄화수소 → 산소 트랩 → 0.01 마이크로미터 필터 → GC·GC-MS, H2 가스발생기 → FID 연료, 제로에어 → FID 산화제, 무유 압축공기 → N2·제로에어 발생기 → 코일레싱·탄소 필터 → LC-MS, 점검: 1차·2차 압력·잔압·누설·노점계" style="display:block;width:100%;height:auto;font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;" xmlns="http://www.w3.org/2000/svg">
 <defs>
-<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"/></marker>
+<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"></path></marker>
 </defs>
 
 <text x="74" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 01 · 가스 공급원</text>
@@ -93,112 +93,112 @@
 <text x="800" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 03 · 분석기기</text>
 
 <!-- ROW 1 : GC carrier -->
-<rect x="4" y="30" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"/>
+<rect x="4" y="30" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
 <text x="16" y="46" font-size="10" font-weight="700" fill="#009ABD">GC · GC-MS 캐리어 라인 (5N 이상)</text>
-<rect x="12" y="52" width="120" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="12" y="52" width="120" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="72" y="71" text-anchor="middle" font-size="11" font-weight="700" fill="#101C3F">He·H₂·N₂ 실린더</text>
 <text x="72" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">5N(99.999%) 이상</text>
 <text x="72" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">성적서(COA)</text>
-<line x1="132" y1="81" x2="148" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="150" y="52" width="120" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="132" y1="81" x2="148" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="150" y="52" width="120" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="210" y="71" text-anchor="middle" font-size="11" font-weight="700" fill="#101C3F">R11 레귤레이터</text>
 <text x="210" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">SUS316L 다이아프램</text>
 <text x="210" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">GC-MS는 2단 권장</text>
-<line x1="270" y1="81" x2="286" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="288" y="52" width="98" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="270" y1="81" x2="286" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="288" y="52" width="98" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="337" y="73" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">수분 트랩</text>
 <text x="337" y="93" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">H₂O 제거</text>
-<line x1="386" y1="81" x2="402" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="404" y="52" width="98" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="386" y1="81" x2="402" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="404" y="52" width="98" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="453" y="73" text-anchor="middle" font-size="10.2" font-weight="700" fill="#101C3F">탄화수소 트랩</text>
 <text x="453" y="93" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">유기물</text>
-<line x1="502" y1="81" x2="518" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="520" y="52" width="98" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="502" y1="81" x2="518" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="520" y="52" width="98" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="569" y="73" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">산소 트랩</text>
 <text x="569" y="93" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">계기 직전</text>
-<line x1="618" y1="81" x2="634" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="636" y="52" width="86" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="618" y1="81" x2="634" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="636" y="52" width="86" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="679" y="73" text-anchor="middle" font-size="10.5" font-weight="700" fill="#101C3F">0.01 µm</text>
 <text x="679" y="93" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">파티클 필터</text>
-<line x1="722" y1="81" x2="738" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="740" y="52" width="150" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="722" y1="81" x2="738" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="740" y="52" width="150" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="815" y="71" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">GC / GC-MS</text>
 <text x="815" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">입구 · EPC</text>
 <text x="815" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">0.4~0.6 MPa</text>
 
 <!-- ROW 2 : FID fuel / air -->
-<rect x="4" y="122" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"/>
+<rect x="4" y="122" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
 <text x="16" y="138" font-size="10" font-weight="700" fill="#009ABD">GC-FID 연료 · 산화제 (H₂는 5N · 무유)</text>
-<rect x="12" y="144" width="170" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="12" y="144" width="170" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="97" y="163" text-anchor="middle" font-size="11" font-weight="700" fill="#101C3F">H₂ 가스발생기</text>
 <text x="97" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">99.999% · PEM</text>
 <text x="97" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">100~500 mL/min</text>
-<line x1="182" y1="173" x2="198" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="200" y="144" width="110" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="182" y1="173" x2="198" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="200" y="144" width="110" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="255" y="165" text-anchor="middle" font-size="10.6" font-weight="700" fill="#101C3F">H₂ 무유 필터</text>
 <text x="255" y="185" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">차단 · 0.01 µm</text>
-<line x1="310" y1="173" x2="326" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="328" y="144" width="130" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="310" y1="173" x2="326" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="328" y="144" width="130" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="393" y="165" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">FID 연료 H₂</text>
 <text x="393" y="185" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">0.2~0.4 MPa</text>
-<line x1="458" y1="173" x2="472" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="474" y="144" width="140" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="458" y1="173" x2="472" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="474" y="144" width="140" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="544" y="165" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">제로에어</text>
 <text x="544" y="185" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">탄화수소 프리</text>
-<line x1="614" y1="173" x2="630" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="632" y="144" width="100" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="614" y1="173" x2="630" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="632" y="144" width="100" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="682" y="177.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#101C3F">0.01 µm 필터</text>
-<line x1="732" y1="173" x2="748" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="750" y="144" width="140" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="732" y1="173" x2="748" y2="173" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="750" y="144" width="140" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="820" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">FID 산화제</text>
 <text x="820" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">· 메이크업</text>
 <text x="820" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">0.2~0.4 MPa</text>
 
 <!-- ROW 3 : LC-MS N2 -->
-<rect x="4" y="214" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"/>
+<rect x="4" y="214" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
 <text x="16" y="230" font-size="10" font-weight="700" fill="#009ABD">LC-MS 질소(N₂) 라인 — 오일 미스트 · 수분 · 유량</text>
-<rect x="12" y="236" width="112" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="12" y="236" width="112" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="68" y="257" text-anchor="middle" font-size="10.4" font-weight="700" fill="#101C3F">무유 압축공기</text>
 <text x="68" y="277" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">오일·수분 제거</text>
-<line x1="124" y1="265" x2="140" y2="265" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="142" y="236" width="206" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="124" y1="265" x2="140" y2="265" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="142" y="236" width="206" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="245" y="255" text-anchor="middle" font-size="11" font-weight="700" fill="#101C3F">N₂·제로에어 발생기</text>
 <text x="245" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">99.9~99.999% · PSA/멤브레인</text>
 <text x="245" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">10~35 L/min급 맞춤</text>
-<line x1="348" y1="265" x2="364" y2="265" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="366" y="236" width="150" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="348" y1="265" x2="364" y2="265" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="366" y="236" width="150" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="441" y="255" text-anchor="middle" font-size="10.4" font-weight="700" fill="#101C3F">코일레싱·탄소</text>
 <text x="441" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">· 멤브레인 필터</text>
 <text x="441" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">응축수 매일 드레인</text>
-<line x1="516" y1="265" x2="532" y2="265" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="534" y="236" width="130" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="516" y1="265" x2="532" y2="265" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="534" y="236" width="130" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="599" y="257" text-anchor="middle" font-size="10.2" font-weight="700" fill="#101C3F">SUS316L 1/4~3/8″</text>
 <text x="599" y="277" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">또는 PTFE 단거리</text>
-<line x1="664" y1="265" x2="680" y2="265" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="682" y="236" width="208" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="664" y1="265" x2="680" y2="265" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="682" y="236" width="208" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="786" y="255" text-anchor="middle" font-size="11" font-weight="700" fill="#101C3F">LC-MS 질소(N₂)</text>
 <text x="786" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">0.6~0.8 MPa</text>
 <text x="786" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">A-1 노점계로 전단 점검</text>
 
 <!-- CHECK band -->
-<rect x="4" y="314" width="892" height="132" rx="10" fill="#101C3F"/>
+<rect x="4" y="314" width="892" height="132" rx="10" fill="#101C3F"></rect>
 <text x="24" y="338" font-size="11" font-weight="700" fill="#7fd3e6" letter-spacing="1.2">CHECK · 트랩 순서 · 배관 재료 · 1차·2차 압력 · 누설·점검</text>
-<rect x="22" y="348" width="205" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<rect x="22" y="348" width="205" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
 <text x="124.5" y="370" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">트랩 순서</text>
 <text x="124.5" y="388" text-anchor="middle" font-size="9.3" fill="#c7d6e6">수분 → 탄화수소 → 산소</text>
 <text x="124.5" y="403" text-anchor="middle" font-size="9.3" fill="#c7d6e6">(산소 트랩은 계기 직전)</text>
 <text x="124.5" y="418" text-anchor="middle" font-size="9.3" fill="#c7d6e6">→ 0.01 µm 파티클 필터</text>
-<rect x="238" y="348" width="205" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<rect x="238" y="348" width="205" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
 <text x="340.5" y="370" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">배관 재료</text>
 <text x="340.5" y="388" text-anchor="middle" font-size="9.3" fill="#c7d6e6">SUS316L EP/BA 1/4″</text>
 <text x="340.5" y="403" text-anchor="middle" font-size="9.3" fill="#c7d6e6">VCR 금속 개스킷 · 2중 압착</text>
 <text x="340.5" y="418" text-anchor="middle" font-size="9.3" fill="#c7d6e6">구리·PTFE는 제한적</text>
-<rect x="454" y="348" width="205" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<rect x="454" y="348" width="205" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
 <text x="556.5" y="370" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">1차 · 2차 압력</text>
 <text x="556.5" y="388" text-anchor="middle" font-size="9.3" fill="#c7d6e6">실린더 15 MPa급 → 2차 0.4~0.8 MPa</text>
 <text x="556.5" y="403" text-anchor="middle" font-size="9.3" fill="#c7d6e6">잔압 0.5 MPa 이상 · GC-MS는 2단</text>
 <text x="556.5" y="418" text-anchor="middle" font-size="9.3" fill="#c7d6e6">B-1·WL900 자동절체</text>
-<rect x="670" y="348" width="208" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<rect x="670" y="348" width="208" height="82" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
 <text x="774" y="370" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">누설 · 퍼지 · 점검</text>
 <text x="774" y="388" text-anchor="middle" font-size="9.3" fill="#c7d6e6">가압 유지 + 비누액·헬륨</text>
 <text x="774" y="403" text-anchor="middle" font-size="9.3" fill="#c7d6e6">3회 가압-퍼지</text>

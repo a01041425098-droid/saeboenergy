@@ -137,7 +137,7 @@
 <figure class="atv-fig" style="margin:14px 0 22px;padding:14px 12px 10px;background:#f7fafc;border:1px solid #d5dde5;border-radius:8px;">
 <svg viewBox="0 0 900 510" role="img" aria-label="삼기체 인큐베이터 가스 공급 계통도: CO2·N2·O2 실린더 → 가스별 전용 레귤레이터 → 0.01 마이크로미터 필터·차단·체크 → SUS316L 3라인 → 삼기체 인큐베이터 170 L급(CO2 0~20%, O2 1~21%, N2 퍼지, NDIR CO2 센서·O2 센서) → 실린더실 안전과 표준가스 교정" style="display:block;width:100%;height:auto;font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;" xmlns="http://www.w3.org/2000/svg">
 <defs>
-<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"/></marker>
+<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"></path></marker>
 </defs>
 
 <!-- STEP labels -->
@@ -147,86 +147,86 @@
 <text x="750" y="22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 04 · 삼기체 제어</text>
 
 <!-- Row 1 : CO2 -->
-<rect x="10" y="40" width="140" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="10" y="40" width="140" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="80" y="62" text-anchor="middle" font-size="12.5" font-weight="700" fill="#101C3F">CO₂ 실린더 (액화)</text>
 <text x="80" y="80" text-anchor="middle" font-size="10" fill="#5b6b7a">4N 이상 · 무게(kg) 관리</text>
 <text x="80" y="96" text-anchor="middle" font-size="10" fill="#5b6b7a">CGA 320 전용</text>
-<line x1="150" y1="76" x2="186" y2="76" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="150" y1="76" x2="186" y2="76" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
-<rect x="190" y="40" width="150" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="190" y="40" width="150" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="265" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">CO₂ 저압 레귤레이터</text>
 <text x="265" y="80" text-anchor="middle" font-size="10" fill="#5b6b7a">CGA 320 · 2단 권장</text>
 <text x="265" y="96" text-anchor="middle" font-size="10" fill="#5b6b7a">출구압 제조사 권장값</text>
-<line x1="340" y1="76" x2="376" y2="76" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="340" y1="76" x2="376" y2="76" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
-<rect x="380" y="40" width="130" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="380" y="40" width="130" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="445" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">필터·차단·체크</text>
 <text x="445" y="80" text-anchor="middle" font-size="10" fill="#5b6b7a">0.01 µm 필터</text>
 <text x="445" y="96" text-anchor="middle" font-size="10" fill="#5b6b7a">1/4″ SUS316L</text>
-<line x1="510" y1="76" x2="606" y2="76" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="510" y1="76" x2="606" y2="76" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 <text x="558" y="69" text-anchor="middle" font-size="9.5" fill="#0b5f75">CO₂</text>
 
 <!-- Row 2 : N2 -->
-<rect x="10" y="140" width="140" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="10" y="140" width="140" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="80" y="162" text-anchor="middle" font-size="12.5" font-weight="700" fill="#101C3F">N₂ 실린더</text>
 <text x="80" y="180" text-anchor="middle" font-size="10" fill="#5b6b7a">5N 이상 · 저산소용</text>
 <text x="80" y="196" text-anchor="middle" font-size="10" fill="#5b6b7a">CGA 580</text>
-<line x1="150" y1="176" x2="186" y2="176" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="150" y1="176" x2="186" y2="176" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
-<rect x="190" y="140" width="150" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="190" y="140" width="150" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="265" y="162" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">N₂ 레귤레이터</text>
 <text x="265" y="180" text-anchor="middle" font-size="10" fill="#5b6b7a">SUS316L 다이아프램</text>
 <text x="265" y="196" text-anchor="middle" font-size="10" fill="#5b6b7a">2단 권장 · R11 가능</text>
-<line x1="340" y1="176" x2="376" y2="176" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="340" y1="176" x2="376" y2="176" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
-<rect x="380" y="140" width="130" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="380" y="140" width="130" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="445" y="162" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">필터·차단·체크</text>
 <text x="445" y="180" text-anchor="middle" font-size="10" fill="#5b6b7a">0.01 µm 필터</text>
 <text x="445" y="196" text-anchor="middle" font-size="10" fill="#5b6b7a">1/4″ SUS316L</text>
-<line x1="510" y1="176" x2="606" y2="176" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="510" y1="176" x2="606" y2="176" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 <text x="558" y="169" text-anchor="middle" font-size="9.5" fill="#0b5f75">N₂</text>
 
 <!-- Row 3 : O2 -->
-<rect x="10" y="240" width="140" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="10" y="240" width="140" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="80" y="262" text-anchor="middle" font-size="12.5" font-weight="700" fill="#101C3F">O₂ 실린더 (고농도용)</text>
 <text x="80" y="280" text-anchor="middle" font-size="10" fill="#5b6b7a">5N 이상 · oil-free</text>
 <text x="80" y="296" text-anchor="middle" font-size="10" fill="#5b6b7a">CGA 540</text>
-<line x1="150" y1="276" x2="186" y2="276" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="150" y1="276" x2="186" y2="276" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
-<rect x="190" y="240" width="150" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="190" y="240" width="150" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="265" y="262" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">O₂ 전용 레귤레이터</text>
 <text x="265" y="280" text-anchor="middle" font-size="10" fill="#5b6b7a">무유(oil-free) · 2단 권장</text>
 <text x="265" y="296" text-anchor="middle" font-size="10" fill="#5b6b7a">출구압 제조사 권장값</text>
-<line x1="340" y1="276" x2="376" y2="276" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="340" y1="276" x2="376" y2="276" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
-<rect x="380" y="240" width="130" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="380" y="240" width="130" height="72" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="445" y="262" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">필터·차단·체크</text>
 <text x="445" y="280" text-anchor="middle" font-size="10" fill="#5b6b7a">0.01 µm · 탈지 부품</text>
 <text x="445" y="296" text-anchor="middle" font-size="10" fill="#5b6b7a">1/4″ SUS316L</text>
-<line x1="510" y1="276" x2="606" y2="276" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="510" y1="276" x2="606" y2="276" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 <text x="558" y="269" text-anchor="middle" font-size="9.5" fill="#0b5f75">O₂</text>
 
 <!-- Incubator -->
-<rect x="610" y="40" width="280" height="272" rx="10" fill="#eef7fa" stroke="#009ABD" stroke-width="2"/>
+<rect x="610" y="40" width="280" height="272" rx="10" fill="#eef7fa" stroke="#009ABD" stroke-width="2"></rect>
 <text x="750" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#0b5f75">삼기체 인큐베이터</text>
 <text x="750" y="84" text-anchor="middle" font-size="10.5" fill="#5b6b7a">170 L급 · O₂·CO₂·N₂ 제어</text>
 
-<rect x="626" y="98" width="248" height="52" rx="6" fill="#ffffff" stroke="#bfe3ee" stroke-width="1.5"/>
+<rect x="626" y="98" width="248" height="52" rx="6" fill="#ffffff" stroke="#bfe3ee" stroke-width="1.5"></rect>
 <text x="750" y="119" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">CO₂ 제어 0~20%</text>
 <text x="750" y="137" text-anchor="middle" font-size="10" fill="#5b6b7a">배양액 pH · 중탄산염 완충 유지</text>
 
-<rect x="626" y="160" width="248" height="52" rx="6" fill="#ffffff" stroke="#bfe3ee" stroke-width="1.5"/>
+<rect x="626" y="160" width="248" height="52" rx="6" fill="#ffffff" stroke="#bfe3ee" stroke-width="1.5"></rect>
 <text x="750" y="181" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">O₂ 제어 1~21% (저산소)</text>
 <text x="750" y="199" text-anchor="middle" font-size="10" fill="#5b6b7a">N₂ 퍼지로 산소 농도 저감 · 고농도 시 O₂</text>
 
-<rect x="626" y="222" width="248" height="52" rx="6" fill="#ffffff" stroke="#bfe3ee" stroke-width="1.5"/>
+<rect x="626" y="222" width="248" height="52" rx="6" fill="#ffffff" stroke="#bfe3ee" stroke-width="1.5"></rect>
 <text x="750" y="243" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">센서 · 교정</text>
 <text x="750" y="261" text-anchor="middle" font-size="10" fill="#5b6b7a">NDIR CO₂ 센서 · O₂ 센서</text>
 
 <text x="750" y="297" text-anchor="middle" font-size="10" fill="#5b6b7a">37 ℃ · 90~95% RH · 문 열림 회복 확인</text>
 
 <!-- Safety box -->
-<rect x="10" y="334" width="580" height="166" rx="8" fill="#f2f6fa" stroke="#d5dde5" stroke-width="1.5"/>
+<rect x="10" y="334" width="580" height="166" rx="8" fill="#f2f6fa" stroke="#d5dde5" stroke-width="1.5"></rect>
 <text x="26" y="358" font-size="12.5" font-weight="700" fill="#101C3F">실린더실 · 설치 안전</text>
 <text x="26" y="382" font-size="10.5" fill="#2b3947">· 실린더 3종(CO₂·N₂·O₂) 세워서 전도 방지 고정, 잔압 남기고 교체</text>
 <text x="26" y="402" font-size="10.5" fill="#2b3947">· CO₂ 누설 경보기 — 공기보다 무거워 바닥에 고임, 밀폐 공간 환기</text>
@@ -236,7 +236,7 @@
 <text x="26" y="482" font-size="10.5" fill="#2b3947">· 누설 시험: 가압 유지 + 헬륨/비누액, 합격 기준 기록</text>
 
 <!-- Calibration box -->
-<rect x="602" y="334" width="288" height="166" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="602" y="334" width="288" height="166" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="616" y="358" font-size="12.5" font-weight="700" fill="#101C3F">센서 교정 (6~12개월)</text>
 <text x="616" y="382" font-size="10.2" fill="#2b3947">CO₂ — 영점 N₂(0%) · 스팬 CO₂ 5% 표준가스</text>
 <text x="616" y="402" font-size="10.2" fill="#2b3947">O₂ — 영점 N₂(0%) · 스팬 20.9% 대기/표준 O₂</text>

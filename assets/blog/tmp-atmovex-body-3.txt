@@ -89,7 +89,7 @@
 <figure class="atv-fig" style="margin:14px 0 22px;padding:14px 12px 10px;background:#f7fafc;border:1px solid #d5dde5;border-radius:8px;">
 <svg viewBox="0 0 900 520" role="img" aria-label="1200℃ 3존 분위기 관상로 가스 공급·배기 계통도: Ar·N2·H2 실린더 → 가스별 R11 레귤레이터 → 0.01 마이크로미터 필터·차단·체크 → MFC 가스혼합기 → 3존 관상로(쿼츠관·진공 플랜지) → 버블러·체크밸브·배기 후드·스크러버 → 안전: H2 누설 경보기, O2 결핍 경보기, 가압-퍼지 3회, 냉각 후 개방" style="display:block;width:100%;height:auto;font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;" xmlns="http://www.w3.org/2000/svg">
 <defs>
-<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"/></marker>
+<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"></path></marker>
 </defs>
 
 <!-- STEP labels -->
@@ -99,76 +99,76 @@
 <text x="795" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 04 · 배기</text>
 
 <!-- Row 1 : H2 -->
-<rect x="8" y="34" width="130" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="8" y="34" width="130" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="73" y="55" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">H₂ 실린더</text>
 <text x="73" y="71" text-anchor="middle" font-size="9.5" fill="#5b6b7a">4N 이상 · 무유</text>
 <text x="73" y="86" text-anchor="middle" font-size="9.5" fill="#5b6b7a">CGA 350 (예)</text>
-<line x1="138" y1="68" x2="172" y2="68" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="138" y1="68" x2="172" y2="68" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
-<rect x="176" y="34" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="176" y="34" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="243" y="55" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">H₂ 레귤레이터 R11</text>
 <text x="243" y="71" text-anchor="middle" font-size="9.5" fill="#5b6b7a">SUS316L · H₂ 전용</text>
 <text x="243" y="86" text-anchor="middle" font-size="9.5" fill="#5b6b7a">역화 방지기·체크밸브</text>
-<line x1="310" y1="68" x2="344" y2="68" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="310" y1="68" x2="344" y2="68" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
-<rect x="348" y="34" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="348" y="34" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="415" y="55" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">MFC 가스혼합기</text>
 <text x="415" y="71" text-anchor="middle" font-size="9.5" fill="#5b6b7a">H₂ / N₂ 비율 제어</text>
 <text x="415" y="86" text-anchor="middle" font-size="9.5" fill="#5b6b7a">가스별 교정 (옵션)</text>
-<line x1="482" y1="68" x2="498" y2="68" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="482" y1="68" x2="498" y2="68" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
 <!-- Row 2 : N2 -->
-<rect x="8" y="112" width="130" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="8" y="112" width="130" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="73" y="133" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">N₂ 실린더</text>
 <text x="73" y="149" text-anchor="middle" font-size="9.5" fill="#5b6b7a">5N(99.999%) 이상</text>
 <text x="73" y="164" text-anchor="middle" font-size="9.5" fill="#5b6b7a">CGA 580 (예)</text>
-<line x1="138" y1="146" x2="172" y2="146" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="138" y1="146" x2="172" y2="146" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
-<rect x="176" y="112" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="176" y="112" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="243" y="133" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">N₂ 레귤레이터 R11</text>
 <text x="243" y="149" text-anchor="middle" font-size="9.5" fill="#5b6b7a">SUS316L 다이아프램</text>
 <text x="243" y="164" text-anchor="middle" font-size="9.5" fill="#5b6b7a">출구압 사양서 기준</text>
-<line x1="310" y1="146" x2="344" y2="146" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="310" y1="146" x2="344" y2="146" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
-<rect x="348" y="112" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="348" y="112" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="415" y="133" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">0.01 µm 필터</text>
 <text x="415" y="149" text-anchor="middle" font-size="9.5" fill="#5b6b7a">차단·체크밸브</text>
 <text x="415" y="164" text-anchor="middle" font-size="9.5" fill="#5b6b7a">SUS316L 1/4″</text>
-<line x1="482" y1="146" x2="498" y2="146" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="482" y1="146" x2="498" y2="146" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
 <!-- Row 3 : Ar -->
-<rect x="8" y="190" width="130" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="8" y="190" width="130" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="73" y="211" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">Ar 실린더</text>
 <text x="73" y="227" text-anchor="middle" font-size="9.5" fill="#5b6b7a">5N(99.999%) 이상</text>
 <text x="73" y="242" text-anchor="middle" font-size="9.5" fill="#5b6b7a">CGA 580 (예)</text>
-<line x1="138" y1="224" x2="172" y2="224" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="138" y1="224" x2="172" y2="224" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
-<rect x="176" y="190" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="176" y="190" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="243" y="211" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">Ar 레귤레이터 R11</text>
 <text x="243" y="227" text-anchor="middle" font-size="9.5" fill="#5b6b7a">SUS316L 다이아프램</text>
 <text x="243" y="242" text-anchor="middle" font-size="9.5" fill="#5b6b7a">불활성 퍼지·냉각</text>
-<line x1="310" y1="224" x2="344" y2="224" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="310" y1="224" x2="344" y2="224" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
-<rect x="348" y="190" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="348" y="190" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="415" y="211" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">0.01 µm 필터</text>
 <text x="415" y="227" text-anchor="middle" font-size="9.5" fill="#5b6b7a">차단·체크밸브</text>
 <text x="415" y="242" text-anchor="middle" font-size="9.5" fill="#5b6b7a">가스별 라인 분리</text>
-<line x1="482" y1="224" x2="498" y2="224" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="482" y1="224" x2="498" y2="224" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
 <!-- Furnace -->
-<rect x="502" y="34" width="232" height="224" rx="10" fill="#ffffff" stroke="#101C3F" stroke-width="1.8"/>
+<rect x="502" y="34" width="232" height="224" rx="10" fill="#ffffff" stroke="#101C3F" stroke-width="1.8"></rect>
 <text x="618" y="56" text-anchor="middle" font-size="12.5" font-weight="700" fill="#101C3F">3존 분위기 관상로 1200℃</text>
 <text x="618" y="72" text-anchor="middle" font-size="9.5" fill="#5b6b7a">ATMOVEX C-2 · 수평형</text>
 
-<rect x="514" y="86" width="64" height="58" rx="6" fill="#eef7fa" stroke="#009ABD" stroke-width="1.2"/>
+<rect x="514" y="86" width="64" height="58" rx="6" fill="#eef7fa" stroke="#009ABD" stroke-width="1.2"></rect>
 <text x="546" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0b5f75">ZONE 1</text>
 <text x="546" y="124" text-anchor="middle" font-size="9" fill="#5b6b7a">PID 제어</text>
 <text x="546" y="136" text-anchor="middle" font-size="9" fill="#5b6b7a">열전대</text>
-<rect x="586" y="86" width="64" height="58" rx="6" fill="#eef7fa" stroke="#009ABD" stroke-width="1.2"/>
+<rect x="586" y="86" width="64" height="58" rx="6" fill="#eef7fa" stroke="#009ABD" stroke-width="1.2"></rect>
 <text x="618" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0b5f75">ZONE 2</text>
 <text x="618" y="124" text-anchor="middle" font-size="9" fill="#5b6b7a">등온 구역</text>
 <text x="618" y="136" text-anchor="middle" font-size="9" fill="#5b6b7a">목표 온도</text>
-<rect x="658" y="86" width="64" height="58" rx="6" fill="#eef7fa" stroke="#009ABD" stroke-width="1.2"/>
+<rect x="658" y="86" width="64" height="58" rx="6" fill="#eef7fa" stroke="#009ABD" stroke-width="1.2"></rect>
 <text x="690" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0b5f75">ZONE 3</text>
 <text x="690" y="124" text-anchor="middle" font-size="9" fill="#5b6b7a">PID 제어</text>
 <text x="690" y="136" text-anchor="middle" font-size="9" fill="#5b6b7a">열전대</text>
@@ -181,8 +181,8 @@
 <text x="618" y="250" text-anchor="middle" font-size="9" fill="#8c9aa8">가스 스크러버 옵션</text>
 
 <!-- Exhaust -->
-<line x1="734" y1="146" x2="752" y2="146" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<rect x="756" y="90" width="136" height="112" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<line x1="734" y1="146" x2="752" y2="146" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="756" y="90" width="136" height="112" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="824" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">출구 배기</text>
 <text x="824" y="130" text-anchor="middle" font-size="9.5" fill="#5b6b7a">버블러(오일·물 씰)</text>
 <text x="824" y="146" text-anchor="middle" font-size="9.5" fill="#5b6b7a">체크밸브 · 공기 역류 차단</text>
@@ -191,25 +191,25 @@
 <text x="824" y="194" text-anchor="middle" font-size="9" fill="#8c9aa8">H₂ 연속 배기 시 점화·플레어</text>
 
 <!-- Safety band -->
-<rect x="8" y="288" width="884" height="118" rx="10" fill="#101C3F"/>
+<rect x="8" y="288" width="884" height="118" rx="10" fill="#101C3F"></rect>
 <text x="24" y="312" font-size="11" font-weight="700" fill="#7fd3e6" letter-spacing="1.2">SAFETY · H₂ · O₂ 결핍 · 누설·퍼지</text>
 
-<rect x="22" y="322" width="205" height="70" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<rect x="22" y="322" width="205" height="70" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
 <text x="124" y="342" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">H₂ 누설 경보기</text>
 <text x="124" y="359" text-anchor="middle" font-size="9.3" fill="#c7d6e6">천장 측·고점 설치</text>
 <text x="124" y="374" text-anchor="middle" font-size="9.3" fill="#c7d6e6">H₂는 공기보다 가벼움</text>
 
-<rect x="238" y="322" width="205" height="70" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<rect x="238" y="322" width="205" height="70" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
 <text x="340" y="342" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">O₂ 결핍 경보기 (18% 미만)</text>
 <text x="340" y="359" text-anchor="middle" font-size="9.3" fill="#c7d6e6">Ar·N₂·H₂ 질식 위험</text>
 <text x="340" y="374" text-anchor="middle" font-size="9.3" fill="#c7d6e6">상부 배기·환기 연동</text>
 
-<rect x="454" y="322" width="205" height="70" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<rect x="454" y="322" width="205" height="70" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
 <text x="556" y="342" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">가압-퍼지 3회 · 누설 검사</text>
 <text x="556" y="359" text-anchor="middle" font-size="9.3" fill="#c7d6e6">비누액·헬륨 리크 디텍터</text>
 <text x="556" y="374" text-anchor="middle" font-size="9.3" fill="#c7d6e6">H₂ 도입 전 잔류 O₂ 확인</text>
 
-<rect x="670" y="322" width="208" height="70" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<rect x="670" y="322" width="208" height="70" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
 <text x="774" y="342" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">냉각 후 개방</text>
 <text x="774" y="359" text-anchor="middle" font-size="9.3" fill="#c7d6e6">H₂ 차단 → N₂/Ar 퍼지</text>
 <text x="774" y="374" text-anchor="middle" font-size="9.3" fill="#c7d6e6">상온 부근에서 열기</text>

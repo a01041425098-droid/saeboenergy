@@ -79,8 +79,8 @@
 <figure class="atv-fig" style="margin:14px 0 22px;padding:14px 12px 10px;background:#f7fafc;border:1px solid #d5dde5;border-radius:8px;">
 <svg viewBox="0 0 900 500" role="img" aria-label="불활성 글러브박스 1 ppm 유지 가스 흐름 도표: N2/Ar 실린더 2병 → 자동절체 매니폴드 → 레귤레이터 → 정제기·순환팬 → 챔버(O2·H2O 1 ppm 이하) → 순환 → O2·H2O 센서, 에어락 퍼지, 실내 산소결핍 경보기" style="display:block;width:100%;height:auto;font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;" xmlns="http://www.w3.org/2000/svg">
 <defs>
-<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"/></marker>
-<marker id="atvArrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7a"/></marker>
+<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"></path></marker>
+<marker id="atvArrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7a"></path></marker>
 </defs>
 
 <!-- STEP labels -->
@@ -91,67 +91,67 @@
 <text x="812" y="22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 05 · 챔버</text>
 
 <!-- Box 1 : cylinder -->
-<rect x="10" y="32" width="150" height="86" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="10" y="32" width="150" height="86" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="85" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#101C3F">N₂ / Ar 실린더 2병</text>
 <text x="85" y="79" text-anchor="middle" font-size="10.5" fill="#5b6b7a">5N 이상 · COA 확인</text>
 <text x="85" y="96" text-anchor="middle" font-size="10.5" fill="#5b6b7a">잔압 유지 후 교체</text>
 
 <!-- Box 2 : manifold -->
-<rect x="186" y="32" width="160" height="86" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="186" y="32" width="160" height="86" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="266" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#101C3F">자동절체 매니폴드</text>
 <text x="266" y="79" text-anchor="middle" font-size="10.5" fill="#5b6b7a">B-1 자동절체 · WL900</text>
 <text x="266" y="96" text-anchor="middle" font-size="10.5" fill="#5b6b7a">잔압 경보 · 자동 퍼지</text>
 
 <!-- Box 3 : regulator -->
-<rect x="372" y="32" width="150" height="86" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="372" y="32" width="150" height="86" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="447" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#101C3F">R11 레귤레이터</text>
 <text x="447" y="79" text-anchor="middle" font-size="10.5" fill="#5b6b7a">SUS316L 다이아프램</text>
 <text x="447" y="96" text-anchor="middle" font-size="10.5" fill="#5b6b7a">1/4″ NPT F 출구</text>
 
 <!-- Box 4 : purifier -->
-<rect x="548" y="32" width="160" height="86" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="548" y="32" width="160" height="86" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="628" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#101C3F">정제기 · 순환팬</text>
 <text x="628" y="79" text-anchor="middle" font-size="10.5" fill="#5b6b7a">산소 제거 촉매 + 흡착제</text>
 <text x="628" y="96" text-anchor="middle" font-size="10.5" fill="#5b6b7a">재생가스(H₂ 혼합)로 재생</text>
 
 <!-- Box 5 : chamber -->
-<rect x="734" y="32" width="156" height="86" rx="8" fill="#eef7fa" stroke="#009ABD" stroke-width="2"/>
+<rect x="734" y="32" width="156" height="86" rx="8" fill="#eef7fa" stroke="#009ABD" stroke-width="2"></rect>
 <text x="812" y="59" text-anchor="middle" font-size="13" font-weight="700" fill="#0b5f75">글러브박스 챔버</text>
 <text x="812" y="79" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">O₂ · H₂O ≤ 1 ppm</text>
 <text x="812" y="96" text-anchor="middle" font-size="10.5" fill="#5b6b7a">미세 양압 · N₂/Ar</text>
 <text x="812" y="110" text-anchor="middle" font-size="10.5" fill="#5b6b7a">N₂·Ar·H₂ 혼합</text>
 
 <!-- arrows between boxes -->
-<line x1="160" y1="75" x2="182" y2="75" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<line x1="346" y1="75" x2="368" y2="75" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<line x1="522" y1="75" x2="544" y2="75" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
-<line x1="708" y1="75" x2="730" y2="75" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="160" y1="75" x2="182" y2="75" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<line x1="346" y1="75" x2="368" y2="75" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<line x1="522" y1="75" x2="544" y2="75" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<line x1="708" y1="75" x2="730" y2="75" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
 
 <!-- circulation loop: chamber -> purifier -->
-<path d="M 770 118 V 158 H 628 V 122" fill="none" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<path d="M 770 118 V 158 H 628 V 122" fill="none" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></path>
 <text x="699" y="151" text-anchor="middle" font-size="10.5" fill="#0b5f75">챔버 → 정제기 순환</text>
 
 <!-- sample line: chamber -> sensor -->
-<line x1="850" y1="118" x2="850" y2="248" stroke="#5b6b7a" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#atvArrowDark)"/>
+<line x1="850" y1="118" x2="850" y2="248" stroke="#5b6b7a" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#atvArrowDark)"></line>
 <text x="843" y="196" text-anchor="end" font-size="10" fill="#5b6b7a">샘플 라인</text>
 
 <!-- Sensor box -->
-<rect x="745" y="250" width="145" height="92" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="745" y="250" width="145" height="92" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="817" y="274" text-anchor="middle" font-size="12.5" font-weight="700" fill="#101C3F">O₂ · H₂O 센서</text>
 <text x="817" y="293" text-anchor="middle" font-size="10.5" fill="#5b6b7a">OMD-150 산소분석기</text>
 <text x="817" y="309" text-anchor="middle" font-size="10.5" fill="#5b6b7a">(0~10 ppm Trace 구성)</text>
 <text x="817" y="325" text-anchor="middle" font-size="10.5" fill="#5b6b7a">A-1 노점계 (수분)</text>
 
 <!-- Airlock box -->
-<rect x="560" y="250" width="165" height="70" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<rect x="560" y="250" width="165" height="70" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
 <text x="642" y="275" text-anchor="middle" font-size="12.5" font-weight="700" fill="#101C3F">에어락 (안테챔버)</text>
 <text x="642" y="293" text-anchor="middle" font-size="10.5" fill="#5b6b7a">진공-충진 퍼지 3회↑</text>
 <text x="642" y="309" text-anchor="middle" font-size="10.5" fill="#5b6b7a">시료는 투입 전 건조</text>
-<path d="M 740 118 V 214 H 642 V 246" fill="none" stroke="#5b6b7a" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#atvArrowDark)"/>
+<path d="M 740 118 V 214 H 642 V 246" fill="none" stroke="#5b6b7a" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#atvArrowDark)"></path>
 <text x="690" y="206" text-anchor="middle" font-size="10" fill="#5b6b7a">시료 투입</text>
 
 <!-- Safety box -->
-<rect x="10" y="250" width="530" height="92" rx="8" fill="#f2f6fa" stroke="#d5dde5" stroke-width="1.5"/>
+<rect x="10" y="250" width="530" height="92" rx="8" fill="#f2f6fa" stroke="#d5dde5" stroke-width="1.5"></rect>
 <text x="26" y="274" font-size="12" font-weight="700" fill="#101C3F">안전 기준</text>
 <text x="26" y="293" font-size="10.8" fill="#2b3947">· 실내 산소결핍 경보기 + 환기 (N₂·Ar 누설 대비)</text>
 <text x="26" y="309" font-size="10.8" fill="#2b3947">· 챔버는 미세 양압 유지 — 외부 공기 유입 차단</text>
