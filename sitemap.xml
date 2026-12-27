@@ -74,6 +74,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/matcher/o2joy/"/>
   </url>
   <url>
+    <loc>https://sbenergy.co.kr/insights/asset-light-specialty-gas-partnership/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/insights/asset-light-specialty-gas-partnership/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/insights/asset-light-specialty-gas-partnership/"/>
+  </url>
+  <url>
     <loc>https://sbenergy.co.kr/warranty.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -107,7 +115,7 @@
   </url>
   <url>
     <loc>https://sbenergy.co.kr/llms.txt</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
