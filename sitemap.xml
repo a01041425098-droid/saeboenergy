@@ -98,6 +98,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/insights/asset-light-specialty-gas-partnership/"/>
   </url>
   <url>
+    <loc>https://sbenergy.co.kr/o2joy-spec/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/o2joy-spec/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/o2joy-spec/"/>
+  </url>
+  <url>
     <loc>https://sbenergy.co.kr/warranty.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
