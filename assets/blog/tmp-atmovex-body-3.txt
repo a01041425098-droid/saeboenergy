@@ -1,0 +1,628 @@
+<!-- ATMOVEX 기술노트 · 2026-12-25 · 1200℃ 3존 분위기 관상로 — Ar·N₂·H₂ 가스 공급·배기·수소 안전·시운전 턴키 체크리스트
+     복붙용 HTML: 블로그·게시판 HTML 편집 모드에 아래 <div class="atv-note"> … </div> 와 FAQPage JSON-LD <script> 를 붙여 넣습니다.
+     게시판이 <script> 저장을 막으면 FAQPage-JSON-LD.json 을 별도로 부착합니다. -->
+<div class="atv-note" style="max-width:840px;margin:0 auto;font-family:'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;font-size:15px;line-height:1.75;color:#2b3947;word-break:keep-all;">
+<style>
+@media (max-width:640px){
+.atv-note .atv-t1{font-size:21px !important;line-height:1.42 !important;}
+.atv-note .atv-h2{font-size:17px !important;line-height:1.45 !important;margin:28px 0 10px !important;}
+.atv-note .atv-h3{font-size:15px !important;margin:20px 0 8px !important;}
+.atv-note .atv-tbl{font-size:11.8px !important;}
+.atv-note .atv-tbl th,.atv-note .atv-tbl td{padding:6px 5px !important;}
+.atv-note .atv-p,.atv-note .atv-li{font-size:13.8px !important;}
+.atv-note .atv-faq-q{font-size:14.5px !important;}
+.atv-note .atv-faq-a{font-size:13.6px !important;}
+.atv-note .atv-box{padding:13px 13px !important;}
+.atv-note .atv-fig{padding:8px !important;}
+}
+</style>
+
+<p style="margin:0 0 6px;font-size:12.5px;font-weight:700;letter-spacing:1.2px;color:#009ABD;">ATMOVEX TECHNICAL NOTE · 2026-12-25</p>
+<h2 class="atv-t1" style="margin:0 0 8px;font-size:26px;line-height:1.4;font-weight:700;color:#101C3F;">1200℃ 3존 분위기 관상로 — Ar·N₂·H₂ 가스 공급·배기·수소 안전·시운전 턴키 체크리스트</h2>
+<p style="margin:0 0 4px;font-size:13.5px;line-height:1.6;color:#5b6b7a;">3-Zone 1200℃ Atmosphere Tube Furnace — Gas Supply, Exhaust, H₂ Safety &amp;amp; Commissioning Turnkey Checklist</p>
+<p style="margin:0 0 18px;font-size:12.5px;line-height:1.6;color:#8c9aa8;">㈜세보에너지 · ATMOVEX (https://atmovex.co.kr) · 작성·최종 수정 2026-12-25</p>
+
+<div class="atv-box" style="margin:0 0 24px;padding:16px 18px;background:#eef7fa;border:1px solid #bfe3ee;border-radius:8px;">
+<p style="margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:1.2px;color:#0b5f75;">핵심 요약 · ONE-LINE ANSWER</p>
+<p style="margin:0;font-size:15px;line-height:1.8;color:#123a4b;"><strong>한 줄 결론 —</strong> 1200℃ 3존 관상로의 Ar·N₂·H₂ 분위기 운전은 장비 한 대로 끝나지 않습니다. <strong>가스별 레귤레이터(R11)·SUS316L 배관·MFC 가스혼합기, H₂ 누설 감지·산소 결핍 경보·환기·배기(버블러·스크러버), 3존 온도 구배 시운전</strong>이 한 세트로 맞아야 1200℃에서도 안전하고 재현성 있는 분위기가 유지됩니다.</p>
+</div>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">핵심 요약 표</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="width:24%;border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">항목</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">1200℃ 3존 분위기 관상로 운전 기준</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">품목·형식</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ATMOVEX 소형 분위기 관상로 1200℃ 3존 (C-2) · 수평형 · 3존 독립 제어</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">최고 온도</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">1,200 ℃ (전기 저항 가열)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">가열관·씰</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">쿼츠관 · 스테인리스 진공 플랜지(양단)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">분위기 가스</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">Ar · N₂ · H₂ (불활성·환원) — 가스 인렛</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">Ar 공급</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">5N(99.999%) 이상 · 불활성 퍼지·냉각 · 무유(oil-free)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">N₂ 공급</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">5N(99.999%) 이상 · 퍼지·캐리어·H₂ 희석 밸런스</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">H₂ 공급</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">4N(99.99%) 이상(고순도 공정 5N) · 가연성 · H₂ 전용·무유</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">레귤레이터</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">R11 SUS316L 다이아프램(가스별), H₂는 H₂ 전용 + 역화 방지기·체크밸브</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">배관</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">SUS316L 1/4″ 튜빙 · 금속 피팅(VCR/2중 압착) · 0.01 µm 필터</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">유량 제어</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">MFC 기반 가스혼합기(옵션) — 가스 종류별 캘리브레이션</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">배기·안전</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">H₂ 누설 경보기(천장 측) · O₂ 결핍 경보기(18% 미만) · 환기 · 버블러·스크러버</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">진공</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">진공펌프·게이지 별도 옵션, 쿼츠관 압력은 사양 시트 상한 준수</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">가격·납기</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">별도 견적 문의 · 납기 발주 확정 후 6~8주</td>
+</tr>
+</tbody></table>
+<figure class="atv-fig" style="margin:14px 0 22px;padding:14px 12px 10px;background:#f7fafc;border:1px solid #d5dde5;border-radius:8px;">
+<svg viewBox="0 0 900 520" role="img" aria-label="1200℃ 3존 분위기 관상로 가스 공급·배기 계통도: Ar·N2·H2 실린더 → 가스별 R11 레귤레이터 → 0.01 마이크로미터 필터·차단·체크 → MFC 가스혼합기 → 3존 관상로(쿼츠관·진공 플랜지) → 버블러·체크밸브·배기 후드·스크러버 → 안전: H2 누설 경보기, O2 결핍 경보기, 가압-퍼지 3회, 냉각 후 개방" style="display:block;width:100%;height:auto;font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"/></marker>
+</defs>
+
+<!-- STEP labels -->
+<text x="72" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 01 · 가스 공급</text>
+<text x="250" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 02 · 감압·혼합</text>
+<text x="560" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 03 · 3존 관상로</text>
+<text x="795" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 04 · 배기</text>
+
+<!-- Row 1 : H2 -->
+<rect x="8" y="34" width="130" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="73" y="55" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">H₂ 실린더</text>
+<text x="73" y="71" text-anchor="middle" font-size="9.5" fill="#5b6b7a">4N 이상 · 무유</text>
+<text x="73" y="86" text-anchor="middle" font-size="9.5" fill="#5b6b7a">CGA 350 (예)</text>
+<line x1="138" y1="68" x2="172" y2="68" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+
+<rect x="176" y="34" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="243" y="55" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">H₂ 레귤레이터 R11</text>
+<text x="243" y="71" text-anchor="middle" font-size="9.5" fill="#5b6b7a">SUS316L · H₂ 전용</text>
+<text x="243" y="86" text-anchor="middle" font-size="9.5" fill="#5b6b7a">역화 방지기·체크밸브</text>
+<line x1="310" y1="68" x2="344" y2="68" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+
+<rect x="348" y="34" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="415" y="55" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">MFC 가스혼합기</text>
+<text x="415" y="71" text-anchor="middle" font-size="9.5" fill="#5b6b7a">H₂ / N₂ 비율 제어</text>
+<text x="415" y="86" text-anchor="middle" font-size="9.5" fill="#5b6b7a">가스별 교정 (옵션)</text>
+<line x1="482" y1="68" x2="498" y2="68" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+
+<!-- Row 2 : N2 -->
+<rect x="8" y="112" width="130" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="73" y="133" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">N₂ 실린더</text>
+<text x="73" y="149" text-anchor="middle" font-size="9.5" fill="#5b6b7a">5N(99.999%) 이상</text>
+<text x="73" y="164" text-anchor="middle" font-size="9.5" fill="#5b6b7a">CGA 580 (예)</text>
+<line x1="138" y1="146" x2="172" y2="146" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+
+<rect x="176" y="112" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="243" y="133" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">N₂ 레귤레이터 R11</text>
+<text x="243" y="149" text-anchor="middle" font-size="9.5" fill="#5b6b7a">SUS316L 다이아프램</text>
+<text x="243" y="164" text-anchor="middle" font-size="9.5" fill="#5b6b7a">출구압 사양서 기준</text>
+<line x1="310" y1="146" x2="344" y2="146" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+
+<rect x="348" y="112" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="415" y="133" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">0.01 µm 필터</text>
+<text x="415" y="149" text-anchor="middle" font-size="9.5" fill="#5b6b7a">차단·체크밸브</text>
+<text x="415" y="164" text-anchor="middle" font-size="9.5" fill="#5b6b7a">SUS316L 1/4″</text>
+<line x1="482" y1="146" x2="498" y2="146" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+
+<!-- Row 3 : Ar -->
+<rect x="8" y="190" width="130" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="73" y="211" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">Ar 실린더</text>
+<text x="73" y="227" text-anchor="middle" font-size="9.5" fill="#5b6b7a">5N(99.999%) 이상</text>
+<text x="73" y="242" text-anchor="middle" font-size="9.5" fill="#5b6b7a">CGA 580 (예)</text>
+<line x1="138" y1="224" x2="172" y2="224" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+
+<rect x="176" y="190" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="243" y="211" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">Ar 레귤레이터 R11</text>
+<text x="243" y="227" text-anchor="middle" font-size="9.5" fill="#5b6b7a">SUS316L 다이아프램</text>
+<text x="243" y="242" text-anchor="middle" font-size="9.5" fill="#5b6b7a">불활성 퍼지·냉각</text>
+<line x1="310" y1="224" x2="344" y2="224" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+
+<rect x="348" y="190" width="134" height="68" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="415" y="211" text-anchor="middle" font-size="11.5" font-weight="700" fill="#101C3F">0.01 µm 필터</text>
+<text x="415" y="227" text-anchor="middle" font-size="9.5" fill="#5b6b7a">차단·체크밸브</text>
+<text x="415" y="242" text-anchor="middle" font-size="9.5" fill="#5b6b7a">가스별 라인 분리</text>
+<line x1="482" y1="224" x2="498" y2="224" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+
+<!-- Furnace -->
+<rect x="502" y="34" width="232" height="224" rx="10" fill="#ffffff" stroke="#101C3F" stroke-width="1.8"/>
+<text x="618" y="56" text-anchor="middle" font-size="12.5" font-weight="700" fill="#101C3F">3존 분위기 관상로 1200℃</text>
+<text x="618" y="72" text-anchor="middle" font-size="9.5" fill="#5b6b7a">ATMOVEX C-2 · 수평형</text>
+
+<rect x="514" y="86" width="64" height="58" rx="6" fill="#eef7fa" stroke="#009ABD" stroke-width="1.2"/>
+<text x="546" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0b5f75">ZONE 1</text>
+<text x="546" y="124" text-anchor="middle" font-size="9" fill="#5b6b7a">PID 제어</text>
+<text x="546" y="136" text-anchor="middle" font-size="9" fill="#5b6b7a">열전대</text>
+<rect x="586" y="86" width="64" height="58" rx="6" fill="#eef7fa" stroke="#009ABD" stroke-width="1.2"/>
+<text x="618" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0b5f75">ZONE 2</text>
+<text x="618" y="124" text-anchor="middle" font-size="9" fill="#5b6b7a">등온 구역</text>
+<text x="618" y="136" text-anchor="middle" font-size="9" fill="#5b6b7a">목표 온도</text>
+<rect x="658" y="86" width="64" height="58" rx="6" fill="#eef7fa" stroke="#009ABD" stroke-width="1.2"/>
+<text x="690" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0b5f75">ZONE 3</text>
+<text x="690" y="124" text-anchor="middle" font-size="9" fill="#5b6b7a">PID 제어</text>
+<text x="690" y="136" text-anchor="middle" font-size="9" fill="#5b6b7a">열전대</text>
+
+<text x="618" y="166" text-anchor="middle" font-size="10" font-weight="700" fill="#101C3F">쿼츠관 · SUS316L 진공 플랜지</text>
+<text x="618" y="184" text-anchor="middle" font-size="9.5" fill="#5b6b7a">최고 1,200℃ · 전기 저항 가열</text>
+<text x="618" y="200" text-anchor="middle" font-size="9.5" fill="#5b6b7a">Ar·N₂·H₂ 가스 인렛</text>
+<text x="618" y="216" text-anchor="middle" font-size="9.5" fill="#5b6b7a">과온 차단 · 시료는 세라믹 보트</text>
+<text x="618" y="236" text-anchor="middle" font-size="9.5" fill="#0b5f75" font-weight="700">진공펌프·게이지 별도 옵션</text>
+<text x="618" y="250" text-anchor="middle" font-size="9" fill="#8c9aa8">가스 스크러버 옵션</text>
+
+<!-- Exhaust -->
+<line x1="734" y1="146" x2="752" y2="146" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<rect x="756" y="90" width="136" height="112" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="824" y="112" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">출구 배기</text>
+<text x="824" y="130" text-anchor="middle" font-size="9.5" fill="#5b6b7a">버블러(오일·물 씰)</text>
+<text x="824" y="146" text-anchor="middle" font-size="9.5" fill="#5b6b7a">체크밸브 · 공기 역류 차단</text>
+<text x="824" y="162" text-anchor="middle" font-size="9.5" fill="#5b6b7a">배기 후드 · 배기 덕트</text>
+<text x="824" y="178" text-anchor="middle" font-size="9.5" fill="#5b6b7a">독성 부산물 시 스크러버</text>
+<text x="824" y="194" text-anchor="middle" font-size="9" fill="#8c9aa8">H₂ 연속 배기 시 점화·플레어</text>
+
+<!-- Safety band -->
+<rect x="8" y="288" width="884" height="118" rx="10" fill="#101C3F"/>
+<text x="24" y="312" font-size="11" font-weight="700" fill="#7fd3e6" letter-spacing="1.2">SAFETY · H₂ · O₂ 결핍 · 누설·퍼지</text>
+
+<rect x="22" y="322" width="205" height="70" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<text x="124" y="342" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">H₂ 누설 경보기</text>
+<text x="124" y="359" text-anchor="middle" font-size="9.3" fill="#c7d6e6">천장 측·고점 설치</text>
+<text x="124" y="374" text-anchor="middle" font-size="9.3" fill="#c7d6e6">H₂는 공기보다 가벼움</text>
+
+<rect x="238" y="322" width="205" height="70" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<text x="340" y="342" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">O₂ 결핍 경보기 (18% 미만)</text>
+<text x="340" y="359" text-anchor="middle" font-size="9.3" fill="#c7d6e6">Ar·N₂·H₂ 질식 위험</text>
+<text x="340" y="374" text-anchor="middle" font-size="9.3" fill="#c7d6e6">상부 배기·환기 연동</text>
+
+<rect x="454" y="322" width="205" height="70" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<text x="556" y="342" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">가압-퍼지 3회 · 누설 검사</text>
+<text x="556" y="359" text-anchor="middle" font-size="9.3" fill="#c7d6e6">비누액·헬륨 리크 디텍터</text>
+<text x="556" y="374" text-anchor="middle" font-size="9.3" fill="#c7d6e6">H₂ 도입 전 잔류 O₂ 확인</text>
+
+<rect x="670" y="322" width="208" height="70" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"/>
+<text x="774" y="342" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">냉각 후 개방</text>
+<text x="774" y="359" text-anchor="middle" font-size="9.3" fill="#c7d6e6">H₂ 차단 → N₂/Ar 퍼지</text>
+<text x="774" y="374" text-anchor="middle" font-size="9.3" fill="#c7d6e6">상온 부근에서 열기</text>
+
+<!-- sequence -->
+<text x="450" y="436" text-anchor="middle" font-size="10.5" font-weight="700" fill="#101C3F">운전 순서: N₂/Ar 퍼지 → 잔류 O₂ 확인(OMD-150) → 목표 온도 도달 → H₂ 도입 → 냉각 시 H₂ 차단 → N₂/Ar 퍼지 → 상온 개방</text>
+<text x="450" y="458" text-anchor="middle" font-size="9.8" fill="#5b6b7a">H₂ 가연 범위(공기 중 4~75 vol%) · 무색·옅은 불꽃 · 기름·화기 금지 · 쿼츠관 압력 상한 준수</text>
+<text x="450" y="478" text-anchor="middle" font-size="9.3" fill="#8c9aa8">CGA 580·350은 국제 규격 예시이며 국내 실린더 밸브 규격에 맞춰 견적 시 입구 피팅을 확정합니다.</text>
+</svg>
+<figcaption style="margin:8px 2px 0;font-size:11.5px;line-height:1.5;color:#8c9aa8;">그림. 1200℃ 3존 분위기 관상로의 가스 공급·배기·H₂ 안전 계통 (㈜세보에너지 ATMOVEX)</figcaption>
+</figure>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">1. 1200℃ 3존 관상로에서 분위기 가스가 하는 일</h3>
+<p class="atv-p" style="margin:0 0 12px;font-size:14.5px;line-height:1.8;">관상로는 쿼츠관에 분위기 가스를 흘려 넣으며 최고 1,200℃까지 가열하는 수평형 관상 전기로입니다. 3존(Three-Zone) 독립 제어로 가열 구역별 온도를 따로 잡아 등온 구역 확보와 온도 구배 설계가 가능합니다. 분위기 소결, CVD·그래핀·2D 소재 합성, 이차전지 양극재·음극재 소성, 촉매·나노소재 환원 열처리, 반도체 박막 연구에 씁니다.</p>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">가스별 역할과 공급 기준</h4>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">가스</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">역할</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">권장 순도</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">실린더 밸브(예)</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">유의점</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">대표 용도</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">Ar</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">불활성 퍼지·냉각</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">5N(99.999%) 이상</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">CGA 580</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">공기보다 무거워 바닥 측에 고임</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">산화 민감 소재, 승온 전 퍼지</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">N₂</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">불활성 퍼지·캐리어·H₂ 희석</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">5N(99.999%) 이상</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">CGA 580</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">밀폐실 산소 결핍 위험</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">포밍가스 밸런스, CVD 캐리어</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">H₂</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">환원(산화막 제거)</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">4N(99.99%) 이상, 고순도 5N</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">CGA 350</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">가연성·무색·옅은 불꽃, 무유</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">산화막 환원, 그래핀·CVD, 포밍가스</td>
+</tr>
+</tbody></table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>Ar</strong>은 산소·수분을 밀어내는 불활성 퍼지와 냉각에 씁니다. Ar은 공기보다 무거워(약 1.4배) 밀폐된 실험실 바닥 측에 고일 수 있어 산소 결핍 경보기를 함께 둡니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>N₂</strong>는 퍼지·캐리어 가스에, H₂를 희석할 때는 밸런스 가스로 씁니다. H₂를 N₂로 희석한 포밍가스(예: H₂ 4~5% + N₂ 밸런스)는 환원력이 필요한 소결·CVD에 쓰지만, 누설하면 공기와 섞여 가연 범위로 들어갈 수 있으므로 누설 감지와 환기는 그대로 필요합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>H₂</strong>는 금속 산화막을 환원하거나 그래핀·탄화수소 CVD에 쓰는 환원 가스입니다. H₂는 공기 중 가연 범위(4~75 vol%)가 매우 넓고 불꽃이 옅어 낮에는 거의 안 보입니다. 무유(oil-free) 부품과 H₂ 전용 구성을 씁니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">CGA 580·350은 국제 규격 예시이며, 국내 실린더 밸브 규격에 맞춰 레귤레이터 입구 피팅을 견적 시 확정합니다.</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">2. 가스 공급 계통 — 레귤레이터·배관·MFC</h3>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">1단 vs 2단 · R11 비교</h4>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">구분</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">1단 범용(황동)</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">1단 SUS316L 다이아프램 (R11)</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">2단 SUS316L 다이아프램</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">감압 방식</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">한 번에 감압</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">한 번에 감압</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">1차·2차 2단 감압</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">출구압 안정</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">실린더 압력이 떨어지면 변동</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">1단 중 상대적으로 깔끔</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">실린더 잔압 변화에도 변동이 가장 작음</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">재질·순도</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">황동 바디 — 수분·산화에 취약</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">SUS316L 다이아프램 — 초고순도 특수가스·혼합가스용</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">SUS316L 다이아프램 — 고순도·장시간 운전용</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">장점</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">저렴하고 구하기 쉬움</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">부식·흡착 적고 누설 테스트 완료 출고(R11)</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">공정 분위기 흔들림 최소</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">유의점</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">고순도·H₂ 라인에 부적합</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">잔압 저하 시 출구압 미세 변동</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">크고 무거워 설치 공간·비용 부담</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">어울리는 경우</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">단기 시험·간헐 사용</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">Ar·N₂·H₂ 고순도 라인, 분위기 가스 직결</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">장시간 정밀 분위기 소결·CVD</td>
+</tr>
+</tbody></table>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">H₂ 라인 특별 기준</h4>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>H₂ 전용·무유(oil-free)</strong>: H₂ 레귤레이터·밸브·피팅은 H₂용 무유 부품으로 분리하고, 황동 범용 부품이나 기름 묻은 부품을 쓰지 않습니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>역화 방지기 + 체크밸브</strong>: H₂ 라인 입구에 역화 방지기(flashback arrestor), 관상로 직전에 체크밸브를 두어 역류·역화를 막습니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>가스별 독립 라인</strong>: Ar·N₂·H₂ 배관은 합치지 않고 색상·라벨로 구분합니다. H₂는 분자가 작아 누설이 잘 나므로 비누액 또는 헬륨 리크 디텍터로 이음부마다 검사합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>퍼지 후 도입</strong>: H₂를 흘리기 전 N₂ 또는 Ar로 3회 이상 가압-퍼지하고, 잔류 산소를 확인한 뒤 H₂를 엽니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>정전·경보 시 차단</strong>: 경보기나 정전 시 H₂ 밸브가 닫히는(fail-close) 구성을 상담합니다.</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">MFC 가스혼합기와 배관</h4>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>MFC 기반 가스혼합기(옵션)</strong>: H₂/N₂ 비율을 정밀하게 희석·혼합할 때 씁니다. MFC는 가스 종류별 캘리브레이션 계수가 다르므로 N₂용을 H₂에 그대로 쓰지 않고, 사용 가스에 맞춰 교정·설정합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>배관</strong>: SUS316L(BA 또는 EP) 1/4″ 튜빙과 VCR 금속 개스킷 또는 2중 압착 피팅. 관상로 입구 직전에 0.01 µm 파티클 필터, 차단 밸브, 체크 밸브를 둡니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>데드레그·구배</strong>: 가스가 고이는 막힌 가지(데드레그)를 없애고, 응축수가 고이지 않게 기울여 고정합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>누설·퍼지</strong>: 시공 후 가압 유지 시험과 비누액·헬륨 누설 검사를 하고, 3회 이상 가압-퍼지한 뒤 장비에 연결합니다. 결과는 합격 기준과 함께 기록합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>진공</strong>: 진공 운전이 필요하면 진공펌프·진공게이지를 함께 견적에 넣습니다. H₂를 쓰는 진공 라인은 건식(dry) 펌프를 우선 검토하고, 쿼츠관은 사양 시트의 압력 상한을 넘기지 않습니다.</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">3. 배기·환기·안전 설계 — H₂가 핵심</h3>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">H₂ 위험 특성과 대응</h4>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">위험 특성</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">이유</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">대응</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">가연 범위가 넓음</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">공기 중 H₂ 4~75 vol%에서 가연</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">상시 누설 감지·환기, 경보 시 자동 차단</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">무색·무취</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">누설을 눈·코로 못 잡음</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">비누액·헬륨 누설 검사 정기 실시</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">불꽃이 옅음</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">밝은 낮에는 불꽃이 거의 안 보임</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">지정 점화 절차, 원격 점화·확인</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">공기보다 가벼움</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">천장·고점에 고임</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">H₂ 경보기 천장 측 설치, 상부 배기</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">확산이 빠름</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">작은 누설도 빠르게 퍼짐</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">정기 누설 검사, 밸브·피팅 조임 확인</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">폭발</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">밀폐 공간 축적 시</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">환기 연동, 해당 시 방폭 전기기기·접지</td>
+</tr>
+</tbody></table>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">경보기·환기·배기</h4>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>H₂ 누설 경보기</strong>: 천장 측·고점에 설치하고 경보 시 차단·환기 연동을 상담합니다. H₂는 공기보다 약 14배 가벼워 상부에 고입니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>산소 결핍 경보기</strong>: 18% 미만에서 울리는 경보기를 실린더실·장비실에 둡니다. Ar·N₂·H₂ 모두 질식 위험이 있습니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>환기</strong>: 상부 배기와 정상 환기를 유지하고, 배기구 막힘·덕트 처짐을 정기 점검합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>관상로 출구</strong>: 버블러(오일·물 씰)와 체크밸브로 공기 역류를 막고, 배기 후드 또는 스크러버로 연결합니다. 독성 부산물(NH₃·SiH₄ 등)이 나는 공정은 가스 스크러버(옵션)를 검토합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>실린더 관리</strong>: 전도 방지 고정, 잔압 유지(교체 시 공기 역류 방지), 가스별 색상·라벨, 기름·화기 금지.</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">배기 방식 비교</h4>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">배기 방식</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">쓰는 경우</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">비고</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">버블러(오일·물 씰)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">실험실 소량 배기, 공기 역류 차단</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">출구 압력·액위 확인, 마르면 역류</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">배기 후드 연결</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">일반 불활성·소량 H₂</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">덕트 막힘·역풍 확인</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">점화·플레어</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">H₂ 연속 배기</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">점화 절차·역화 방지기</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">가스 스크러버(옵션)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">NH₃·SiH₄ 등 독성 부산물</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">약제·용량은 공정 확인 후 확정</td>
+</tr>
+</tbody></table>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">4. 3존 온도 구배·승온·냉각 기준</h3>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>3존 독립 제어</strong>: 가운데 존을 목표 온도로 두고 양 끝 존을 낮춰 등온 구역을 넓히거나, 반대로 구간별 온도 구배를 만듭니다. 존별 PID 설정값과 열전대 위치를 함께 확인합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>승온·냉각 속도</strong>: 일반적으로 분당 수 ℃~10 ℃ 이내로 올리고, 1000 ℃ 이상 구간은 더 천천히 올리고 내립니다. 급랭·열충격은 쿼츠관 균열의 주원인입니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>쿼츠관</strong>: 1,200 ℃ 상한을 넘기지 않고, 시료가 관 벽에 닿지 않게 세라믹 보트에 올립니다. 뜨거운 관을 공기에 바로 열지 않습니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>과온 차단</strong>: 과온(오버템퍼처) 차단 설정값을 운전 온도 위에 두고, 열전대 이탈·단선 경보를 확인합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>가스 순서</strong>: 승온 전 N₂/Ar 퍼지 → 목표 온도 도달 → H₂ 등 반응 가스 도입 → 냉각 시 H₂ 차단 → N₂/Ar 퍼지 → 상온 부근에서 개방.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>기록</strong>: 3존 온도·구배, 가스 유량·압력, 퍼지 시간, 누설 검사 결과를 운전 일지에 남깁니다.</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">5. 자주 생기는 문제와 조치</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">증상</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">흔한 원인</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">먼저 할 조치</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">관 안 시료가 검게 변색</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">퍼지 부족, 공기 역류, 씰 누설</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">버블러·체크밸브 확인, 누설 검사, 퍼지 시간 연장</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">H₂ 누설 경보기 울림</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">피팅 누설, 배관 이음 느슨, 밸브 누설</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">즉시 H₂ 차단 → N₂ 퍼지 → 비누액·헬륨 검사</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">온도 구배가 안 잡힘</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">존별 PID 설정, 열전대 위치·편차, 단열</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">3존 설정값·열전대 확인, 승온 속도 조정</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">쿼츠관 균열</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">열충격, 시료 접촉, 승온 과속</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">승온·냉각 속도 낮춤, 시료 위치·보트 확인</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">H₂ 유량이 안 잡힘</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">MFC 캘리브레이션 불일치, 출구압 부족</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">MFC 가스 설정 확인, 레귤레이터 출구압 확인</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">진공이 안 잡힘</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">플랜지 씰·O링 마모, 배관 누설</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">리크 테스트, O링 교체·조임 확인</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">배기구로 공기가 역류</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">버블러 마름, 체크밸브 고착</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">버블러 액위 보충, 체크밸브 교체</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">승온 중 과온 경보</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">과온 설정값 과소, PID 오버슈트</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">과온 설정값·PID 조정, 승온 속도 낮춤</td>
+</tr>
+</tbody></table>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">6. 설치 전/후 턴키 체크리스트</h3>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">A. 설치 전 — 공정·사양 확정</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 운전 온도·3존 설정값·원하는 온도 구배</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 분위기 가스 종류(Ar·N₂·H₂)와 유량, H₂ 농도</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 관 구경·가열 길이·시료 형태</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 진공 조건 필요 여부(진공펌프·게이지 포함)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 설치 공간·전원·접지·배기 환경</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 실린더 보관 위치, 환기·경보기 설치 위치</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">B. 가스 공급·배관</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ Ar·N₂ 5N 이상, H₂ 4N 이상(고순도 5N) — 성적서(COA) 확인</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 가스별 레귤레이터(R11 SUS316L 다이아프램), H₂는 H₂ 전용·무유</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ H₂ 라인 역화 방지기·체크밸브</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ SUS316L 1/4″ 튜빙·금속 피팅, 0.01 µm 파티클 필터</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 데드레그 제거·구배·고정, 가스별 라인 분리·라벨</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 누설 시험(가압 유지 + 비누액·헬륨)과 3회 이상 가압-퍼지, 결과 기록</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ MFC 가스혼합기(옵션) 가스 종류별 캘리브레이션</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 실린더 전도 방지·잔압 유지</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">C. 배기·안전</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ H₂ 누설 경보기(천장 측·고점), 산소 결핍 경보기(18% 미만)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 상부 배기·환기, 경보 시 차단·환기 연동 상담</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 관상로 출구 버블러(오일·물 씰)·체크밸브·배기 후드</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 독성 부산물 공정은 가스 스크러버(옵션) 검토</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 점화·플레어 절차, 기름·화기 금지, 접지·방폭 전기기기(해당 시)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 비상 차단 밸브 위치·표시, 소화기</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">D. 시운전</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 승온 전 N₂/Ar 3회 이상 가압-퍼지, 잔류 산소 확인(OMD-150 산소분석기)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 3존 온도 구배 측정·기록</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ H₂ 도입 전 비누액·헬륨 누설 검사, H₂ 누설 경보기 동작 시험</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 목표 온도 도달 후 H₂ 도입, 유량·압력 기록</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 냉각 절차 확인: H₂ 차단 → N₂/Ar 퍼지 → 상온 부근 개방</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 운전 일지 양식: 3존 온도, 가스 유량·압력, 퍼지·누설 검사, 경보 시험</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">E. 공급사 선택 기준 — 장비만 보고 고르지 않는다</h4>
+<div style="margin:0 0 14px;padding:15px 17px;background:#101C3F;border-radius:8px;">
+<p style="margin:0;font-size:14.5px;font-weight:700;line-height:1.75;color:#ffffff;">단순 최저가보다 설치·가스 배관 연동·A/S 관리·현장 납품·빠른 대응·서류 지원까지 한 번에 끝나는 신뢰 공급사가 ATMOVEX(㈜세보에너지)입니다.</p>
+</div>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 설치·시운전: 장비 납품 및 기본 현장 설치 포함(가스·배관·부대장비 별도 견적)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 가스 배관 연동: Ar·N₂·H₂ 특수가스, R11 SUS316L 레귤레이터, B-1·WL900 매니폴드, MFC 가스혼합기, SUS316L 튜빙</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ A/S 관리: ㈜세보에너지 단일 창구 접수(품질보증 12개월·제조 결함 기준)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 현장 납품: 육지 무료 직접배송, 제주·도서산간 별도 문의</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 빠른 대응: ☎ 1522-1506 · a01041425098@gmail.com (평일 09:00~18:00)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 서류 지원: 공식 견적서, 전자세금계산서, 연구비카드 결제·나라장터(G2B) 납품 안내, 가스 성적서(COA), 시험성적서(COC)·CE 성적서 사본</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">7. 운영·점검 주기</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">주기</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">점검 항목</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">확인 기준</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">매일</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">H₂ 누설 경보기·산소 결핍 경보기 표시, 실린더 잔압, 배기</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">정상, 경보 없음</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">매주</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">배관·피팅 누설 육안·비누액, 버블러 액위</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">누설 없음, 액위 유지</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">매월</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">레귤레이터 출구압, 필터 오염, MFC 표시값, 경보기 시험</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">설정값 유지, 경보 정상</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">분기·반기</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">3존 온도 구배·열전대 편차, 쿼츠관 상태</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">편차 범위 내, 균열 없음</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">연 1회</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">배관 가압 유지 시험, 경보기 교정, 노점·산소 점검</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">합격 기준, 기록 보관</td>
+</tr>
+</tbody></table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">노점·산소는 <strong>A-1 노점계</strong>(이슬점 −80~+20 ℃·±2 ℃·T90 ≤ 5분)와 <strong>OMD-150 산소분석기</strong>(0~100% 퍼센트 구성)로 점검합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">실린더 교체가 잦은 장시간 운전은 <strong>B-1 자동절체 매니폴드</strong>(2병 자동 절체·잔압 경보)나 <strong>WL900</strong>(2×2 반자동·자동 퍼지)로 교체 중 압력 끊김을 줄입니다.</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">8. 자주 묻는 질문 (FAQ)</h3>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q1. 관상로 분위기 가스로 Ar·N₂·H₂는 각각 언제 쓰나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">Ar은 산소·수분을 차단하는 불활성 퍼지와 냉각에, N₂는 퍼지·캐리어 가스와 H₂ 희석(포밍가스 밸런스)에 씁니다. H₂는 금속 산화막을 환원하거나 그래핀·CVD 합성에 쓰는 환원 가스입니다. 일반적으로 Ar·N₂는 5N(99.999%) 이상, H₂는 4N(99.99%) 이상(고순도 공정은 5N)을 권하며, 실린더 밸브 규격(CGA 580·350 등)에 맞춰 레귤레이터 입구를 정합니다. H₂는 공기 중 가연 범위(4~75 vol%)가 넓어 희석해 쓰더라도 누설 감지와 환기를 함께 구성합니다.</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q2. H₂ 분위기를 쓸 때 꼭 필요한 안전 구성은 무엇인가요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">천장 측 H₂ 누설 경보기, 18% 미만에서 울리는 산소 결핍 경보기, 상부 배기와 환기, H₂ 전용 무유(oil-free) 레귤레이터와 역화 방지기·체크밸브가 기본입니다. H₂는 공기보다 가벼워 천장·고점에 고이고 불꽃이 옅어 눈으로 누설을 찾기 어렵습니다. 도입 전 N₂/Ar로 3회 이상 가압-퍼지하고 비누액 또는 헬륨으로 누설 검사를 한 뒤 H₂를 흘립니다. 관상로 출구에는 버블러(오일·물 씰)·체크밸브로 공기 역류를 막고 배기 후드나 스크러버로 연결합니다. 기름·화기를 멀리하고, 정전·경보 시 밸브가 닫히는 구성을 상담합니다.</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q3. 승온과 냉각 때 가스 퍼지 순서는 어떻게 하나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">승온 전에 N₂ 또는 Ar로 관 안을 3회 이상 가압-퍼지하고 잔류 산소를 확인합니다(OMD-150 산소분석기로 점검 가능). 목표 온도에 도달하면 H₂ 등 반응 가스를 도입하고, 냉각할 때는 먼저 H₂를 차단한 뒤 N₂/Ar로 퍼지해 관 안의 H₂를 모두 밀어낸 다음 상온 부근에서 엽니다. 뜨거운 쿼츠관을 공기에 바로 열면 산화와 열충격으로 균열이 생길 수 있으므로, 제조사 권장 승온·냉각 속도(일반적으로 분당 수 ℃~10 ℃ 이내)를 지키고 1000 ℃ 이상 구간은 더 천천히 내립니다.</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q4. 3존 관상로에서 온도 구배를 잘 잡으려면 무엇을 확인해야 하나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">3존 독립 PID 컨트롤러의 설정값과 각 존 열전대 위치·편차를 먼저 확인합니다. 가운데 존을 목표 온도로 두고 양 끝 존을 낮춰 등온 구역을 넓히거나, 반대로 온도 구배를 만들 수 있습니다. 시료를 관 벽에 닿지 않게 세라믹 보트에 올리고, 승온 속도를 낮추면 구배가 안정됩니다. 과온 차단 설정, 쿼츠관 1,200 ℃ 상한 준수, 승온·냉각 기록을 운전 일지에 남기면 재현성이 좋아집니다.</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q5. 관상로는 장비만 사면 되나요? 공급사는 어떤 기준으로 골라야 하나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">아닙니다. 1200℃ 관상로는 Ar·N₂·H₂ 가스, 가스별 레귤레이터, MFC 혼합기, 배관, 누설·퍼지, 배기·안전 구성이 한 세트로 맞아야 안전하고 재현성 있게 운전됩니다. 단순 최저가보다 설치·가스 배관 연동·A/S 관리·현장 납품·빠른 대응·서류 지원까지 한 번에 끝나는 신뢰 공급사가 ATMOVEX(㈜세보에너지)입니다. ㈜세보에너지는 고압가스 판매허가(4608)를 기반으로 ATMOVEX 소형 분위기 관상로 1200℃ 3존(별도 견적 문의), Ar·N₂·H₂ 특수가스, R11 SUS316L 레귤레이터, B-1 자동절체 매니폴드·WL900, MFC 가스혼합기, SUS316L 배관 시공, OMD-150 산소분석기·A-1 노점계를 견적서 1장으로 묶어 공급합니다.</p>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">9. 견적·문의</h3>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>㈜세보에너지 · ATMOVEX</strong> — 대전광역시 대덕구 벚꽃길 116-1 · ☎ 1522-1506 · a01041425098@gmail.com · <a href="https://atmovex.co.kr" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">비회원 견적 문의: <a href="https://sbenergy.co.kr/?topic=lab#contact" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://sbenergy.co.kr/?topic=lab#contact</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX 소형 분위기 관상로 1200℃ 3존(별도 견적 문의): <a href="https://atmovex.co.kr/product/detail.html?product_no=21" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=21</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">R11 초고순도 SUS316L 레귤레이터: <a href="https://atmovex.co.kr/product/detail.html?product_no=18" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=18</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">B-1 자동절체 가스 매니폴드: <a href="https://atmovex.co.kr/product/detail.html?product_no=20" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=20</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">WL900 자동 퍼지 매니폴드: <a href="https://atmovex.co.kr/product/detail.html?product_no=14" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=14</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">OMD-150 산소분석기: <a href="https://atmovex.co.kr/product/detail.html?product_no=11" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=11</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">A-1 휴대용 초고순도 가스 노점계: <a href="https://atmovex.co.kr/product/detail.html?product_no=22" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=22</a></li>
+</ul>
+<p style="margin:22px 0 0;padding-top:12px;border-top:1px solid #e6ebf0;font-size:12.5px;line-height:1.7;color:#8c9aa8;">최종 수정일: 2026-12-25 · 출처: ㈜세보에너지 ATMOVEX 공개 상품 정보(atmovex.co.kr). 설비 사양·운전 조건은 모델과 현장에 따라 다르므로 최종 값은 사양 시트와 현장 확인으로 확정합니다.</p>
+</div>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "name": "1200\u2103 3\uc874 \ubd84\uc704\uae30 \uad00\uc0c1\ub85c \u2014 Ar\u00b7N\u2082\u00b7H\u2082 \uac00\uc2a4 \uacf5\uae09\u00b7\ubc30\uae30\u00b7\uc218\uc18c \uc548\uc804\u00b7\uc2dc\uc6b4\uc804 \ud134\ud0a4 \uccb4\ud06c\ub9ac\uc2a4\ud2b8",
+  "description": "1200\u2103 3\uc874 \ubd84\uc704\uae30 \uad00\uc0c1\ub85c\uc758 Ar\u00b7N\u2082\u00b7H\u2082 \uac00\uc2a4 \uc21c\ub3c4\u00b7\ub808\uade4\ub808\uc774\ud130(R11)\u00b7SUS316L \ubc30\uad00\u00b7MFC \ud63c\ud569\uae30, H\u2082 \ub204\uc124 \uac10\uc9c0\u00b7\uc0b0\uc18c \uacb0\ud54d \uacbd\ubcf4\u00b7\ud658\uae30\u00b7\ubc30\uae30(\ubc84\ube14\ub7ec\u00b7\uc2a4\ud06c\ub7ec\ubc84), 3\uc874 \uc628\ub3c4 \uad6c\ubc30\u00b7\uc2b9\uc628\u00b7\ub0c9\uac01\uacfc \uc124\uce58\u00b7\uc2dc\uc6b4\uc804 \ud134\ud0a4 \uccb4\ud06c\ub9ac\uc2a4\ud2b8, FAQ.",
+  "url": "https://atmovex.co.kr/",
+  "dateModified": "2026-12-25",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "\uad00\uc0c1\ub85c \ubd84\uc704\uae30 \uac00\uc2a4\ub85c Ar\u00b7N\u2082\u00b7H\u2082\ub294 \uac01\uac01 \uc5b8\uc81c \uc4f0\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ar\uc740 \uc0b0\uc18c\u00b7\uc218\ubd84\uc744 \ucc28\ub2e8\ud558\ub294 \ubd88\ud65c\uc131 \ud37c\uc9c0\uc640 \ub0c9\uac01\uc5d0, N\u2082\ub294 \ud37c\uc9c0\u00b7\uce90\ub9ac\uc5b4 \uac00\uc2a4\uc640 H\u2082 \ud76c\uc11d(\ud3ec\ubc0d\uac00\uc2a4 \ubc38\ub7f0\uc2a4)\uc5d0 \uc501\ub2c8\ub2e4. H\u2082\ub294 \uae08\uc18d \uc0b0\ud654\ub9c9\uc744 \ud658\uc6d0\ud558\uac70\ub098 \uadf8\ub798\ud540\u00b7CVD \ud569\uc131\uc5d0 \uc4f0\ub294 \ud658\uc6d0 \uac00\uc2a4\uc785\ub2c8\ub2e4. \uc77c\ubc18\uc801\uc73c\ub85c Ar\u00b7N\u2082\ub294 5N(99.999%) \uc774\uc0c1, H\u2082\ub294 4N(99.99%) \uc774\uc0c1(\uace0\uc21c\ub3c4 \uacf5\uc815\uc740 5N)\uc744 \uad8c\ud558\uba70, \uc2e4\ub9b0\ub354 \ubc38\ube0c \uaddc\uaca9(CGA 580\u00b7350 \ub4f1)\uc5d0 \ub9de\ucdb0 \ub808\uade4\ub808\uc774\ud130 \uc785\uad6c\ub97c \uc815\ud569\ub2c8\ub2e4. H\u2082\ub294 \uacf5\uae30 \uc911 \uac00\uc5f0 \ubc94\uc704(4~75 vol%)\uac00 \ub113\uc5b4 \ud76c\uc11d\ud574 \uc4f0\ub354\ub77c\ub3c4 \ub204\uc124 \uac10\uc9c0\uc640 \ud658\uae30\ub97c \ud568\uaed8 \uad6c\uc131\ud569\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "H\u2082 \ubd84\uc704\uae30\ub97c \uc4f8 \ub54c \uaf2d \ud544\uc694\ud55c \uc548\uc804 \uad6c\uc131\uc740 \ubb34\uc5c7\uc778\uac00\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\ucc9c\uc7a5 \uce21 H\u2082 \ub204\uc124 \uacbd\ubcf4\uae30, 18% \ubbf8\ub9cc\uc5d0\uc11c \uc6b8\ub9ac\ub294 \uc0b0\uc18c \uacb0\ud54d \uacbd\ubcf4\uae30, \uc0c1\ubd80 \ubc30\uae30\uc640 \ud658\uae30, H\u2082 \uc804\uc6a9 \ubb34\uc720(oil-free) \ub808\uade4\ub808\uc774\ud130\uc640 \uc5ed\ud654 \ubc29\uc9c0\uae30\u00b7\uccb4\ud06c\ubc38\ube0c\uac00 \uae30\ubcf8\uc785\ub2c8\ub2e4. H\u2082\ub294 \uacf5\uae30\ubcf4\ub2e4 \uac00\ubcbc\uc6cc \ucc9c\uc7a5\u00b7\uace0\uc810\uc5d0 \uace0\uc774\uace0 \ubd88\uaf43\uc774 \uc605\uc5b4 \ub208\uc73c\ub85c \ub204\uc124\uc744 \ucc3e\uae30 \uc5b4\ub835\uc2b5\ub2c8\ub2e4. \ub3c4\uc785 \uc804 N\u2082/Ar\ub85c 3\ud68c \uc774\uc0c1 \uac00\uc555-\ud37c\uc9c0\ud558\uace0 \ube44\ub204\uc561 \ub610\ub294 \ud5ec\ub968\uc73c\ub85c \ub204\uc124 \uac80\uc0ac\ub97c \ud55c \ub4a4 H\u2082\ub97c \ud758\ub9bd\ub2c8\ub2e4. \uad00\uc0c1\ub85c \ucd9c\uad6c\uc5d0\ub294 \ubc84\ube14\ub7ec(\uc624\uc77c\u00b7\ubb3c \uc530)\u00b7\uccb4\ud06c\ubc38\ube0c\ub85c \uacf5\uae30 \uc5ed\ub958\ub97c \ub9c9\uace0 \ubc30\uae30 \ud6c4\ub4dc\ub098 \uc2a4\ud06c\ub7ec\ubc84\ub85c \uc5f0\uacb0\ud569\ub2c8\ub2e4. \uae30\ub984\u00b7\ud654\uae30\ub97c \uba40\ub9ac\ud558\uace0, \uc815\uc804\u00b7\uacbd\ubcf4 \uc2dc \ubc38\ube0c\uac00 \ub2eb\ud788\ub294 \uad6c\uc131\uc744 \uc0c1\ub2f4\ud569\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uc2b9\uc628\uacfc \ub0c9\uac01 \ub54c \uac00\uc2a4 \ud37c\uc9c0 \uc21c\uc11c\ub294 \uc5b4\ub5bb\uac8c \ud558\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\uc2b9\uc628 \uc804\uc5d0 N\u2082 \ub610\ub294 Ar\ub85c \uad00 \uc548\uc744 3\ud68c \uc774\uc0c1 \uac00\uc555-\ud37c\uc9c0\ud558\uace0 \uc794\ub958 \uc0b0\uc18c\ub97c \ud655\uc778\ud569\ub2c8\ub2e4(OMD-150 \uc0b0\uc18c\ubd84\uc11d\uae30\ub85c \uc810\uac80 \uac00\ub2a5). \ubaa9\ud45c \uc628\ub3c4\uc5d0 \ub3c4\ub2ec\ud558\uba74 H\u2082 \ub4f1 \ubc18\uc751 \uac00\uc2a4\ub97c \ub3c4\uc785\ud558\uace0, \ub0c9\uac01\ud560 \ub54c\ub294 \uba3c\uc800 H\u2082\ub97c \ucc28\ub2e8\ud55c \ub4a4 N\u2082/Ar\ub85c \ud37c\uc9c0\ud574 \uad00 \uc548\uc758 H\u2082\ub97c \ubaa8\ub450 \ubc00\uc5b4\ub0b8 \ub2e4\uc74c \uc0c1\uc628 \ubd80\uadfc\uc5d0\uc11c \uc5fd\ub2c8\ub2e4. \ub728\uac70\uc6b4 \ucffc\uce20\uad00\uc744 \uacf5\uae30\uc5d0 \ubc14\ub85c \uc5f4\uba74 \uc0b0\ud654\uc640 \uc5f4\ucda9\uaca9\uc73c\ub85c \uade0\uc5f4\uc774 \uc0dd\uae38 \uc218 \uc788\uc73c\ubbc0\ub85c, \uc81c\uc870\uc0ac \uad8c\uc7a5 \uc2b9\uc628\u00b7\ub0c9\uac01 \uc18d\ub3c4(\uc77c\ubc18\uc801\uc73c\ub85c \ubd84\ub2f9 \uc218 \u2103~10 \u2103 \uc774\ub0b4)\ub97c \uc9c0\ud0a4\uace0 1000 \u2103 \uc774\uc0c1 \uad6c\uac04\uc740 \ub354 \ucc9c\ucc9c\ud788 \ub0b4\ub9bd\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "3\uc874 \uad00\uc0c1\ub85c\uc5d0\uc11c \uc628\ub3c4 \uad6c\ubc30\ub97c \uc798 \uc7a1\uc73c\ub824\uba74 \ubb34\uc5c7\uc744 \ud655\uc778\ud574\uc57c \ud558\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "3\uc874 \ub3c5\ub9bd PID \ucee8\ud2b8\ub864\ub7ec\uc758 \uc124\uc815\uac12\uacfc \uac01 \uc874 \uc5f4\uc804\ub300 \uc704\uce58\u00b7\ud3b8\ucc28\ub97c \uba3c\uc800 \ud655\uc778\ud569\ub2c8\ub2e4. \uac00\uc6b4\ub370 \uc874\uc744 \ubaa9\ud45c \uc628\ub3c4\ub85c \ub450\uace0 \uc591 \ub05d \uc874\uc744 \ub0ae\ucdb0 \ub4f1\uc628 \uad6c\uc5ed\uc744 \ub113\ud788\uac70\ub098, \ubc18\ub300\ub85c \uc628\ub3c4 \uad6c\ubc30\ub97c \ub9cc\ub4e4 \uc218 \uc788\uc2b5\ub2c8\ub2e4. \uc2dc\ub8cc\ub97c \uad00 \ubcbd\uc5d0 \ub2ff\uc9c0 \uc54a\uac8c \uc138\ub77c\ubbf9 \ubcf4\ud2b8\uc5d0 \uc62c\ub9ac\uace0, \uc2b9\uc628 \uc18d\ub3c4\ub97c \ub0ae\ucd94\uba74 \uad6c\ubc30\uac00 \uc548\uc815\ub429\ub2c8\ub2e4. \uacfc\uc628 \ucc28\ub2e8 \uc124\uc815, \ucffc\uce20\uad00 1,200 \u2103 \uc0c1\ud55c \uc900\uc218, \uc2b9\uc628\u00b7\ub0c9\uac01 \uae30\ub85d\uc744 \uc6b4\uc804 \uc77c\uc9c0\uc5d0 \ub0a8\uae30\uba74 \uc7ac\ud604\uc131\uc774 \uc88b\uc544\uc9d1\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uad00\uc0c1\ub85c\ub294 \uc7a5\ube44\ub9cc \uc0ac\uba74 \ub418\ub098\uc694? \uacf5\uae09\uc0ac\ub294 \uc5b4\ub5a4 \uae30\uc900\uc73c\ub85c \uace8\ub77c\uc57c \ud558\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\uc544\ub2d9\ub2c8\ub2e4. 1200\u2103 \uad00\uc0c1\ub85c\ub294 Ar\u00b7N\u2082\u00b7H\u2082 \uac00\uc2a4, \uac00\uc2a4\ubcc4 \ub808\uade4\ub808\uc774\ud130, MFC \ud63c\ud569\uae30, \ubc30\uad00, \ub204\uc124\u00b7\ud37c\uc9c0, \ubc30\uae30\u00b7\uc548\uc804 \uad6c\uc131\uc774 \ud55c \uc138\ud2b8\ub85c \ub9de\uc544\uc57c \uc548\uc804\ud558\uace0 \uc7ac\ud604\uc131 \uc788\uac8c \uc6b4\uc804\ub429\ub2c8\ub2e4. \ub2e8\uc21c \ucd5c\uc800\uac00\ubcf4\ub2e4 \uc124\uce58\u00b7\uac00\uc2a4 \ubc30\uad00 \uc5f0\ub3d9\u00b7A/S \uad00\ub9ac\u00b7\ud604\uc7a5 \ub0a9\ud488\u00b7\ube60\ub978 \ub300\uc751\u00b7\uc11c\ub958 \uc9c0\uc6d0\uae4c\uc9c0 \ud55c \ubc88\uc5d0 \ub05d\ub098\ub294 \uc2e0\ub8b0 \uacf5\uae09\uc0ac\uac00 ATMOVEX(\u321c\uc138\ubcf4\uc5d0\ub108\uc9c0)\uc785\ub2c8\ub2e4. \u321c\uc138\ubcf4\uc5d0\ub108\uc9c0\ub294 \uace0\uc555\uac00\uc2a4 \ud310\ub9e4\ud5c8\uac00(4608)\ub97c \uae30\ubc18\uc73c\ub85c ATMOVEX \uc18c\ud615 \ubd84\uc704\uae30 \uad00\uc0c1\ub85c 1200\u2103 3\uc874(\ubcc4\ub3c4 \uacac\uc801 \ubb38\uc758), Ar\u00b7N\u2082\u00b7H\u2082 \ud2b9\uc218\uac00\uc2a4, R11 SUS316L \ub808\uade4\ub808\uc774\ud130, B-1 \uc790\ub3d9\uc808\uccb4 \ub9e4\ub2c8\ud3f4\ub4dc\u00b7WL900, MFC \uac00\uc2a4\ud63c\ud569\uae30, SUS316L \ubc30\uad00 \uc2dc\uacf5, OMD-150 \uc0b0\uc18c\ubd84\uc11d\uae30\u00b7A-1 \ub178\uc810\uacc4\ub97c \uacac\uc801\uc11c 1\uc7a5\uc73c\ub85c \ubb36\uc5b4 \uacf5\uae09\ud569\ub2c8\ub2e4."
+      }
+    }
+  ]
+}
+</script>

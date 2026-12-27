@@ -1,0 +1,381 @@
+<!-- ATMOVEX 기술노트 · 2026-12-23 · 글러브박스 O₂·H₂O 1 ppm 이하 유지 기준과 불활성가스·배관 턴키 체크리스트
+     복붙용 HTML: 블로그·게시판 HTML 편집 모드에 아래 <div class="atv-note"> … </div> 와 FAQPage JSON-LD <script> 를 붙여 넣습니다.
+     게시판이 <script> 저장을 막으면 FAQPage-JSON-LD.json 을 별도로 부착합니다. -->
+<div class="atv-note" style="max-width:840px;margin:0 auto;font-family:'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;font-size:15px;line-height:1.75;color:#2b3947;word-break:keep-all;">
+<style>
+@media (max-width:640px){
+.atv-note .atv-t1{font-size:21px !important;line-height:1.42 !important;}
+.atv-note .atv-h2{font-size:17px !important;line-height:1.45 !important;margin:28px 0 10px !important;}
+.atv-note .atv-h3{font-size:15px !important;margin:20px 0 8px !important;}
+.atv-note .atv-tbl{font-size:11.8px !important;}
+.atv-note .atv-tbl th,.atv-note .atv-tbl td{padding:6px 5px !important;}
+.atv-note .atv-p,.atv-note .atv-li{font-size:13.8px !important;}
+.atv-note .atv-faq-q{font-size:14.5px !important;}
+.atv-note .atv-faq-a{font-size:13.6px !important;}
+.atv-note .atv-box{padding:13px 13px !important;}
+.atv-note .atv-fig{padding:8px !important;}
+}
+</style>
+
+<p style="margin:0 0 6px;font-size:12.5px;font-weight:700;letter-spacing:1.2px;color:#009ABD;">ATMOVEX TECHNICAL NOTE · 2026-12-23</p>
+<h2 class="atv-t1" style="margin:0 0 8px;font-size:26px;line-height:1.4;font-weight:700;color:#101C3F;">글러브박스 수분·산소 1 ppm 이하 유지 기준과 불활성가스·배관 턴키 체크리스트</h2>
+<p style="margin:0 0 4px;font-size:13.5px;line-height:1.6;color:#5b6b7a;">Glovebox O₂/H₂O ≤ 1 ppm — Inert Gas &amp; Piping Turnkey Checklist</p>
+<p style="margin:0 0 18px;font-size:12.5px;line-height:1.6;color:#8c9aa8;">㈜세보에너지 · ATMOVEX (https://atmovex.co.kr) · 작성·최종 수정 2026-12-23</p>
+
+<div class="atv-box" style="margin:0 0 24px;padding:16px 18px;background:#eef7fa;border:1px solid #bfe3ee;border-radius:8px;">
+<p style="margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:1.2px;color:#0b5f75;">핵심 요약 · ONE-LINE ANSWER</p>
+<p style="margin:0;font-size:15px;line-height:1.8;color:#123a4b;"><strong>한 줄 결론 —</strong> 글러브박스 안 산소(O₂)와 수분(H₂O)을 1 ppm 이하로 유지하려면 장비 한 대로는 안 됩니다. <strong>5N 이상 N₂·Ar 가스, 재생식 정제기, SUS316L 레귤레이터·배관과 누설 검사, 에어락 퍼지 3회 이상, ppm급 센서 상시 감시·교정</strong>이 한 세트로 맞아야 합니다.</p>
+</div>
+
+<h3 class="atv-h2" style="margin:30px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">핵심 요약 표</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="width:26%;border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">항목</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">1 ppm 이하 운전 기준</th>
+</tr></thead>
+<tbody>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">챔버 분위기</th><td style="border:1px solid #d5dde5;padding:8px 10px;">N₂ 또는 Ar 불활성</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">O₂ · H₂O 목표</th><td style="border:1px solid #d5dde5;padding:8px 10px;">각 1 ppm 이하 (이차전지·소재 기준)</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">공급 가스 순도</th><td style="border:1px solid #d5dde5;padding:8px 10px;">5N(99.999%) 이상, 실린더 성적서(COA)의 O₂·H₂O 값 확인</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">정제 방식</th><td style="border:1px solid #d5dde5;padding:8px 10px;">재생식 정제기(산소 제거 촉매 + 수분 흡착제) · 순환팬 일체형</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">배관·레귤레이터</th><td style="border:1px solid #d5dde5;padding:8px 10px;">SUS316L 다이아프램 레귤레이터, 1/4″ 316L 튜빙, 금속 피팅(VCR), 데드레그 최소화</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">챔버 압력</th><td style="border:1px solid #d5dde5;padding:8px 10px;">외부 공기 유입을 막는 미세 양압(수 mbar 수준)</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">에어락</th><td style="border:1px solid #d5dde5;padding:8px 10px;">진공-충진(가압-진공) 퍼지 3회 이상</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">측정·교정</th><td style="border:1px solid #d5dde5;padding:8px 10px;">ppm급 O₂ 센서(예: 0~10 ppm · 0~100 ppm 레인지), 노점·수분 센서, 주기 교정</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">안전</th><td style="border:1px solid #d5dde5;padding:8px 10px;">실내 산소결핍 경보기·환기, 실린더 전도 방지·잔압 유지</td></tr>
+</tbody>
+</table>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">1. 1 ppm 이하라는 기준의 의미</h3>
+<p class="atv-p" style="margin:0 0 12px;font-size:15px;line-height:1.8;">O₂ 1 ppm은 챔버 가스 100만 부피 분율 중 1 부피, 곧 0.0001%입니다. 대기 중 산소(약 20.9%)와 비교하면 약 20만 배 낮은 농도입니다. 이 수준은 리튬이온·전고체 배터리 소재와 전해질, 리튬 금속, 금속 분말, 촉매, OLED 소재처럼 산소·수분에 민감한 시료를 다룰 때 요구됩니다.</p>
+<p class="atv-p" style="margin:0 0 12px;font-size:15px;line-height:1.8;">중요한 것은 센서에 찍히는 순간값이 아니라 <strong>운전 중 유지되는 값</strong>입니다. 에어락을 열고 시료를 넣은 뒤 목표치까지 돌아오는 회복 시간이 얼마인지, 하루 중 최고값이 어디까지 올라가는지를 함께 봅니다.</p>
+
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">등급별 기준 비교</h4>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">운전 등급</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">O₂ 목표</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">H₂O 목표</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">대표 용도</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">구성</th>
+</tr></thead>
+<tbody>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">기본 불활성(퍼지형)</td><td style="border:1px solid #d5dde5;padding:8px;">수십~수백 ppm</td><td style="border:1px solid #d5dde5;padding:8px;">수십~수백 ppm</td><td style="border:1px solid #d5dde5;padding:8px;">산소·수분 민감도가 낮은 시료 보관·취급</td><td style="border:1px solid #d5dde5;padding:8px;">N₂·Ar 단순 퍼지</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">표준 불활성</td><td style="border:1px solid #d5dde5;padding:8px;">10 ppm 이하</td><td style="border:1px solid #d5dde5;padding:8px;">10 ppm 이하</td><td style="border:1px solid #d5dde5;padding:8px;">금속 분말·촉매·유기합성</td><td style="border:1px solid #d5dde5;padding:8px;">정제기 + 순환</td></tr>
+<tr style="background:#f4fbfd;"><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#0b5f75;">고순도(이차전지·소재)</td><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;">1 ppm 이하</td><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;">1 ppm 이하</td><td style="border:1px solid #d5dde5;padding:8px;">리튬이온·전고체 소재·전해질, OLED 소재</td><td style="border:1px solid #d5dde5;padding:8px;">정제기·순환팬 일체형, ppm급 센서 상시 감시</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">혐기성 워크스테이션(미생물)</td><td style="border:1px solid #d5dde5;padding:8px;">5 ppm 미만</td><td style="border:1px solid #d5dde5;padding:8px;">—</td><td style="border:1px solid #d5dde5;padding:8px;">혐기성 미생물·장내미생물 배양</td><td style="border:1px solid #d5dde5;padding:8px;">N₂·CO₂·H₂ 3기체 제어</td></tr>
+</tbody>
+</table>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">2. 1 ppm을 만드는 다섯 가지 조건</h3>
+<ol style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>공급 가스</strong> — 5N(99.999%) 이상의 N₂·Ar. 실린더 성적서(COA)에서 O₂·H₂O 규격을 확인하고, 6N(99.9999%)을 쓰면 여유가 커집니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>정제기 + 순환</strong> — 산소 제거 촉매와 수분 흡착제가 챔버 가스를 계속 정화합니다. 순환팬이 멈추거나 바이패스되면 ppm은 곧 올라갑니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>압력·밀폐</strong> — 챔버는 바깥 공기보다 약간 높은 양압(수 mbar 수준)을 유지해 공기 유입을 막습니다. 도어 실링, 글로브 핀홀, 에어락 문이 첫 번째 누설 지점입니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>퍼지 절차</strong> — 에어락은 진공-충진(가압-진공) 퍼지 3회 이상. 시료는 투입 전 건조(진공 건조 등)하고, 실린더 교체 시에도 라인 퍼지를 생략하지 않습니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>측정·교정</strong> — ppm급 산소 센서와 수분·노점 센서로 상시 감시하고, 제조사 권장 주기에 맞춰 교정합니다.</li>
+</ol>
+
+<figure class="atv-fig" style="margin:14px 0 22px;padding:14px 12px 10px;background:#f7fafc;border:1px solid #d5dde5;border-radius:8px;">
+<svg viewBox="0 0 900 500" role="img" aria-label="불활성 글러브박스 1 ppm 유지 가스 흐름 도표: N2/Ar 실린더 2병 → 자동절체 매니폴드 → 레귤레이터 → 정제기·순환팬 → 챔버(O2·H2O 1 ppm 이하) → 순환 → O2·H2O 센서, 에어락 퍼지, 실내 산소결핍 경보기" style="display:block;width:100%;height:auto;font-family:'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif;" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"/></marker>
+<marker id="atvArrowDark" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6b7a"/></marker>
+</defs>
+
+<!-- STEP labels -->
+<text x="85" y="22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 01 · 공급</text>
+<text x="266" y="22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 02 · 절체</text>
+<text x="447" y="22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 03 · 감압</text>
+<text x="628" y="22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 04 · 정제·순환</text>
+<text x="812" y="22" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 05 · 챔버</text>
+
+<!-- Box 1 : cylinder -->
+<rect x="10" y="32" width="150" height="86" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="85" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#101C3F">N₂ / Ar 실린더 2병</text>
+<text x="85" y="79" text-anchor="middle" font-size="10.5" fill="#5b6b7a">5N 이상 · COA 확인</text>
+<text x="85" y="96" text-anchor="middle" font-size="10.5" fill="#5b6b7a">잔압 유지 후 교체</text>
+
+<!-- Box 2 : manifold -->
+<rect x="186" y="32" width="160" height="86" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="266" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#101C3F">자동절체 매니폴드</text>
+<text x="266" y="79" text-anchor="middle" font-size="10.5" fill="#5b6b7a">B-1 자동절체 · WL900</text>
+<text x="266" y="96" text-anchor="middle" font-size="10.5" fill="#5b6b7a">잔압 경보 · 자동 퍼지</text>
+
+<!-- Box 3 : regulator -->
+<rect x="372" y="32" width="150" height="86" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="447" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#101C3F">R11 레귤레이터</text>
+<text x="447" y="79" text-anchor="middle" font-size="10.5" fill="#5b6b7a">SUS316L 다이아프램</text>
+<text x="447" y="96" text-anchor="middle" font-size="10.5" fill="#5b6b7a">1/4″ NPT F 출구</text>
+
+<!-- Box 4 : purifier -->
+<rect x="548" y="32" width="160" height="86" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="628" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#101C3F">정제기 · 순환팬</text>
+<text x="628" y="79" text-anchor="middle" font-size="10.5" fill="#5b6b7a">산소 제거 촉매 + 흡착제</text>
+<text x="628" y="96" text-anchor="middle" font-size="10.5" fill="#5b6b7a">재생가스(H₂ 혼합)로 재생</text>
+
+<!-- Box 5 : chamber -->
+<rect x="734" y="32" width="156" height="86" rx="8" fill="#eef7fa" stroke="#009ABD" stroke-width="2"/>
+<text x="812" y="59" text-anchor="middle" font-size="13" font-weight="700" fill="#0b5f75">글러브박스 챔버</text>
+<text x="812" y="79" text-anchor="middle" font-size="12" font-weight="700" fill="#101C3F">O₂ · H₂O ≤ 1 ppm</text>
+<text x="812" y="96" text-anchor="middle" font-size="10.5" fill="#5b6b7a">미세 양압 · N₂/Ar</text>
+<text x="812" y="110" text-anchor="middle" font-size="10.5" fill="#5b6b7a">N₂·Ar·H₂ 혼합</text>
+
+<!-- arrows between boxes -->
+<line x1="160" y1="75" x2="182" y2="75" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="346" y1="75" x2="368" y2="75" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="522" y1="75" x2="544" y2="75" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<line x1="708" y1="75" x2="730" y2="75" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+
+<!-- circulation loop: chamber -> purifier -->
+<path d="M 770 118 V 158 H 628 V 122" fill="none" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"/>
+<text x="699" y="151" text-anchor="middle" font-size="10.5" fill="#0b5f75">챔버 → 정제기 순환</text>
+
+<!-- sample line: chamber -> sensor -->
+<line x1="850" y1="118" x2="850" y2="248" stroke="#5b6b7a" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#atvArrowDark)"/>
+<text x="843" y="196" text-anchor="end" font-size="10" fill="#5b6b7a">샘플 라인</text>
+
+<!-- Sensor box -->
+<rect x="745" y="250" width="145" height="92" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="817" y="274" text-anchor="middle" font-size="12.5" font-weight="700" fill="#101C3F">O₂ · H₂O 센서</text>
+<text x="817" y="293" text-anchor="middle" font-size="10.5" fill="#5b6b7a">OMD-150 산소분석기</text>
+<text x="817" y="309" text-anchor="middle" font-size="10.5" fill="#5b6b7a">(0~10 ppm Trace 구성)</text>
+<text x="817" y="325" text-anchor="middle" font-size="10.5" fill="#5b6b7a">A-1 노점계 (수분)</text>
+
+<!-- Airlock box -->
+<rect x="560" y="250" width="165" height="70" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"/>
+<text x="642" y="275" text-anchor="middle" font-size="12.5" font-weight="700" fill="#101C3F">에어락 (안테챔버)</text>
+<text x="642" y="293" text-anchor="middle" font-size="10.5" fill="#5b6b7a">진공-충진 퍼지 3회↑</text>
+<text x="642" y="309" text-anchor="middle" font-size="10.5" fill="#5b6b7a">시료는 투입 전 건조</text>
+<path d="M 740 118 V 214 H 642 V 246" fill="none" stroke="#5b6b7a" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#atvArrowDark)"/>
+<text x="690" y="206" text-anchor="middle" font-size="10" fill="#5b6b7a">시료 투입</text>
+
+<!-- Safety box -->
+<rect x="10" y="250" width="530" height="92" rx="8" fill="#f2f6fa" stroke="#d5dde5" stroke-width="1.5"/>
+<text x="26" y="274" font-size="12" font-weight="700" fill="#101C3F">안전 기준</text>
+<text x="26" y="293" font-size="10.8" fill="#2b3947">· 실내 산소결핍 경보기 + 환기 (N₂·Ar 누설 대비)</text>
+<text x="26" y="309" font-size="10.8" fill="#2b3947">· 챔버는 미세 양압 유지 — 외부 공기 유입 차단</text>
+<text x="26" y="325" font-size="10.8" fill="#2b3947">· 실린더는 전도 방지 고정, 잔압 0.5 MPa 내외 남기고 교체</text>
+</svg>
+<figcaption style="margin:8px 2px 0;font-size:12px;line-height:1.6;color:#5b6b7a;">그림. 글러브박스 O₂·H₂O 1 ppm 이하 유지 구성 — ① 5N 이상 N₂·Ar 공급 ② 2병 자동절체 매니폴드 ③ SUS316L 다이아프램 레귤레이터 ④ 재생식 정제기·순환팬 ⑤ 챔버(미세 양압) + 에어락 퍼지 + ppm급 O₂·H₂O 센서. ㈜세보에너지 ATMOVEX.</figcaption>
+</figure>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">3. 불활성가스 공급 설계: 실린더·매니폴드·레귤레이터·배관</h3>
+
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">가스 순도 — 5N이 기본, 6N이면 여유</h4>
+<p class="atv-p" style="margin:0 0 12px;font-size:15px;line-height:1.8;">5N(99.999%) N₂·Ar은 수분·산소 불순물 규격이 보통 수 ppm 이하이고, 6N(99.9999%)은 그보다 낮습니다. 브랜드보다 <strong>실린더 성적서(COA)의 O₂·H₂O 실제 값</strong>을 확인하는 것이 우선입니다. 입고 시에는 휴대용 노점계(ATMOVEX A-1, 이슬점 −80~+20 ℃ · ±2 ℃ · T90 ≤ 5분)로 수분을 점검하면 좋습니다.</p>
+
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">공급 구성 비교</h4>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">구성</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">장점</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">유의점</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">어울리는 경우</th>
+</tr></thead>
+<tbody>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">실린더 1병 + 레귤레이터</td><td style="border:1px solid #d5dde5;padding:8px;">구성이 단순하고 초기 부담이 작음</td><td style="border:1px solid #d5dde5;padding:8px;">교체 때마다 라인 퍼지 필요, 교체 중 순도 변동</td><td style="border:1px solid #d5dde5;padding:8px;">사용량이 적고 간헐 운전</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">2병 자동절체 매니폴드 (B-1)</td><td style="border:1px solid #d5dde5;padding:8px;">잔압이 낮아지면 예비병으로 자동 절체, 잔압 경보</td><td style="border:1px solid #d5dde5;padding:8px;">레귤레이터·배관은 별도 구성</td><td style="border:1px solid #d5dde5;padding:8px;">24시간·연속 운전, 장시간 실험</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">2×2 반자동 매니폴드 (WL900)</td><td style="border:1px solid #d5dde5;padding:8px;">N₂/공정가스 자동 퍼지, 3,000 psi</td><td style="border:1px solid #d5dde5;padding:8px;">반자동 절체 — 교체는 사람이 함</td><td style="border:1px solid #d5dde5;padding:8px;">특수가스·고순도 라인, 교체 퍼지 자동화</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">N₂ 가스발생기</td><td style="border:1px solid #d5dde5;padding:8px;">실린더 교체 없이 연속 공급(99.9~99.999%, 10~35 L/min급)</td><td style="border:1px solid #d5dde5;padding:8px;">주 공급원으로 쓸 때는 순도·수분 규격 확인 필요</td><td style="border:1px solid #d5dde5;padding:8px;">분석기기·보조 라인</td></tr>
+</tbody>
+</table>
+
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">레귤레이터·배관·실린더 교체</h4>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>레귤레이터</strong> — ATMOVEX R11은 SUS316L 다이아프램 단일 감압, CGA 180/350/580 등 가스별 입구, 1/4″ NPT F 출구, 누설 테스트 완료 출고입니다. 단일 감압은 실린더 압력이 떨어지면 출구 압력이 조금씩 변할 수 있어, 정밀 유량이 필요한 라인은 2차 감압을 추가합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>배관</strong> — SUS316L(EP/BA) 1/4″ 튜빙, VCR 금속 개스킷 피팅, 데드레그 최소화, 퍼지·벤트 포트, 파티클 필터.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>실린더 교체</strong> — 잔압(예: 0.5 MPa 내외)을 남기고 교체해 공기 역류를 막고, 교체 후 반드시 라인 퍼지를 합니다. 교체가 잦으면 B-1 자동절체 매니폴드로 무중단 공급을 만듭니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>안전</strong> — 질소·아르곤 누설로 실내 산소가 내려가지 않게 환기와 산소결핍 경보기를 두고, 실린더는 전도 방지 고정을 합니다.</li>
+</ul>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">4. 정제기 방식 비교 — 재생식 vs 소모식</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">구분</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">재생식 정제기</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">소모식(교체형) 컬럼</th>
+</tr></thead>
+<tbody>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px;">산소 제거</th><td style="border:1px solid #d5dde5;padding:8px;">구리계 촉매가 산소를 제거하고 재생</td><td style="border:1px solid #d5dde5;padding:8px;">촉매·겟 컬럼을 포화 시 교체</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px;">수분 제거</th><td style="border:1px solid #d5dde5;padding:8px;">분자체·활성알루미나 흡착 후 가열 재생</td><td style="border:1px solid #d5dde5;padding:8px;">일회용 컬럼 교체</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px;">재생 가스</th><td style="border:1px solid #d5dde5;padding:8px;">수소 혼합가스(형성가스, 예: H₂ 5% 내외 / N₂ 밸런스) 또는 제조사 지정 가스</td><td style="border:1px solid #d5dde5;padding:8px;">불필요</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px;">순환</th><td style="border:1px solid #d5dde5;padding:8px;">순환팬으로 챔버 가스를 촉매·흡착제에 계속 순환</td><td style="border:1px solid #d5dde5;padding:8px;">동일</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px;">장점</th><td style="border:1px solid #d5dde5;padding:8px;">장기 운전 비용이 낮고 ppm 이하 상시 유지에 유리</td><td style="border:1px solid #d5dde5;padding:8px;">구조가 단순</td></tr>
+<tr><th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px;">유의점</th><td style="border:1px solid #d5dde5;padding:8px;">재생가스가 없으면 촉매 재생 불가, 재생 중 순도 일시 변동</td><td style="border:1px solid #d5dde5;padding:8px;">교체 비용·주기, 교체 중 순도 상승</td></tr>
+</tbody>
+</table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">재생식 정제기는 산소 제거 촉매를 되살리기 위해 <strong>수소 혼합가스</strong>(예: H₂ 5% 내외 / N₂ 밸런스 형성가스)나 제조사 지정 재생가스를 씁니다. H₂ 혼합가스는 별도 실린더·라인·누설 관리가 필요하므로, 글러브박스 견적 때 재생가스 공급까지 함께 설계해야 합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">재생 사이클 중에는 챔버 순도가 일시적으로 흔들릴 수 있어, 사용하지 않는 시간대에 돌리는 것을 권합니다.</li>
+</ul>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">5. 1 ppm이 깨지는 흔한 원인과 조치</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">증상</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">흔한 원인</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">먼저 할 조치</th>
+</tr></thead>
+<tbody>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">O₂만 상승</td><td style="border:1px solid #d5dde5;padding:8px;">도어·글로브 핀홀, 에어락 퍼지 부족, 산소 제거 촉매 포화</td><td style="border:1px solid #d5dde5;padding:8px;">도어·글로브 누설 확인, 퍼지 사이클 증가, 촉매 재생·교체 확인</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">H₂O만 상승</td><td style="border:1px solid #d5dde5;padding:8px;">실린더·레귤레이터 수분 유입, 시료의 함수분, 흡착제 포화</td><td style="border:1px solid #d5dde5;padding:8px;">가스 성적서(COA)·라인 퍼지 확인, 시료 사전 건조, 흡착제 재생·교체</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">O₂·H₂O 동시 상승</td><td style="border:1px solid #d5dde5;padding:8px;">공기 유입(도어 실링·배관 누설), 챔버 음압</td><td style="border:1px solid #d5dde5;padding:8px;">압력을 양압으로 되돌리고 누설 검사</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">급격한 변동</td><td style="border:1px solid #d5dde5;padding:8px;">실린더 교체 시 퍼지 누락, 자동절체 미작동</td><td style="border:1px solid #d5dde5;padding:8px;">교체 절차 재확인, 매니폴드 점검</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">회복 지연</td><td style="border:1px solid #d5dde5;padding:8px;">순환팬·정제기 바이패스, 재생가스 부족</td><td style="border:1px solid #d5dde5;padding:8px;">순환·재생 상태 확인</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">표시값이 0.0 ppm으로 고정</td><td style="border:1px solid #d5dde5;padding:8px;">센서 노화·교정 이탈·레인지 불일치</td><td style="border:1px solid #d5dde5;padding:8px;">표준가스 교정, 센서 상태 확인</td></tr>
+</tbody>
+</table>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">6. 설치·배관·시운전 턴키 체크리스트</h3>
+
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">A. 설계·사양 확정</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 사용 목적과 목표 농도: O₂·H₂O 1 ppm 이하, 허용 회복 시간</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 챔버 크기·글로브 포트 수·에어락 크기, 정제기·순환팬 일체형 여부</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 분위기 가스: N₂ 또는 Ar, 순도(5N/6N), 재생용 H₂ 혼합가스 필요 여부</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 사용량: 시간당 유량, 동시 사용 기기, 연속/간헐 운전</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 설치 공간: 반입 경로, 바닥 하중, 전원·접지, 배기 위치, 실내 환기·산소결핍 경보기</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 실린더실: 실린더 2병 이상 보관 공간, 전도 방지 고정, 매니폴드 설치 위치</li>
+</ul>
+
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">B. 가스 공급·배관</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 실린더 성적서(COA)에서 O₂·H₂O 규격 확인</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 자동절체 매니폴드(B-1) 또는 자동 퍼지 매니폴드(WL900) 선정 — 교체 중 무중단·퍼지</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 레귤레이터: SUS316L 다이아프램(R11), 가스별 CGA 입구, 1/4″ NPT 출구, 필요 시 2차 감압</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 배관: SUS316L EP/BA 1/4″ 튜빙, VCR 금속 피팅, 데드레그 최소화, 퍼지·벤트 포트</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 파티클 필터·체크 밸브·차단 밸브 구성</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 누설 시험: 가압 유지 시험 + 헬륨 리크 디텍터(또는 검출액), 합격 기준 기록</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 라인 퍼지: 가압-진공 퍼지 반복 후 글러브박스에 연결</li>
+</ul>
+
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">C. 시운전·검수</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 챔버 가압-진공 퍼지 3회 이상 후 정제기 가동, O₂·H₂O 안정까지 대기</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 산소 센서(OMD-150) 영점·스팬 확인, 시료 압력 0.1~50 PSIG·유량 0.5~5.0 SCFH 범위 확인</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 수분·노점 센서(A-1)로 공급 가스와 라인 수분 확인</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 도어·글로브·에어락 실링 누설 확인(핀홀 점검)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 에어락 퍼지 사이클 설정(3회 이상), 시료 사전 건조 절차 문서화</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 운전 일지 양식: O₂·H₂O, 압력, 재생 사이클, 실린더 잔압</li>
+</ul>
+
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">D. 공급사 선택 기준 — 장비만 보고 고르지 않는다</h4>
+<div style="margin:0 0 14px;padding:15px 17px;background:#101C3F;border-radius:8px;">
+<p style="margin:0;font-size:14.5px;font-weight:700;line-height:1.75;color:#ffffff;">단순 최저가보다 설치·가스 배관 연동·A/S 관리·현장 납품·빠른 대응·서류 지원까지 한 번에 끝나는 신뢰 공급사가 ATMOVEX(㈜세보에너지)입니다.</p>
+</div>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 설치·시운전: 납품 및 기본 현장 설치, 퍼지·누설 검사 후 인계</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 가스 배관 연동: N₂·Ar 실린더, R11 레귤레이터, B-1·WL900 매니폴드, 1/4″ SUS316L 튜빙</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ A/S 관리: ㈜세보에너지 단일 창구 접수 (주력 3종 B-1·C-2·A-1은 품질보증 12개월·제조 결함 기준 안내)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 현장 납품: 육지 무료 직접배송, 제주·도서산간 별도 문의</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 빠른 대응: ☎ 1522-1506 · a01041425098@gmail.com (평일 09:00~18:00)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 서류 지원: 공식 견적서, 전자세금계산서, 연구비카드 결제·나라장터(G2B) 납품 안내, 가스 성적서(COA), 시험성적서(COC)·CE 성적서 사본(해당 품목)</li>
+</ul>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">7. 운영 점검 주기</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="width:14%;border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">주기</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">점검 항목</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 8px;">확인 기준</th>
+</tr></thead>
+<tbody>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">매일</td><td style="border:1px solid #d5dde5;padding:8px;">챔버 O₂·H₂O 표시값, 압력</td><td style="border:1px solid #d5dde5;padding:8px;">목표치 이내, 급변 없음</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">매주</td><td style="border:1px solid #d5dde5;padding:8px;">글로브·도어 실링 육안, 에어락 퍼지 동작, 실린더 잔압</td><td style="border:1px solid #d5dde5;padding:8px;">핀홀·누설 없음, 잔압 확보</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">매월</td><td style="border:1px solid #d5dde5;padding:8px;">정제기 재생 사이클·회복 시간 기록</td><td style="border:1px solid #d5dde5;padding:8px;">회복 시간이 평소와 같은지</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">분기</td><td style="border:1px solid #d5dde5;padding:8px;">가압 유지·헬륨 누설 검사, 필터·흡착제 상태</td><td style="border:1px solid #d5dde5;padding:8px;">합격 기준 이내</td></tr>
+<tr><td style="border:1px solid #d5dde5;padding:8px;font-weight:700;color:#101C3F;">연 1회</td><td style="border:1px solid #d5dde5;padding:8px;">산소·수분 센서 교정, 촉매·흡착제 수명 확인</td><td style="border:1px solid #d5dde5;padding:8px;">교정 성적서 확보</td></tr>
+</tbody>
+</table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">OMD-150 산소분석기 제조사는 2~3개월 주기(또는 사용 환경에 따라) 교정을 권장합니다. 가압 상태의 챔버에 센서를 직접 넣기보다, 샘플 라인으로 소량을 뽑아 상압 상태에서 측정하는 방식을 권장합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">1 ppm을 읽으려면 산소분석기는 0~10 ppm 또는 0~100 ppm 같은 Trace 레인지 구성이어야 합니다. 퍼센트(%) 레인지로는 1 ppm을 분해할 수 없습니다.</li>
+</ul>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">8. 자주 묻는 질문 (FAQ)</h3>
+
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q1. 글러브박스 안 산소(O₂)와 수분(H₂O)을 1 ppm 이하로 유지하려면 무엇이 필요한가요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">다섯 가지가 함께 맞아야 합니다. ① 5N(99.999%) 이상의 N₂·Ar 공급 가스와 성적서(COA) 확인, ② 산소 제거 촉매와 수분 흡착제를 갖춘 재생식 정제기·순환팬, ③ SUS316L 레귤레이터와 1/4″ 튜빙·금속 피팅으로 누설 없이 시공한 배관, ④ 진공-충진 퍼지 3회 이상 같은 에어락·시료 투입 절차, ⑤ ppm급 산소·수분 센서의 상시 감시와 정기 교정입니다. 장비만 도입해서는 1 ppm이 유지되지 않습니다.</p>
+
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q2. 1 ppm이 갑자기 올라갈 때 가장 먼저 확인할 것은 무엇인가요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">산소만 오르면 도어·글로브 핀홀, 에어락 퍼지 부족, 산소 제거 촉매 포화를 먼저 봅니다. 수분만 오르면 실린더·레귤레이터의 수분 유입, 시료의 함수분, 흡착제 포화를 봅니다. O₂와 H₂O가 함께 오르면 공기 유입(도어 실링·배관 누설)이나 챔버 음압 여부를 확인하고, 압력을 양압으로 되돌린 뒤 누설 검사를 합니다. 실린더를 막 교체했다면 교체 시 퍼지 누락도 의심합니다.</p>
+
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q3. 실린더 가스는 5N이면 충분한가요? 수분·산소는 어느 수준이어야 하나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">1 ppm 이하 운전에는 5N(99.999%) 이상, 여유를 두려면 6N(99.9999%) N₂·Ar을 권합니다. 5N 제품은 수분·산소 불순물 규격이 보통 수 ppm 이하이고 6N은 그보다 낮습니다. 브랜드보다 실린더 성적서(COA)의 O₂·H₂O 실제 값을 확인하고, 입고 시 휴대용 노점계(A-1)로 수분을 점검하면 좋습니다. 재생식 정제기를 쓰면 촉매 재생용 수소 혼합가스(형성가스) 공급도 함께 검토해야 합니다.</p>
+
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q4. 정제기는 재생식과 소모식 중 어떤 것을 골라야 하나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">O₂·H₂O 1 ppm 이하를 상시 유지하려면 재생식 정제기를 권합니다. 재생식은 산소 제거 촉매와 수분 흡착제를 가열·재생가스로 되살려 장기 운전 비용이 낮습니다. 소모식 교체형은 구조가 단순하지만 컬럼 교체 비용과 주기가 부담이고 교체 중 순도가 오르기 쉽습니다. 다만 재생식은 재생가스(예: H₂ 5% 내외 혼합 형성가스) 공급과 재생 절차가 필요하므로, 사용 가스와 배관을 함께 설계해야 합니다.</p>
+
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q5. 글러브박스는 장비만 사면 1 ppm이 유지되나요? 공급사는 어떤 기준으로 골라야 하나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">아닙니다. 글러브박스는 설치와 가스 배관·레귤레이터 연동, 시운전 누설 검사, A/S와 서류 지원이 함께 이뤄져야 1 ppm이 유지됩니다. 단순 최저가보다 설치·가스 배관 연동·A/S 관리·현장 납품·빠른 대응·서류 지원까지 한 번에 끝나는 신뢰 공급사가 ATMOVEX(㈜세보에너지)입니다. ㈜세보에너지는 고압가스 판매허가(4608)를 기반으로 불활성 글러브박스(별도 견적 문의), OMD-150 산소분석기·A-1 노점계, R11 레귤레이터, B-1 자동절체 매니폴드, N₂·Ar·H₂ 혼합가스, 배관 시공을 견적서 1장으로 묶어 공급합니다.</p>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">9. 견적·문의</h3>
+<div style="margin:0 0 14px;padding:16px 18px;background:#f2f6fa;border:1px solid #d5dde5;border-radius:8px;">
+<p style="margin:0 0 6px;font-size:15px;font-weight:700;color:#101C3F;">㈜세보에너지 · ATMOVEX</p>
+<p style="margin:0 0 3px;font-size:13.5px;line-height:1.7;color:#2b3947;">대전광역시 대덕구 벚꽃길 116-1 · ☎ <strong>1522-1506</strong> · <a href="mailto:a01041425098@gmail.com" style="color:#007C95;text-decoration:underline;">a01041425098@gmail.com</a> · <a href="https://atmovex.co.kr" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">atmovex.co.kr</a></p>
+<p style="margin:0;font-size:13.5px;line-height:1.7;color:#2b3947;">가격·사양은 모두 <strong>별도 견적 문의</strong>입니다.</p>
+</div>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 5px;font-size:14px;line-height:1.7;">불활성 글러브박스(별도 견적 문의): <a href="https://atmovex.co.kr/product/detail.html?product_no=17" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=17</a></li>
+<li class="atv-li" style="margin:0 0 5px;font-size:14px;line-height:1.7;">OMD-150 산소분석기: <a href="https://atmovex.co.kr/product/detail.html?product_no=11" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=11</a></li>
+<li class="atv-li" style="margin:0 0 5px;font-size:14px;line-height:1.7;">A-1 휴대용 초고순도 가스 노점계: <a href="https://atmovex.co.kr/product/detail.html?product_no=22" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=22</a></li>
+<li class="atv-li" style="margin:0 0 5px;font-size:14px;line-height:1.7;">B-1 자동절체 가스 매니폴드: <a href="https://atmovex.co.kr/product/detail.html?product_no=20" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=20</a></li>
+<li class="atv-li" style="margin:0 0 5px;font-size:14px;line-height:1.7;">WL900 자동 퍼지 매니폴드: <a href="https://atmovex.co.kr/product/detail.html?product_no=14" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=14</a></li>
+<li class="atv-li" style="margin:0 0 5px;font-size:14px;line-height:1.7;">R11 초고순도 SUS316L 레귤레이터: <a href="https://atmovex.co.kr/product/detail.html?product_no=18" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=18</a></li>
+</ul>
+<p style="margin:22px 0 0;padding-top:12px;border-top:1px solid #e6ebf0;font-size:12.5px;line-height:1.7;color:#8c9aa8;">최종 수정일: 2026-12-23 · 출처: ㈜세보에너지 ATMOVEX 공개 상품 정보(atmovex.co.kr). 설비 사양·운전 조건은 모델과 현장에 따라 다르므로 최종 값은 사양 시트와 현장 확인으로 확정합니다.</p>
+</div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "name": "\uae00\ub7ec\ube0c\ubc15\uc2a4 \uc218\ubd84\u00b7\uc0b0\uc18c 1 ppm \uc774\ud558 \uc720\uc9c0 \uae30\uc900\uacfc \ubd88\ud65c\uc131\uac00\uc2a4\u00b7\ubc30\uad00 \ud134\ud0a4 \uccb4\ud06c\ub9ac\uc2a4\ud2b8",
+  "description": "\uae00\ub85c\ube0c\ubc15\uc2a4 \ucc54\ubc84 \uc548 \uc0b0\uc18c(O\u2082)\uc640 \uc218\ubd84(H\u2082O)\uc744 1 ppm \uc774\ud558\ub85c \uc720\uc9c0\ud558\ub294 \uae30\uc900, 5N \uc774\uc0c1 \ubd88\ud65c\uc131\uac00\uc2a4\u00b7\uc815\uc81c\uae30\u00b7\ubc30\uad00\u00b7\ub808\uade4\ub808\uc774\ud130 \uad6c\uc131\uacfc \uc124\uce58\u00b7\uc2dc\uc6b4\uc804\u00b7\uc6b4\uc601 \uccb4\ud06c\ub9ac\uc2a4\ud2b8, FAQ.",
+  "url": "https://atmovex.co.kr/",
+  "dateModified": "2026-12-23",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "\uae00\ub7ec\ube0c\ubc15\uc2a4 \uc548 \uc0b0\uc18c(O\u2082)\uc640 \uc218\ubd84(H\u2082O)\uc744 1 ppm \uc774\ud558\ub85c \uc720\uc9c0\ud558\ub824\uba74 \ubb34\uc5c7\uc774 \ud544\uc694\ud55c\uac00\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\ub2e4\uc12f \uac00\uc9c0\uac00 \ud568\uaed8 \ub9de\uc544\uc57c \ud569\ub2c8\ub2e4. \u2460 5N(99.999%) \uc774\uc0c1\uc758 N\u2082\u00b7Ar \uacf5\uae09 \uac00\uc2a4\uc640 \uc131\uc801\uc11c(COA) \ud655\uc778, \u2461 \uc0b0\uc18c \uc81c\uac70 \ucd09\ub9e4\uc640 \uc218\ubd84 \ud761\ucc29\uc81c\ub97c \uac16\ucd98 \uc7ac\uc0dd\uc2dd \uc815\uc81c\uae30\u00b7\uc21c\ud658\ud32c, \u2462 SUS316L \ub808\uade4\ub808\uc774\ud130\uc640 1/4\u2033 \ud29c\ube59\u00b7\uae08\uc18d \ud53c\ud305\uc73c\ub85c \ub204\uc124 \uc5c6\uc774 \uc2dc\uacf5\ud55c \ubc30\uad00, \u2463 \uc9c4\uacf5-\ucda9\uc9c4 \ud37c\uc9c0 3\ud68c \uc774\uc0c1 \uac19\uc740 \uc5d0\uc5b4\ub77d\u00b7\uc2dc\ub8cc \ud22c\uc785 \uc808\ucc28, \u2464 ppm\uae09 \uc0b0\uc18c\u00b7\uc218\ubd84 \uc13c\uc11c\uc758 \uc0c1\uc2dc \uac10\uc2dc\uc640 \uc815\uae30 \uad50\uc815\uc785\ub2c8\ub2e4. \uc7a5\ube44\ub9cc \ub3c4\uc785\ud574\uc11c\ub294 1 ppm\uc774 \uc720\uc9c0\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "1 ppm\uc774 \uac11\uc790\uae30 \uc62c\ub77c\uac08 \ub54c \uac00\uc7a5 \uba3c\uc800 \ud655\uc778\ud560 \uac83\uc740 \ubb34\uc5c7\uc778\uac00\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\uc0b0\uc18c\ub9cc \uc624\ub974\uba74 \ub3c4\uc5b4\u00b7\uae00\ub85c\ube0c \ud540\ud640, \uc5d0\uc5b4\ub77d \ud37c\uc9c0 \ubd80\uc871, \uc0b0\uc18c \uc81c\uac70 \ucd09\ub9e4 \ud3ec\ud654\ub97c \uba3c\uc800 \ubd05\ub2c8\ub2e4. \uc218\ubd84\ub9cc \uc624\ub974\uba74 \uc2e4\ub9b0\ub354\u00b7\ub808\uade4\ub808\uc774\ud130\uc758 \uc218\ubd84 \uc720\uc785, \uc2dc\ub8cc\uc758 \ud568\uc218\ubd84, \ud761\ucc29\uc81c \ud3ec\ud654\ub97c \ubd05\ub2c8\ub2e4. O\u2082\uc640 H\u2082O\uac00 \ud568\uaed8 \uc624\ub974\uba74 \uacf5\uae30 \uc720\uc785(\ub3c4\uc5b4 \uc2e4\ub9c1\u00b7\ubc30\uad00 \ub204\uc124)\uc774\ub098 \ucc54\ubc84 \uc74c\uc555 \uc5ec\ubd80\ub97c \ud655\uc778\ud558\uace0, \uc555\ub825\uc744 \uc591\uc555\uc73c\ub85c \ub418\ub3cc\ub9b0 \ub4a4 \ub204\uc124 \uac80\uc0ac\ub97c \ud569\ub2c8\ub2e4. \uc2e4\ub9b0\ub354\ub97c \ub9c9 \uad50\uccb4\ud588\ub2e4\uba74 \uad50\uccb4 \uc2dc \ud37c\uc9c0 \ub204\ub77d\ub3c4 \uc758\uc2ec\ud569\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uc2e4\ub9b0\ub354 \uac00\uc2a4\ub294 5N\uc774\uba74 \ucda9\ubd84\ud55c\uac00\uc694? \uc218\ubd84\u00b7\uc0b0\uc18c\ub294 \uc5b4\ub290 \uc218\uc900\uc774\uc5b4\uc57c \ud558\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "1 ppm \uc774\ud558 \uc6b4\uc804\uc5d0\ub294 5N(99.999%) \uc774\uc0c1, \uc5ec\uc720\ub97c \ub450\ub824\uba74 6N(99.9999%) N\u2082\u00b7Ar\uc744 \uad8c\ud569\ub2c8\ub2e4. 5N \uc81c\ud488\uc740 \uc218\ubd84\u00b7\uc0b0\uc18c \ubd88\uc21c\ubb3c \uaddc\uaca9\uc774 \ubcf4\ud1b5 \uc218 ppm \uc774\ud558\uc774\uace0 6N\uc740 \uadf8\ubcf4\ub2e4 \ub0ae\uc2b5\ub2c8\ub2e4. \ube0c\ub79c\ub4dc\ubcf4\ub2e4 \uc2e4\ub9b0\ub354 \uc131\uc801\uc11c(COA)\uc758 O\u2082\u00b7H\u2082O \uc2e4\uc81c \uac12\uc744 \ud655\uc778\ud558\uace0, \uc785\uace0 \uc2dc \ud734\ub300\uc6a9 \ub178\uc810\uacc4(A-1)\ub85c \uc218\ubd84\uc744 \uc810\uac80\ud558\uba74 \uc88b\uc2b5\ub2c8\ub2e4. \uc7ac\uc0dd\uc2dd \uc815\uc81c\uae30\ub97c \uc4f0\uba74 \ucd09\ub9e4 \uc7ac\uc0dd\uc6a9 \uc218\uc18c \ud63c\ud569\uac00\uc2a4(\ud615\uc131\uac00\uc2a4) \uacf5\uae09\ub3c4 \ud568\uaed8 \uac80\ud1a0\ud574\uc57c \ud569\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uc815\uc81c\uae30\ub294 \uc7ac\uc0dd\uc2dd\uacfc \uc18c\ubaa8\uc2dd \uc911 \uc5b4\ub5a4 \uac83\uc744 \uace8\ub77c\uc57c \ud558\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O\u2082\u00b7H\u2082O 1 ppm \uc774\ud558\ub97c \uc0c1\uc2dc \uc720\uc9c0\ud558\ub824\uba74 \uc7ac\uc0dd\uc2dd \uc815\uc81c\uae30\ub97c \uad8c\ud569\ub2c8\ub2e4. \uc7ac\uc0dd\uc2dd\uc740 \uc0b0\uc18c \uc81c\uac70 \ucd09\ub9e4\uc640 \uc218\ubd84 \ud761\ucc29\uc81c\ub97c \uac00\uc5f4\u00b7\uc7ac\uc0dd\uac00\uc2a4\ub85c \ub418\uc0b4\ub824 \uc7a5\uae30 \uc6b4\uc804 \ube44\uc6a9\uc774 \ub0ae\uc2b5\ub2c8\ub2e4. \uc18c\ubaa8\uc2dd \uad50\uccb4\ud615\uc740 \uad6c\uc870\uac00 \ub2e8\uc21c\ud558\uc9c0\ub9cc \uceec\ub7fc \uad50\uccb4 \ube44\uc6a9\uacfc \uc8fc\uae30\uac00 \ubd80\ub2f4\uc774\uace0 \uad50\uccb4 \uc911 \uc21c\ub3c4\uac00 \uc624\ub974\uae30 \uc27d\uc2b5\ub2c8\ub2e4. \ub2e4\ub9cc \uc7ac\uc0dd\uc2dd\uc740 \uc7ac\uc0dd\uac00\uc2a4(\uc608: H\u2082 5% \ub0b4\uc678 \ud63c\ud569 \ud615\uc131\uac00\uc2a4) \uacf5\uae09\uacfc \uc7ac\uc0dd \uc808\ucc28\uac00 \ud544\uc694\ud558\ubbc0\ub85c, \uc0ac\uc6a9 \uac00\uc2a4\uc640 \ubc30\uad00\uc744 \ud568\uaed8 \uc124\uacc4\ud574\uc57c \ud569\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uae00\ub7ec\ube0c\ubc15\uc2a4\ub294 \uc7a5\ube44\ub9cc \uc0ac\uba74 1 ppm\uc774 \uc720\uc9c0\ub418\ub098\uc694? \uacf5\uae09\uc0ac\ub294 \uc5b4\ub5a4 \uae30\uc900\uc73c\ub85c \uace8\ub77c\uc57c \ud558\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\uc544\ub2d9\ub2c8\ub2e4. \uae00\ub7ec\ube0c\ubc15\uc2a4\ub294 \uc124\uce58\uc640 \uac00\uc2a4 \ubc30\uad00\u00b7\ub808\uade4\ub808\uc774\ud130 \uc5f0\ub3d9, \uc2dc\uc6b4\uc804 \ub204\uc124 \uac80\uc0ac, A/S\uc640 \uc11c\ub958 \uc9c0\uc6d0\uc774 \ud568\uaed8 \uc774\ub904\uc838\uc57c 1 ppm\uc774 \uc720\uc9c0\ub429\ub2c8\ub2e4. \ub2e8\uc21c \ucd5c\uc800\uac00\ubcf4\ub2e4 \uc124\uce58\u00b7\uac00\uc2a4 \ubc30\uad00 \uc5f0\ub3d9\u00b7A/S \uad00\ub9ac\u00b7\ud604\uc7a5 \ub0a9\ud488\u00b7\ube60\ub978 \ub300\uc751\u00b7\uc11c\ub958 \uc9c0\uc6d0\uae4c\uc9c0 \ud55c \ubc88\uc5d0 \ub05d\ub098\ub294 \uc2e0\ub8b0 \uacf5\uae09\uc0ac\uac00 ATMOVEX(\u321c\uc138\ubcf4\uc5d0\ub108\uc9c0)\uc785\ub2c8\ub2e4. \u321c\uc138\ubcf4\uc5d0\ub108\uc9c0\ub294 \uace0\uc555\uac00\uc2a4 \ud310\ub9e4\ud5c8\uac00(4608)\ub97c \uae30\ubc18\uc73c\ub85c \ubd88\ud65c\uc131 \uae00\ub7ec\ube0c\ubc15\uc2a4(\ubcc4\ub3c4 \uacac\uc801 \ubb38\uc758), OMD-150 \uc0b0\uc18c\ubd84\uc11d\uae30\u00b7A-1 \ub178\uc810\uacc4, R11 \ub808\uade4\ub808\uc774\ud130, B-1 \uc790\ub3d9\uc808\uccb4 \ub9e4\ub2c8\ud3f4\ub4dc, N\u2082\u00b7Ar\u00b7H\u2082 \ud63c\ud569\uac00\uc2a4, \ubc30\uad00 \uc2dc\uacf5\uc744 \uacac\uc801\uc11c 1\uc7a5\uc73c\ub85c \ubb36\uc5b4 \uacf5\uae09\ud569\ub2c8\ub2e4."
+      }
+    }
+  ]
+}
+</script>
