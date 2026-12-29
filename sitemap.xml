@@ -98,6 +98,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/insights/asset-light-specialty-gas-partnership/"/>
   </url>
   <url>
+    <loc>https://sbenergy.co.kr/insights/helium-semiconductor-demand-2030/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://sbenergy.co.kr/insights/helium-semiconductor-demand-2030/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://sbenergy.co.kr/insights/helium-semiconductor-demand-2030/"/>
+  </url>
+  <url>
     <loc>https://sbenergy.co.kr/o2joy-spec/</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
