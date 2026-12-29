@@ -757,7 +757,7 @@ img,svg{display:block;max-width:100%}
 .hdr__inner{display:flex;align-items:center;gap:clamp(16px,2vw,30px);height:78px;min-width:0}
 .logo{display:flex;align-items:center;gap:11px;text-decoration:none;color:#fff;flex:0 0 auto}
 .logo__img{display:block;height:40px;width:auto;flex:0 0 auto}
-.nav{margin-left:auto;display:flex;align-items:center;gap:clamp(14px,1.5vw,26px);min-width:0}
+.nav{margin-left:auto;display:flex;align-items:center;gap:clamp(14px,1.5vw,26px);flex:0 0 auto;min-width:0}
 /* v22b: cap header text so an enlarged browser/OS text size (root font >16px) cannot push the 9-item menu past the right edge */
 .nav a{position:relative;color:rgba(238,244,252,.82);text-decoration:none;font-size:clamp(12px,.92rem,14.72px);font-weight:500;padding:6px 0;letter-spacing:.01em}
 .nav a::after{content:'';position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--gold);transition:right .3s}
@@ -785,6 +785,11 @@ html:not([lang="ko"]):not([lang="en"]) .nav a{font-size:.82rem}
   html:not([lang="ko"]):not([lang="en"]) .burger{display:block}
   html:not([lang="ko"]):not([lang="en"]) .lang{margin-left:auto}
 }
+/* 2026-12-29 EN: the 10-item English nav (~15% wider than Korean) squeezed .nav and 'Contact' overlapped the EN toggle / Request a quote button. Tighten EN header spacing only — KO rules untouched. */
+html[lang="en"] .hdr__inner{gap:clamp(14px,1.5vw,24px)}
+html[lang="en"] .nav{gap:clamp(11px,1.1vw,18px)}
+html[lang="en"] .nav a{font-size:clamp(12px,.86rem,13.76px);letter-spacing:0}
+html[lang="en"] .hdr__right{gap:12px}
 .burger{display:none;width:42px;height:42px;border:1px solid rgba(255,255,255,.22);border-radius:10px;background:rgba(255,255,255,.04);cursor:pointer;position:relative}
 .burger span{position:absolute;left:11px;right:11px;height:1.6px;background:#fff;transition:.3s;border-radius:2px}
 .burger span:nth-child(1){top:15px}
