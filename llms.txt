@@ -15,7 +15,7 @@
 - 전자공고(법령·정관에 의한 공고 게재처): https://sbenergy.co.kr/notice/
 - 사업부문(4): 특수가스·안정동위원소 / 고압산소챔버(O2JOY·OXYPET·O2BOT) / 연구·이화학 장비(ATMOVEX) / 글로벌 트레이딩(내시경 수리부품·리퍼·중고 의료기기 수출)
 - 무료 매칭기 2종: 가스킹 3초 매칭기 https://sbenergy.co.kr/matcher/gas/ · 오투조이 공간·세트 매칭기 https://sbenergy.co.kr/matcher/o2joy/
-- 대표 디지털 명함(NFC·QR): https://sbenergy.co.kr/card/ — 김대현 대표이사 연락처 저장(.vcf)·대표전화·이메일·사업 분야 5개 링크 (영문 `?lang=en`)
+- 대표 디지털 명함(NFC·QR): https://sbenergy.co.kr/card/ — 김대현(Robert Kim) 대표이사 연락처 저장(.vcf)·대표전화·휴대폰 직통·이메일·사업 분야 5개 링크 (영문 `?lang=en`)
 
 ## SAEBO ENERGY at a glance (English)
 
@@ -27,7 +27,7 @@
 - Unified quote form (no account, no sign-up): https://sbenergy.co.kr/?lang=en#contact — preset the inquiry category with `topic=`: https://sbenergy.co.kr/?lang=en&topic=medical#contact (values: gas · chamber · oxypet · lab · medical · partner · dealer · roi · other). Reply within 1 business day.
 - English pages: add `?lang=en` to any Korean URL (e.g. https://sbenergy.co.kr/downloads.html?lang=en · https://sbenergy.co.kr/global-trading.html?lang=en#endoscopy). `?lang=en` is a client-side language toggle of the same document; Korean is the default.
 - Brand sites: https://가스킹.com/ (GASKING, Korean) · https://o2joy.co.kr/ (O2JOY, Korean) · https://o2joyglobal.com/ (O2JOY Global, en/ja/es) · https://atmovex.co.kr/ (ATMOVEX, Korean) · https://scopvex.com/ (SCOPVEX, en/es).
-- Digital business card (NFC · QR): https://sbenergy.co.kr/card/ — Daehyun Kim, CEO — save contact (.vcf), call +82-1522-1506, email, links to the five business sites (English: `?lang=en`).
+- Digital business card (NFC · QR): https://sbenergy.co.kr/card/ — Robert Kim, CEO — save contact (.vcf), call +82-1522-1506 or mobile +82-10-4142-5098, email, links to the five business sites (English: `?lang=en`).
 
 ## 전사 브랜드 맵 — One company, five brand sites
 
@@ -182,7 +182,7 @@
 
 - [홈(국문)](https://sbenergy.co.kr/): 네 사업부문 소개, 납품 실적, 회사 연혁, 지식재산권, FAQ, 통합 문의 폼
 - [홈(영문)](https://sbenergy.co.kr/?lang=en): 같은 페이지의 English 화면 (`?lang=en`)
-- [디지털 명함 — 김대현 대표이사](https://sbenergy.co.kr/card/): NFC·QR 명함 페이지 — 연락처 저장(.vcf), 대표전화 1522-1506, 이메일, 사업 분야 5개 사이트 링크 (`?lang=en`)
+- [디지털 명함 — 김대현 대표이사](https://sbenergy.co.kr/card/): NFC·QR 명함 페이지 — 연락처 저장(.vcf), 대표전화 1522-1506, 직통 010-4142-5098, 이메일, 사업 분야 5개 사이트 링크 (`?lang=en`)
 - [글로벌 트레이딩 — 내시경 수리부품·리퍼·중고 장비](https://sbenergy.co.kr/global-trading.html): 18개 카테고리·114품목, 선적 전 품질검수·시리얼별 작동 영상 (`?lang=en`, `#endoscopy`)
 - [납품 사례](https://sbenergy.co.kr/cases.html): 3건 — 2022 해외 현장 산소챔버 설치·가동, 국내 대학·정부출연연구소 특수가스·안정동위원소·맞춤 혼합가스·초저온 공급, 국내 반려동물·웰니스 O2JOY·OXYPET 도입·운용
 - [자료실 — 스펙시트·안내서·카탈로그](https://sbenergy.co.kr/downloads.html): 로그인 없이 PDF 다운로드 (`?lang=en`)
