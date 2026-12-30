@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>ATMOVEX body loader</title></head>
+<body><p id="s">loading…</p>
+<script>
+(async function(){
+  var m = location.search.match(/i=(\d+)/); var i = m ? m[1] : '1';
+  try {
+    var r = await fetch('tmp-atmovex-body-' + i + '.txt?v=' + Date.now());
+    var t = await r.text();
+    window.__t = t;
+    document.getElementById('s').textContent = 'loaded ' + i + ' len=' + t.length + ' closeRect=' + t.includes('</rect>');
+  } catch(e) { document.getElementById('s').textContent = 'error ' + e; }
+})();
+</script></body></html>
