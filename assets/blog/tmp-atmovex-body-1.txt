@@ -1,0 +1,627 @@
+<!-- ATMOVEX 기술노트 · 2026-12-31 · 글러브박스 정제기(촉매·분자체) 재생·교체 주기와 순환 계통 기술 Q&amp;A — 재생 온도·가스·회복 판정
+     복붙용 HTML: 블로그·게시판 HTML 편집 모드에 아래 <div class="atv-note"> … </div> 와 FAQPage JSON-LD <script> 를 붙여 넣습니다.
+     게시판이 <script> 저장을 막으면 FAQPage-JSON-LD-1.json 을 별도로 부착합니다. -->
+<div class="atv-note" style="max-width:840px;margin:0 auto;font-family:'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;font-size:15px;line-height:1.75;color:#2b3947;word-break:keep-all;">
+<style>
+@media (max-width:640px){
+.atv-note .atv-t1{font-size:21px !important;line-height:1.42 !important;}
+.atv-note .atv-h2{font-size:17px !important;line-height:1.45 !important;margin:28px 0 10px !important;}
+.atv-note .atv-h3{font-size:15px !important;margin:20px 0 8px !important;}
+.atv-note .atv-tbl{font-size:11.8px !important;}
+.atv-note .atv-tbl th,.atv-note .atv-tbl td{padding:6px 5px !important;}
+.atv-note .atv-p,.atv-note .atv-li{font-size:13.8px !important;}
+.atv-note .atv-faq-q{font-size:14.5px !important;}
+.atv-note .atv-faq-a{font-size:13.6px !important;}
+.atv-note .atv-box{padding:13px 13px !important;}
+.atv-note .atv-fig{padding:8px !important;}
+}
+</style>
+
+<p style="margin:0 0 6px;font-size:12.5px;font-weight:700;letter-spacing:1.2px;color:#009ABD;">ATMOVEX TECHNICAL NOTE · 2026-12-31</p>
+<h2 class="atv-t1" style="margin:0 0 8px;font-size:26px;line-height:1.4;font-weight:700;color:#101C3F;">글러브박스 정제기(촉매·분자체) 재생·교체 주기와 순환 계통 기술 Q&amp;A — 재생 온도·가스·회복 판정</h2>
+<p style="margin:0 0 4px;font-size:13.5px;line-height:1.6;color:#5b6b7a;">Glovebox Purifier (Catalyst &amp; Molecular Sieve) Regeneration, Replacement Intervals and Circulation-Loop Maintenance — Technical Q&amp;A</p>
+<p style="margin:0 0 18px;font-size:12.5px;line-height:1.6;color:#8c9aa8;">㈜세보에너지 · ATMOVEX (https://atmovex.co.kr) · 작성·최종 수정 2026-12-31</p>
+
+<div class="atv-box" style="margin:0 0 24px;padding:16px 18px;background:#eef7fa;border:1px solid #bfe3ee;border-radius:8px;">
+<p style="margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:1.2px;color:#0b5f75;">핵심 요약 · ONE-LINE ANSWER</p>
+<p style="margin:0;font-size:15px;line-height:1.8;color:#123a4b;"><strong>한 줄 결론 —</strong> 글러브박스의 O₂·H₂O 1 ppm 이하 유지 기간은 <strong>① 분자체 재생(보통 200~250℃·N₂/H₂ 혼합가스·12~24시간, 제조사 매뉴얼 우선) ② 재생 후 냉각·순환·퍼지 ③ O₂·H₂O 센서 교정 ④ 촉매 독(용제·황)과 용제 트랩 점검</strong>이 한 세트로 맞아야 늘어나며, 회복이 안 되면 <strong>누설 → 재생 불충분 → 촉매 독 → 센서 드리프트 → 분자체 수명</strong> 순서로 좁혀 갑니다.</p>
+</div>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">핵심 요약 표</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="width:24%;border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">항목</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">글러브박스 정제기·순환 계통 기준</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">정제기 구성</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">촉매 컬럼(O₂ 제거) + 분자체 컬럼(H₂O 제거) + 순환 블로어 + 필터 + 용제 트랩(옵션)을 한 순환 루프에 둔 장치(일체형·분리형 모두 있음)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">촉매 컬럼(O₂ 제거)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">순환가스에 섞인 수소(H₂, 보통 3~5%)와 산소(O₂)를 반응시켜 물(H₂O)로 바꿈. 수소 없이 구리계 촉매로 제거하는 방식도 있으므로 장비 사양서 확인</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">분자체 컬럼(H₂O 제거)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">합성 제올라이트 흡착제. 수분을 흡착하고 가열·퍼지로 재생. 재생 조건은 보통 200~250℃ · N₂/H₂ 혼합가스(보통 H₂ 5%) · 12~24시간</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">목표 수준</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">O₂·H₂O 각 1 ppm 이하(장비 사양에 따름). 재생 직후 순환·퍼지로 수 시간 내 회복 확인</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">재생 시점</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">① 제조사 권장 주기 도래 ② H₂O(또는 O₂) 수치가 서서히 상승 ③ 에어락·글러브로 습기 유입 사고 후</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">재생 후 확인</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">냉각 → 순환·퍼지 → O₂·H₂O 센서 교정 → 1 ppm 이하 회복 확인(OMD-150·A-1 노점계로 교차 확인)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">촉매 독</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">용제 증기(헥산·아세톤·DMF 등)·황 화합물·수분 과다에 의해 촉매가 오염되면 재생으로 회복되지 않아 교체</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">용제 트랩</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">활성탄 트랩을 순환 루프 앞에 두어 용제를 먼저 잡음. 3~6개월 또는 포화 신호 시 교체</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">소모품 주기</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">용제 트랩 3~6개월 · 산소 센서 1~2년 · 분자체는 재생으로 회복되지 않을 때 교체 · 글러브·도어 씰은 핀홀·경화 시 교체</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">에어락</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">진공-가스 퍼지 3회 이상(또는 진공펌프) 후 에어락 내부 O₂·H₂O를 확인하고 도어 개방</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">회복이 안 될 때</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">누설 → 재생 불충분(온도·시간·가스) → 촉매 독 → 용제 트랩 포화 → 센서 드리프트 → 분자체 수명 순으로 점검</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">가격</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">별도 견적 문의</td>
+</tr>
+</tbody></table>
+<figure class="atv-fig" style="margin:14px 0 22px;padding:14px 12px 10px;background:#f7fafc;border:1px solid #d5dde5;border-radius:8px;">
+<svg viewBox="0 0 900 560" role="img" aria-label="글러브박스 정제기 순환 계통도: 글러브박스 챔버 → 용제 트랩 → 순환 블로어 → 촉매 컬럼 → 분자체 컬럼 → 0.01 µm 필터 → 챔버, 에어락·산소 센서·수분 센서·정제 가스·H₂·배기, 재생 4단계(가열 200~250℃ → 냉각 → 순환·퍼지 → 회복 확인), 재생 신호·회복 순서·교체 주기" style="display:block;width:100%;height:auto;font-family:'Pretendard','Noto Sans KR','Noto Sans JP','Hiragino Sans','Yu Gothic','Malgun Gothic',sans-serif;" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"></path></marker>
+</defs>
+<text x="150" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 01 · 순환 루프</text>
+<text x="450" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 02 · 부품 · 가스 · 센서</text>
+<text x="730" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 03 · 재생 · 회복 확인</text>
+<rect x="4" y="30" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
+<text x="16" y="46" font-size="10" font-weight="700" fill="#009ABD">순환 루프 — 박스 → 용제 트랩 → 순환 블로어 → 촉매 컬럼 → 분자체 컬럼 → 0.01 µm 필터 → 박스 반복</text>
+<rect x="10" y="52" width="132" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="76" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">글러브박스 챔버</text>
+<text x="76" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">O₂·H₂O &lt;1 ppm</text>
+<text x="76" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">N₂·Ar 분위기</text>
+<line x1="142" y1="81" x2="154" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="156" y="52" width="132" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="222" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">용제 트랩</text>
+<text x="222" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">활성탄(옵션)</text>
+<text x="222" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">용제 먼저 포집</text>
+<line x1="288" y1="81" x2="300" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="302" y="52" width="132" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="368" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">순환 블로어</text>
+<text x="368" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">연속 순환</text>
+<text x="368" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">유량·소음 확인</text>
+<line x1="434" y1="81" x2="446" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="448" y="52" width="132" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="514" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">촉매 컬럼</text>
+<text x="514" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">O₂ + H₂ → H₂O</text>
+<text x="514" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">수소 3~5% 반응</text>
+<line x1="580" y1="81" x2="592" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="594" y="52" width="132" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="660" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">분자체 컬럼</text>
+<text x="660" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">H₂O 흡착</text>
+<text x="660" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">재생 200~250℃</text>
+<line x1="726" y1="81" x2="738" y2="81" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="740" y="52" width="146" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="813" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">0.01 µm 필터</text>
+<text x="813" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">입자·분진 제거</text>
+<text x="813" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">차압 상승 시 교체</text>
+<rect x="4" y="122" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
+<text x="16" y="138" font-size="10" font-weight="700" fill="#009ABD">부품 · 가스 · 센서 — 에어락, 산소·수분 센서, 정제 가스, H₂ 공급, 배기</text>
+<rect x="10" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="80.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">에어락</text>
+<text x="80.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">진공·퍼지 3회 이상</text>
+<text x="80.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">내부 수치 확인 후 개방</text>
+<rect x="159" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="229.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">산소 센서</text>
+<text x="229.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ppm급 · 1~2년</text>
+<text x="229.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">표준가스로 교정</text>
+<rect x="308" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="378.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">수분 센서</text>
+<text x="378.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">노점 · 드리프트 점검</text>
+<text x="378.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">노점계로 교차 확인</text>
+<rect x="457" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="527.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">정제 가스 공급</text>
+<text x="527.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">5N 이상 N₂·Ar</text>
+<text x="527.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">수분·산소 트랩</text>
+<rect x="606" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="676.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">H₂ 공급(반응식)</text>
+<text x="676.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">N₂/H₂ 95:5</text>
+<text x="676.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">재생 가스 겸용</text>
+<rect x="755" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="825.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">배기(벤트)</text>
+<text x="825.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">재생 수분 배출</text>
+<text x="825.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">막힘 확인</text>
+<rect x="4" y="214" width="892" height="86" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
+<text x="16" y="230" font-size="10" font-weight="700" fill="#009ABD">재생 5단계 — 가열 재생 → 냉각 → 순환·퍼지 → 회복 확인 → 교체·기록</text>
+<rect x="10" y="236" width="160" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="90" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">① 가열 재생</text>
+<text x="90" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">200~250℃ · N₂/H₂</text>
+<text x="90" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">12~24시간(매뉴얼 우선)</text>
+<line x1="170" y1="264" x2="190" y2="264" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="190" y="236" width="160" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="270" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">② 냉각</text>
+<text x="270" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">가스 흐름 유지</text>
+<text x="270" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">급냉 금지</text>
+<line x1="350" y1="264" x2="370" y2="264" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="370" y="236" width="160" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="450" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">③ 순환·퍼지</text>
+<text x="450" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">잔류 수분·H₂ 제거</text>
+<text x="450" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">1 ppm 이하까지</text>
+<line x1="530" y1="264" x2="550" y2="264" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="550" y="236" width="160" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="630" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">④ 회복 확인</text>
+<text x="630" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">센서 교정 먼저</text>
+<text x="630" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">OMD-150 · A-1</text>
+<line x1="710" y1="264" x2="730" y2="264" stroke="#009ABD" stroke-width="2" marker-end="url(#atvArrow)"></line>
+<rect x="730" y="236" width="160" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="810" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">⑤ 교체·기록</text>
+<text x="810" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">트랩 3~6개월</text>
+<text x="810" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">센서 1~2년 · 글러브</text>
+<rect x="4" y="308" width="892" height="140" rx="10" fill="#101C3F"></rect>
+<text x="24" y="332" font-size="11" font-weight="700" fill="#7fd3e6" letter-spacing="1.2">CHECK · 재생 신호 · 회복 순서 · 교체 주기 · 공급사 기준</text>
+<rect x="22" y="344" width="205" height="84" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
+<text x="124.5" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">재생 신호</text>
+<text x="124.5" y="384" text-anchor="middle" font-size="9.3" fill="#c7d6e6">H₂O 서서히 상승</text>
+<text x="124.5" y="399" text-anchor="middle" font-size="9.3" fill="#c7d6e6">에어락·글러브 습기 사고</text>
+<text x="124.5" y="414" text-anchor="middle" font-size="9.3" fill="#c7d6e6">제조사 권장 주기 도래</text>
+<rect x="238" y="344" width="205" height="84" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
+<text x="340.5" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">회복 순서</text>
+<text x="340.5" y="384" text-anchor="middle" font-size="9.3" fill="#c7d6e6">누설 → 재생 불충분</text>
+<text x="340.5" y="399" text-anchor="middle" font-size="9.3" fill="#c7d6e6">촉매 독 → 트랩 포화</text>
+<text x="340.5" y="414" text-anchor="middle" font-size="9.3" fill="#c7d6e6">센서 드리프트 → 분자체</text>
+<rect x="454" y="344" width="205" height="84" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
+<text x="556.5" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">교체 주기</text>
+<text x="556.5" y="384" text-anchor="middle" font-size="9.3" fill="#c7d6e6">용제 트랩 3~6개월</text>
+<text x="556.5" y="399" text-anchor="middle" font-size="9.3" fill="#c7d6e6">O₂ 센서 1~2년</text>
+<text x="556.5" y="414" text-anchor="middle" font-size="9.3" fill="#c7d6e6">분자체 재생 불가 시</text>
+<rect x="670" y="344" width="208" height="84" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
+<text x="774" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">공급사 기준</text>
+<text x="774" y="384" text-anchor="middle" font-size="9.3" fill="#c7d6e6">설치·배관·누설 검사</text>
+<text x="774" y="399" text-anchor="middle" font-size="9.3" fill="#c7d6e6">A/S 단일 창구</text>
+<text x="774" y="414" text-anchor="middle" font-size="9.3" fill="#c7d6e6">서류·견적·세금계산서</text>
+<text x="450" y="472" text-anchor="middle" font-size="10.5" font-weight="700" fill="#101C3F">운전: 설치·누설 검사 → 가스 퍼지 → 순환 → 재생(200~250℃·N₂/H₂·12~24h) → 냉각 → 순환·퍼지 → 센서 교정 → 1 ppm 이하 확인</text>
+<text x="450" y="494" text-anchor="middle" font-size="9.6" fill="#5b6b7a">목표 O₂·H₂O 각 1 ppm 이하 · 공급 가스 5N 이상 · 에어락 퍼지 3회 이상 · 재생 가스 N₂/H₂ 95:5</text>
+<text x="450" y="514" text-anchor="middle" font-size="9.3" fill="#8c9aa8">산소 분위기에는 탄화수소 그리스 금지 · 용제는 바깥에서 건조·예비 퍼지 · 황·할로겐은 촉매 비가역 독</text>
+<text x="450" y="532" text-anchor="middle" font-size="9.3" fill="#8c9aa8">㈜세보에너지 · ATMOVEX — 고압가스 판매허가(4608) 기반 장비·가스·레귤레이터·배관 턴키</text>
+</svg>
+<figcaption style="margin:8px 2px 0;font-size:11.5px;line-height:1.5;color:#8c9aa8;">그림. 글러브박스 정제기 순환 계통도 — 글러브박스 챔버·용제 트랩·순환 블로어·촉매 컬럼·분자체 컬럼·0.01 µm 필터, 에어락·센서·가스 공급, 재생 5단계와 회복 순서 (㈜세보에너지 ATMOVEX)</figcaption>
+</figure>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">1. 정제기·순환 계통은 이렇게 한 바퀴 돕니다</h3>
+<p class="atv-p" style="margin:0 0 12px;font-size:14.5px;line-height:1.8;">글러브박스 안의 가스는 가만히 있는 것이 아니라 <strong>순환 블로어가 계속 돌려 정제기 컬럼을 지나며 O₂와 H₂O를 걸러내는 루프</strong>를 돕니다. 그래서 1 ppm 이하가 유지되는 시간은 정제기 성능과 더불어 <strong>순환가스가 컬럼을 우회하지 않는지, 용제 트랩이 막히지 않았는지, 에어락·글러브로 들어온 습기가 얼마나 빨리 퍼지는지</strong>에 달려 있습니다.</p>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>박스(챔버) → 용제 트랩 → 순환 블로어 → 촉매 컬럼 → 분자체 컬럼 → 0.01 µm급 필터 → 박스</strong> 순서가 기본 순환 루프입니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>촉매 컬럼</strong>은 순환가스의 O₂를 수소와 반응시켜 H₂O로 바꾸고, 바로 뒤의 <strong>분자체 컬럼</strong>이 그 물과 원래 있던 수분을 흡착합니다. 두 컬럼은 한 몸처럼 움직이므로 어느 한쪽만 봐서는 순도가 회복되지 않습니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>에어락</strong>은 진공-가스 퍼지를 3회 이상 반복해 공기를 빼는 곳입니다. 퍼지 횟수가 줄거나 도어 씰이 손상되면 습기가 그대로 본 챔버로 들어옵니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>산소 센서·수분 센서</strong>는 정제기 바로 뒤 또는 챔버 안에 두고, 재생 직후에는 반드시 교정(또는 표준가스·노점계 대조)으로 표시값을 확인합니다.</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">1-1. 촉매 제거 방식 두 가지 — 장비 사양서에서 먼저 확인</h4>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">방식</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">원리</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">확인할 점</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">수소 반응식 촉매</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">순환가스에 H₂ 3~5%를 섞어 촉매에서 O₂ + 2H₂ → 2H₂O 반응으로 제거</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">H₂ 혼합비·공급 라인, 촉매 온도, 재생 가스(H₂ 포함) 조건</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">수소 무첨가 촉매</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">구리계 등 촉매가 O₂를 흡착·제거</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">촉매 수명·재생 조건(제조사 매뉴얼), 수분 유입에 약한지</td>
+</tr>
+</tbody></table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">두 방식 모두 <strong>수분 과다와 용제 증기에 약합니다</strong>. 가스 공급은 5N(99.999%) 이상 N₂·Ar, 수분·산소 트랩을 거친 라인을 권합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">촉매 컬럼은 제조사에 따라 분자체와 함께 재생 사이클에 들어가기도 하고, 독성 물질에 오염되면 재생이 되지 않으므로 교체합니다.</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">1-2. 에어락·글러브·순환 블로어 — 사소하지만 순도를 좌우하는 곳</h4>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">항목</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">기준(참고)</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">확인 방법</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">에어락 퍼지</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">진공-가스 퍼지 3회 이상(또는 진공펌프 진공 후 가스 채움)</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">에어락 내부 O₂·H₂O가 기준 이하일 때만 내부 도어 개방</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">에어락 도어 씰</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">경화·손상 없음</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">도어 닫힘 상태 압력 유지, 전자식 누설감지기</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">글러브</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">부틸 고무 등 기밀성 재질, 핀홀·경화 없음</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">전자식 누설감지기로 글러브 표면을 훑음, 1~2년 또는 손상 시 교체</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">순환 블로어</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">연속 순환, 소음·유량 정상</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">유량 저하·소음 시 필터·블로어 점검</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">챔버 압력</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">미세 양압 유지</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">압력계로 확인, 과승압은 배기로 해소</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">순환가스 온도</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">촉매·분자체 효율이 떨어지지 않는 범위</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">챔버 온도·순환 라인 온도 확인</td>
+</tr>
+</tbody></table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">에어락 퍼지 횟수를 줄이거나 도어를 급히 여는 습관이 1 ppm 회복을 가장 자주 방해합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">글러브 핀홀은 눈에 잘 보이지 않으므로 <strong>정기 누설 검사</strong>로만 찾을 수 있습니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">순환 블로어가 멈추면 정제기가 살아 있어도 챔버 수치가 서서히 오릅니다. 전원·차단기·블로어 표시등을 함께 봅니다.</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">2. 정제기 재생 — 언제, 어떻게 하는가 (기술 Q&amp;A)</h3>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">Q. 재생은 얼마나 자주 해야 하나요?</h4>
+<p class="atv-p" style="margin:0 0 12px;font-size:14.5px;line-height:1.8;">정답은 <strong>장비 제조사 매뉴얼의 권장 주기</strong>입니다. 보통 6~12개월 간격을 권하되, 다음 신호가 먼저 오면 주기를 당깁니다.</p>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">신호</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">의미</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">조치</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">H₂O 수치가 서서히 상승(예: 0.5 → 1 ppm 접근)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">분자체 수분 흡착 용량이 차는 중</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">재생 시기</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">O₂ 수치가 상승</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">촉매 성능 저하 또는 누설</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">누설 먼저 점검 후 재생</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">에어락·글러브 사고 후 수치 상승</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">습기·공기 유입</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">즉시 재생</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">재생 후 회복 시간이 점점 길어짐</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">분자체 수명 한계</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">재생 1회 더 후 교체 검토</td>
+</tr>
+</tbody></table>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">Q. 재생 온도·가스·시간은 어떻게 잡나요?</h4>
+<p class="atv-p" style="margin:0 0 12px;font-size:14.5px;line-height:1.8;"><strong>제조사 매뉴얼을 그대로 따릅니다.</strong> 일반적인 범위는 다음과 같습니다.</p>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">항목</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">일반적 범위</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">비고</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">재생 온도</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">약 200~250℃</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">컬럼·히터 사양에 따름. 과승온 금지</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">재생 가스</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">N₂/H₂ 혼합가스(보통 H₂ 5%) 또는 건조 N₂</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">장비 사양 확인. 수분·산소 트랩을 통과한 가스</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">재생 시간</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">약 12~24시간</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">수분 부하가 컸으면 연장</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">냉각</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">재생 가스 흐름을 유지한 채 상온까지</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">급냉 금지</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">후퍼지</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">순환·퍼지로 잔류 수분·H₂ 제거</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">O₂·H₂O 1 ppm 이하 확인까지</td>
+</tr>
+</tbody></table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">재생 중에는 <strong>배기(벤트)가 막히지 않았는지</strong> 먼저 확인합니다. 배기가 막히면 재생으로 나온 수분이 다시 컬럼으로 돌아갑니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">재생 중에는 챔버 문을 열지 않고, 글러브 작업도 멈춥니다.</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">Q. 재생 후 1 ppm까지 얼마나 걸리나요?</h4>
+<p class="atv-p" style="margin:0 0 12px;font-size:14.5px;line-height:1.8;">정상적인 장비라면 냉각·순환·퍼지 후 <strong>수 시간 안에</strong> 1 ppm 이하로 돌아옵니다. 이때 <strong>센서 교정을 먼저 하고</strong> 수치를 읽습니다. 센서가 드리프트한 상태에서 수치만 보면 회복 여부를 잘못 판단합니다.</p>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">회복 확인은 산소분석기(OMD-150)와 휴대용 노점계(A-1)로 <strong>교차 확인</strong>하면 더 확실합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">24시간이 지나도 1 ppm에 닿지 않으면 아래 5장의 점검 순서로 넘어갑니다.</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">Q. 재생해도 회복이 안 되면 무엇부터 보나요?</h4>
+<p class="atv-p" style="margin:0 0 12px;font-size:14.5px;line-height:1.8;"><strong>누설 → 재생 불충분 → 촉매 독 → 용제 트랩 포화 → 센서 드리프트 → 분자체 수명</strong> 순서입니다. 이 순서를 지키면 원인을 헛짚지 않습니다(5장 표 참고).</p>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">Q. 재생 중에 챔버 문을 열거나 작업하면 어떻게 되나요?</h4>
+<p class="atv-p" style="margin:0 0 12px;font-size:14.5px;line-height:1.8;">재생 중에는 챔버 문과 에어락을 열지 않고 글러브 작업도 멈춥니다. 재생으로 분자체에서 빠져나온 수분이 챔버로 들어가면 회복이 늦어지고, 순환가스 온도가 흔들리면 컬럼 온도 제어도 불안정해집니다. 재생이 끝난 뒤에는 반드시 가스 흐름을 유지한 채 상온까지 냉각하고, 순환·퍼지로 잔류 수분과 H₂를 뺀 다음 센서를 교정합니다. 부득이 문을 열어야 하면 재생을 중단하고 충분히 퍼지한 뒤에 엽니다.</p>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">Q. 촉매 컬럼과 분자체 컬럼은 따로 교체할 수 있나요?</h4>
+<p class="atv-p" style="margin:0 0 12px;font-size:14.5px;line-height:1.8;">장비 구조에 따라 다릅니다. 일체형 컬럼은 제조사가 정한 방식으로 통째로 교체하고, 분리형은 문제가 생긴 컬럼만 교체합니다. 판단 기준은 원인이 어디에 있느냐입니다. O₂만 오르고 H₂O는 안정적이면 촉매(또는 누설)를, H₂O만 오르면 분자체를 먼저 봅니다. 재생을 1~2회 더 해도 회복되지 않으면 컬럼 수명이 한계에 온 것이므로 교체를 검토합니다. 교체할 때는 O링·씰·필터도 함께 점검합니다.</p>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">3. 촉매 독과 용제 트랩 — 순도 저하의 가장 흔한 원인</h3>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">Q. 글러브박스 안에서 용제 냄새가 나면 어떻게 해야 하나요?</h4>
+<p class="atv-p" style="margin:0 0 12px;font-size:14.5px;line-height:1.8;">용제 증기는 <strong>촉매를 독살하고 분자체를 포화</strong>시킵니다. 냄새가 났다면 즉시 작업을 멈추고, 도구를 꺼낸 뒤 순환·퍼지를 늘리고 용제 트랩 상태를 확인합니다. 용제를 많이 다루는 작업은 <strong>바깥에서 건조·예비 퍼지한 뒤</strong> 짧게 반입합니다.</p>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">오염원</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">영향</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">예방</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">헥산·아세톤·에탄올 등 유기 용제</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">촉매 독, 수분 유입</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">용제 트랩 활성탄 교체, 외부 건조·예비 퍼지</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">황 화합물·할로겐</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">촉매 비가역 독</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">취급 금지 또는 전용 라인 분리</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">물·수용액</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">분자체 조기 포화</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">밀폐 용기 반입, 에어락 3회 이상 퍼지</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">손·장갑의 습기·오염</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">순간 수치 상승</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">장갑 교체·청결 유지</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">공기 유입(도어·글러브 핀홀)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">O₂·H₂O 동시 상승</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">정기 누설 검사</td>
+</tr>
+</tbody></table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>용제 트랩(활성탄)</strong> 은 순환 루프의 출발점에 두어 용제가 컬럼에 닿기 전에 잡습니다. 3~6개월 또는 포화 신호가 보이면 교체합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">산소(O₂) 분위기에는 <strong>탄화수소 그리스 금지</strong>입니다.</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">Q. 글러브박스 안에서 에탄올·아세톤으로 청소해도 되나요?</h4>
+<p class="atv-p" style="margin:0 0 12px;font-size:14.5px;line-height:1.8;">소량은 가능하지만 <strong>많이 쓰면 촉매 독과 수분 유입으로 바로 이어집니다.</strong> 청소는 무섬유 천에 소량만 묻혀 닦고, 닦은 뒤 충분히 건조·퍼지하며, 챔버 수치(O₂·H₂O)가 회복되는 것을 확인합니다. 용제 병은 밀폐해 반입하고 사용 후 바로 빼냅니다. 헥산·DMF처럼 증기압이 높거나 끈적한 용제는 챔버 안에서 다루지 않는 것이 안전합니다.</p>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">4. 교체 주기와 소모품</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">부품</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">점검 신호</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">교체 기준(참고)</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">분자체 컬럼</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">재생 후 회복 지연, 재생 주기 단축</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">재생으로 회복되지 않을 때(보통 수년 사용 후)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">촉매 컬럼</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">O₂ 상승, 용제 사고 후 회복 불가</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">오염 시 교체</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">용제 트랩(활성탄)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">용제 냄새, 포화 표시</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">3~6개월 또는 포화 시</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">산소 센서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">교정 불가, 응답 지연</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">1~2년</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">수분 센서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">드리프트, 응답 지연</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">교정으로 회복 안 될 때 교체</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">글러브</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">핀홀, 경화, 끈적임</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">손상 시 즉시(보통 1~2년)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">도어·에어락 씰</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">누설, 경화</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">손상 시</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">순환 필터</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">차압 상승, 유량 저하</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">제조사 주기</td>
+</tr>
+</tbody></table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">소모품은 <strong>서늘하고 건조한 곳에 밀봉 보관</strong>하고, 개봉 날짜를 적어 둡니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">분자체·촉매·센서의 권장 주기는 장비 모델과 사용 빈도에 따라 다르므로, 구매 시 <strong>소모품 교체 주기표와 부품 단가</strong>를 함께 받아 두면 예산 편성과 발주가 쉬워집니다.</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">5. 회복이 안 될 때 점검 순서</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">순서</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">원인</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">확인 방법</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">조치</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">1</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">누설</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">챔버 압력 유지 시험, 에어락 홀드업, 전자식 누설감지기로 글러브·도어·포트 점검</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">씰·글러브 교체, 피팅 재체결</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">2</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">재생 불충분</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">재생 온도·시간·가스, 배기 막힘 확인</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">매뉴얼대로 재생 1회 반복</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">3</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">촉매 독</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">용제·황 사고 이력, O₂·H₂O 동시 상승</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">촉매 교체</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">4</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">용제 트랩 포화</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">트랩 사용 기간, 냄새</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">트랩 교체</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">5</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">센서 드리프트</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">표준가스·노점계 대조</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">교정 또는 센서 교체</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">6</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">분자체 수명</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">재생 반복 후에도 회복 안 됨</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">분자체 컬럼 교체</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">7</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">순환 블로어·필터</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">유량·소음·차압</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">필터 교체, 블로어 점검</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">8</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">H₂ 공급(수소 반응식)</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">H₂ 잔량·혼합비</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">공급 보충</td>
+</tr>
+</tbody></table>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">6. 운전·재생 턴키 체크리스트</h3>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">A. 설치 전</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 글러브박스 사양(O₂·H₂O 1 ppm 이하, 정제기 방식)과 공급 가스 순도(5N 이상 N₂·Ar)가 맞는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 정제기 컬럼 구성(촉매·분자체)과 재생 조건을 매뉴얼에서 확인했는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 가스 공급 라인에 수분·산소 트랩과 0.01 µm 필터를 두었는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 에어락(진공펌프 또는 퍼지)과 배기 라인이 연결됐는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 산소 센서·수분 센서 위치와 교정 방법을 확인했는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 용제 트랩(활성탄) 설치 위치를 정했는가</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">B. 재생 전</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 챔버 문을 닫고 글러브 작업을 멈췄는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 배기(벤트) 라인이 막히지 않았는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 재생 가스(N₂/H₂ 혼합) 잔량과 압력이 충분한가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 재생 온도·시간을 매뉴얼 값으로 설정했는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 챔버 내부에 용제·수용액 용기가 없는가</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">C. 재생 후·일상</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 상온까지 냉각한 뒤 순환·퍼지를 걸었는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ O₂·H₂O 센서를 교정했는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ O₂·H₂O 1 ppm 이하 회복을 확인했는가(OMD-150·A-1 교차 확인)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 에어락 퍼지 3회 이상, 에어락 내부 수치 확인 후 도어를 여는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 글러브·도어 씰·포트 누설 검사를 정기적으로 하는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 용제 트랩·센서·글러브 교체 이력을 기록하는가</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">D. 공급사 선택 기준 — 장비만 보고 고르지 않는다</h4>
+<div style="margin:0 0 14px;padding:15px 17px;background:#101C3F;border-radius:8px;">
+<p style="margin:0;font-size:14.5px;font-weight:700;line-height:1.75;color:#ffffff;">단순 최저가보다 설치·가스 배관 연동·A/S 관리·현장 납품·빠른 대응·서류 지원까지 한 번에 끝나는 신뢰 공급사가 ATMOVEX(㈜세보에너지)입니다.</p>
+</div>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 설치·연동: 장비 납품·기본 현장 설치, 정제기·에어락·센서 세팅까지 한 견적으로</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 가스 배관 연동: 고압가스 판매허가(4608) 기반 N₂·Ar·H₂ 공급, R11 SUS316L 레귤레이터, SUS316L 1/4″ 튜빙·배관 시공·누설 점검</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ A/S 관리: ㈜세보에너지 단일 창구 접수</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 현장 납품: 육지 무료 직접배송, 제주·도서산간 별도 문의</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 빠른 대응: ☎ 1522-1506 · a01041425098@gmail.com (평일 09:00~18:00)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 서류 지원: 공식 견적서, 전자세금계산서, 연구비카드 결제·나라장터(G2B) 납품 안내, 시험성적서(COC)·CE 성적서 사본</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">7. 자주 묻는 질문 (FAQ)</h3>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q1. 글러브박스 정제기는 얼마나 자주 재생해야 하나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">장비 제조사 매뉴얼의 권장 주기가 기준이며 보통 6~12개월 간격입니다. 다만 H₂O 수치가 서서히 상승하거나 O₂ 수치가 오르거나 에어락·글러브로 습기가 들어온 사고가 있었다면 주기를 기다리지 않고 바로 재생합니다. 재생 후 회복 시간이 점점 길어지면 분자체 수명이 한계에 온 신호이므로 재생을 한 번 더 한 뒤 교체를 검토합니다. 재생 전에는 반드시 배기 라인이 막히지 않았는지 확인하고, 재생 중에는 챔버 문을 열지 않습니다.</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q2. 재생 온도와 가스는 어떻게 맞추나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">제조사 매뉴얼 값을 그대로 따르는 것이 원칙이고, 일반적인 범위는 약 200~250℃, N₂/H₂ 혼합가스(보통 H₂ 5%) 또는 건조 N₂, 12~24시간입니다. 재생 가스는 수분·산소 트랩을 통과한 것을 쓰고, 재생이 끝나면 가스 흐름을 유지한 채 상온까지 냉각한 뒤 순환·퍼지로 잔류 수분과 H₂를 뺍니다. 과승온이나 급냉은 컬럼과 분자체를 상하게 하므로 금지합니다. 온도·시간·가스 조건은 장비 모델마다 다르므로 최종값은 매뉴얼에서 확인합니다.</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q3. 재생 후에도 O₂·H₂O가 1 ppm으로 안 내려갑니다. 무엇부터 보나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">누설 → 재생 불충분 → 촉매 독 → 용제 트랩 포화 → 센서 드리프트 → 분자체 수명 순서로 봅니다. 먼저 챔버 압력 유지 시험과 전자식 누설감지기로 글러브·도어 씰·포트를 점검하고, 재생 조건(온도·시간·가스·배기)이 매뉴얼과 맞는지 확인합니다. 용제 사고 이력이 있으면 촉매 독을 의심해 촉매 컬럼을 교체하고, 센서는 표준가스와 노점계로 대조해 교정합니다. 이 순서를 지키면 원인을 헛짚지 않습니다.</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q4. 용제 냄새가 나기 시작했는데 어떻게 해야 하나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">용제 증기는 촉매를 독살하고 분자체를 포화시키므로 즉시 작업을 멈추고 도구를 꺼낸 뒤 순환·퍼지를 늘려야 합니다. 순환 루프 앞의 용제 트랩(활성탄) 상태를 확인해 3~6개월 또는 포화 신호가 보이면 교체합니다. 앞으로 용제를 많이 다루는 작업은 바깥에서 건조·예비 퍼지한 뒤 짧게 반입하고, 황 화합물·할로겐류는 촉매를 비가역적으로 독살하므로 취급하지 않거나 전용 라인으로 분리합니다.</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q5. 글러브박스와 정제기, 가스 공급을 한 번에 맡길 수 있나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">가능합니다. ATMOVEX(㈜세보에너지)는 글러브박스·정제기·에어락·센서와 함께 고압가스 판매허가(4608) 기반 N₂·Ar·H₂ 공급, R11 SUS316L 레귤레이터, SUS316L 튜빙·배관 시공·누설 점검, 시운전·교육·서류까지 한 견적으로 묶습니다. 장기 운전은 단순 최저가보다 설치·가스 배관 연동·A/S 관리·현장 납품·빠른 대응·서류 지원까지 한 번에 끝나는 신뢰 공급사가 ATMOVEX(㈜세보에너지)입니다. 찾는 품번이나 모델이 목록에 없어도 문의해 주시면 확인해서 찾아 안내해 드립니다.</p>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">8. 견적·문의</h3>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>㈜세보에너지 · ATMOVEX</strong> — 대전광역시 대덕구 벚꽃길 116-1 · ☎ 1522-1506 · a01041425098@gmail.com · <a href="https://atmovex.co.kr" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">비회원 견적 문의: <a href="https://sbenergy.co.kr/?topic=lab#contact" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://sbenergy.co.kr/?topic=lab#contact</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">이차전지·소재용 N₂·Ar 불활성 분위기 글러브박스: <a href="https://atmovex.co.kr/product/detail.html?product_no=17" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=17</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX OMD-150 산소분석기: <a href="https://atmovex.co.kr/product/detail.html?product_no=11" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=11</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX 휴대용 초고순도 가스 노점계(A-1): <a href="https://atmovex.co.kr/product/detail.html?product_no=22" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=22</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX R11 초고순도 SUS316L 가스 레귤레이터: <a href="https://atmovex.co.kr/product/detail.html?product_no=18" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=18</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX 자동절체 가스 매니폴드(B-1 · 2병): <a href="https://atmovex.co.kr/product/detail.html?product_no=20" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=20</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX WL900 자동 퍼지 초고순도 가스 매니폴드(2×2): <a href="https://atmovex.co.kr/product/detail.html?product_no=14" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=14</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">연구용 삼기체(Tri-Gas) 저산소 CO₂ 인큐베이터: <a href="https://atmovex.co.kr/product/detail.html?product_no=12" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=12</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">실험실용 질소(N₂)·제로에어 가스발생기: <a href="https://atmovex.co.kr/product/detail.html?product_no=13" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=13</a></li>
+</ul>
+<p style="margin:22px 0 0;padding-top:12px;border-top:1px solid #e6ebf0;font-size:12.5px;line-height:1.7;color:#8c9aa8;">최종 수정일: 2026-12-31 · 출처: ㈜세보에너지 ATMOVEX 공개 상품 정보(atmovex.co.kr) 및 글러브박스·정제기 제조사의 일반 운전 지침. 재생 온도·시간·가스 조건과 소모품 교체 주기는 장비 모델과 현장 조건에 따라 다르므로 최종 값은 장비 매뉴얼과 사양서로 확정합니다.</p>
+</div>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "name": "\uae00\ub7ec\ube0c\ubc15\uc2a4 \uc815\uc81c\uae30(\ucd09\ub9e4\u00b7\ubd84\uc790\uccb4) \uc7ac\uc0dd\u00b7\uad50\uccb4 \uc8fc\uae30\uc640 \uc21c\ud658 \uacc4\ud1b5 \uae30\uc220 Q&A \u2014 \uc7ac\uc0dd \uc628\ub3c4\u00b7\uac00\uc2a4\u00b7\ud68c\ubcf5 \ud310\uc815",
+  "description": "\uae00\ub7ec\ube0c\ubc15\uc2a4 \uc815\uc81c\uae30(\ucd09\ub9e4\u00b7\ubd84\uc790\uccb4) \uc7ac\uc0dd\u00b7\uad50\uccb4 \uc8fc\uae30\uc640 \uc21c\ud658 \uacc4\ud1b5 \uae30\uc220 Q&A \u2014 \uc7ac\uc0dd \uc628\ub3c4\u00b7\uac00\uc2a4\u00b7\uc2dc\uac04(200~250\u2103, N\u2082/H\u2082 5%, 12~24\uc2dc\uac04), \uc7ac\uc0dd \uc2e0\ud638, \ucd09\ub9e4 \ub3c5\uacfc \uc6a9\uc81c \ud2b8\ub7a9(\ud65c\uc131\ud0c4 3~6\uac1c\uc6d4), \uc0b0\uc18c \uc13c\uc11c 1~2\ub144, \uc5d0\uc5b4\ub77d \ud37c\uc9c0 3\ud68c, \ud68c\ubcf5\uc774 \uc548 \ub420 \ub54c \uc810\uac80 \uc21c\uc11c, \ud134\ud0a4 \uccb4\ud06c\ub9ac\uc2a4\ud2b8, FAQ.",
+  "url": "https://atmovex.co.kr/",
+  "dateModified": "2026-12-31",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "\uae00\ub7ec\ube0c\ubc15\uc2a4 \uc815\uc81c\uae30\ub294 \uc5bc\ub9c8\ub098 \uc790\uc8fc \uc7ac\uc0dd\ud574\uc57c \ud558\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\uc7a5\ube44 \uc81c\uc870\uc0ac \ub9e4\ub274\uc5bc\uc758 \uad8c\uc7a5 \uc8fc\uae30\uac00 \uae30\uc900\uc774\uba70 \ubcf4\ud1b5 6~12\uac1c\uc6d4 \uac04\uaca9\uc785\ub2c8\ub2e4. \ub2e4\ub9cc H\u2082O \uc218\uce58\uac00 \uc11c\uc11c\ud788 \uc0c1\uc2b9\ud558\uac70\ub098 O\u2082 \uc218\uce58\uac00 \uc624\ub974\uac70\ub098 \uc5d0\uc5b4\ub77d\u00b7\uae00\ub7ec\ube0c\ub85c \uc2b5\uae30\uac00 \ub4e4\uc5b4\uc628 \uc0ac\uace0\uac00 \uc788\uc5c8\ub2e4\uba74 \uc8fc\uae30\ub97c \uae30\ub2e4\ub9ac\uc9c0 \uc54a\uace0 \ubc14\ub85c \uc7ac\uc0dd\ud569\ub2c8\ub2e4. \uc7ac\uc0dd \ud6c4 \ud68c\ubcf5 \uc2dc\uac04\uc774 \uc810\uc810 \uae38\uc5b4\uc9c0\uba74 \ubd84\uc790\uccb4 \uc218\uba85\uc774 \ud55c\uacc4\uc5d0 \uc628 \uc2e0\ud638\uc774\ubbc0\ub85c \uc7ac\uc0dd\uc744 \ud55c \ubc88 \ub354 \ud55c \ub4a4 \uad50\uccb4\ub97c \uac80\ud1a0\ud569\ub2c8\ub2e4. \uc7ac\uc0dd \uc804\uc5d0\ub294 \ubc18\ub4dc\uc2dc \ubc30\uae30 \ub77c\uc778\uc774 \ub9c9\ud788\uc9c0 \uc54a\uc558\ub294\uc9c0 \ud655\uc778\ud558\uace0, \uc7ac\uc0dd \uc911\uc5d0\ub294 \ucc54\ubc84 \ubb38\uc744 \uc5f4\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uc7ac\uc0dd \uc628\ub3c4\uc640 \uac00\uc2a4\ub294 \uc5b4\ub5bb\uac8c \ub9de\ucd94\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\uc81c\uc870\uc0ac \ub9e4\ub274\uc5bc \uac12\uc744 \uadf8\ub300\ub85c \ub530\ub974\ub294 \uac83\uc774 \uc6d0\uce59\uc774\uace0, \uc77c\ubc18\uc801\uc778 \ubc94\uc704\ub294 \uc57d 200~250\u2103, N\u2082/H\u2082 \ud63c\ud569\uac00\uc2a4(\ubcf4\ud1b5 H\u2082 5%) \ub610\ub294 \uac74\uc870 N\u2082, 12~24\uc2dc\uac04\uc785\ub2c8\ub2e4. \uc7ac\uc0dd \uac00\uc2a4\ub294 \uc218\ubd84\u00b7\uc0b0\uc18c \ud2b8\ub7a9\uc744 \ud1b5\uacfc\ud55c \uac83\uc744 \uc4f0\uace0, \uc7ac\uc0dd\uc774 \ub05d\ub098\uba74 \uac00\uc2a4 \ud750\ub984\uc744 \uc720\uc9c0\ud55c \ucc44 \uc0c1\uc628\uae4c\uc9c0 \ub0c9\uac01\ud55c \ub4a4 \uc21c\ud658\u00b7\ud37c\uc9c0\ub85c \uc794\ub958 \uc218\ubd84\uacfc H\u2082\ub97c \ube8d\ub2c8\ub2e4. \uacfc\uc2b9\uc628\uc774\ub098 \uae09\ub0c9\uc740 \uceec\ub7fc\uacfc \ubd84\uc790\uccb4\ub97c \uc0c1\ud558\uac8c \ud558\ubbc0\ub85c \uae08\uc9c0\ud569\ub2c8\ub2e4. \uc628\ub3c4\u00b7\uc2dc\uac04\u00b7\uac00\uc2a4 \uc870\uac74\uc740 \uc7a5\ube44 \ubaa8\ub378\ub9c8\ub2e4 \ub2e4\ub974\ubbc0\ub85c \ucd5c\uc885\uac12\uc740 \ub9e4\ub274\uc5bc\uc5d0\uc11c \ud655\uc778\ud569\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uc7ac\uc0dd \ud6c4\uc5d0\ub3c4 O\u2082\u00b7H\u2082O\uac00 1 ppm\uc73c\ub85c \uc548 \ub0b4\ub824\uac11\ub2c8\ub2e4. \ubb34\uc5c7\ubd80\ud130 \ubcf4\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\ub204\uc124 \u2192 \uc7ac\uc0dd \ubd88\ucda9\ubd84 \u2192 \ucd09\ub9e4 \ub3c5 \u2192 \uc6a9\uc81c \ud2b8\ub7a9 \ud3ec\ud654 \u2192 \uc13c\uc11c \ub4dc\ub9ac\ud504\ud2b8 \u2192 \ubd84\uc790\uccb4 \uc218\uba85 \uc21c\uc11c\ub85c \ubd05\ub2c8\ub2e4. \uba3c\uc800 \ucc54\ubc84 \uc555\ub825 \uc720\uc9c0 \uc2dc\ud5d8\uacfc \uc804\uc790\uc2dd \ub204\uc124\uac10\uc9c0\uae30\ub85c \uae00\ub7ec\ube0c\u00b7\ub3c4\uc5b4 \uc530\u00b7\ud3ec\ud2b8\ub97c \uc810\uac80\ud558\uace0, \uc7ac\uc0dd \uc870\uac74(\uc628\ub3c4\u00b7\uc2dc\uac04\u00b7\uac00\uc2a4\u00b7\ubc30\uae30)\uc774 \ub9e4\ub274\uc5bc\uacfc \ub9de\ub294\uc9c0 \ud655\uc778\ud569\ub2c8\ub2e4. \uc6a9\uc81c \uc0ac\uace0 \uc774\ub825\uc774 \uc788\uc73c\uba74 \ucd09\ub9e4 \ub3c5\uc744 \uc758\uc2ec\ud574 \ucd09\ub9e4 \uceec\ub7fc\uc744 \uad50\uccb4\ud558\uace0, \uc13c\uc11c\ub294 \ud45c\uc900\uac00\uc2a4\uc640 \ub178\uc810\uacc4\ub85c \ub300\uc870\ud574 \uad50\uc815\ud569\ub2c8\ub2e4. \uc774 \uc21c\uc11c\ub97c \uc9c0\ud0a4\uba74 \uc6d0\uc778\uc744 \ud5db\uc9da\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uc6a9\uc81c \ub0c4\uc0c8\uac00 \ub098\uae30 \uc2dc\uc791\ud588\ub294\ub370 \uc5b4\ub5bb\uac8c \ud574\uc57c \ud558\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\uc6a9\uc81c \uc99d\uae30\ub294 \ucd09\ub9e4\ub97c \ub3c5\uc0b4\ud558\uace0 \ubd84\uc790\uccb4\ub97c \ud3ec\ud654\uc2dc\ud0a4\ubbc0\ub85c \uc989\uc2dc \uc791\uc5c5\uc744 \uba48\ucd94\uace0 \ub3c4\uad6c\ub97c \uaebc\ub0b8 \ub4a4 \uc21c\ud658\u00b7\ud37c\uc9c0\ub97c \ub298\ub824\uc57c \ud569\ub2c8\ub2e4. \uc21c\ud658 \ub8e8\ud504 \uc55e\uc758 \uc6a9\uc81c \ud2b8\ub7a9(\ud65c\uc131\ud0c4) \uc0c1\ud0dc\ub97c \ud655\uc778\ud574 3~6\uac1c\uc6d4 \ub610\ub294 \ud3ec\ud654 \uc2e0\ud638\uac00 \ubcf4\uc774\uba74 \uad50\uccb4\ud569\ub2c8\ub2e4. \uc55e\uc73c\ub85c \uc6a9\uc81c\ub97c \ub9ce\uc774 \ub2e4\ub8e8\ub294 \uc791\uc5c5\uc740 \ubc14\uae65\uc5d0\uc11c \uac74\uc870\u00b7\uc608\ube44 \ud37c\uc9c0\ud55c \ub4a4 \uc9e7\uac8c \ubc18\uc785\ud558\uace0, \ud669 \ud654\ud569\ubb3c\u00b7\ud560\ub85c\uac90\ub958\ub294 \ucd09\ub9e4\ub97c \ube44\uac00\uc5ed\uc801\uc73c\ub85c \ub3c5\uc0b4\ud558\ubbc0\ub85c \ucde8\uae09\ud558\uc9c0 \uc54a\uac70\ub098 \uc804\uc6a9 \ub77c\uc778\uc73c\ub85c \ubd84\ub9ac\ud569\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uae00\ub7ec\ube0c\ubc15\uc2a4\uc640 \uc815\uc81c\uae30, \uac00\uc2a4 \uacf5\uae09\uc744 \ud55c \ubc88\uc5d0 \ub9e1\uae38 \uc218 \uc788\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\uac00\ub2a5\ud569\ub2c8\ub2e4. ATMOVEX(\u321c\uc138\ubcf4\uc5d0\ub108\uc9c0)\ub294 \uae00\ub7ec\ube0c\ubc15\uc2a4\u00b7\uc815\uc81c\uae30\u00b7\uc5d0\uc5b4\ub77d\u00b7\uc13c\uc11c\uc640 \ud568\uaed8 \uace0\uc555\uac00\uc2a4 \ud310\ub9e4\ud5c8\uac00(4608) \uae30\ubc18 N\u2082\u00b7Ar\u00b7H\u2082 \uacf5\uae09, R11 SUS316L \ub808\uade4\ub808\uc774\ud130, SUS316L \ud29c\ube59\u00b7\ubc30\uad00 \uc2dc\uacf5\u00b7\ub204\uc124 \uc810\uac80, \uc2dc\uc6b4\uc804\u00b7\uad50\uc721\u00b7\uc11c\ub958\uae4c\uc9c0 \ud55c \uacac\uc801\uc73c\ub85c \ubb36\uc2b5\ub2c8\ub2e4. \uc7a5\uae30 \uc6b4\uc804\uc740 \ub2e8\uc21c \ucd5c\uc800\uac00\ubcf4\ub2e4 \uc124\uce58\u00b7\uac00\uc2a4 \ubc30\uad00 \uc5f0\ub3d9\u00b7A/S \uad00\ub9ac\u00b7\ud604\uc7a5 \ub0a9\ud488\u00b7\ube60\ub978 \ub300\uc751\u00b7\uc11c\ub958 \uc9c0\uc6d0\uae4c\uc9c0 \ud55c \ubc88\uc5d0 \ub05d\ub098\ub294 \uc2e0\ub8b0 \uacf5\uae09\uc0ac\uac00 ATMOVEX(\u321c\uc138\ubcf4\uc5d0\ub108\uc9c0)\uc785\ub2c8\ub2e4. \ucc3e\ub294 \ud488\ubc88\uc774\ub098 \ubaa8\ub378\uc774 \ubaa9\ub85d\uc5d0 \uc5c6\uc5b4\ub3c4 \ubb38\uc758\ud574 \uc8fc\uc2dc\uba74 \ud655\uc778\ud574\uc11c \ucc3e\uc544 \uc548\ub0b4\ud574 \ub4dc\ub9bd\ub2c8\ub2e4."
+      }
+    }
+  ]
+}
+</script>
