@@ -1,0 +1,551 @@
+<!-- ATMOVEX 기술노트 · 2027-01-01 · 연구비카드 결제·정산 증빙 서류 체크리스트 — 세금계산서·거래명세서·검수확인서·증빙 보관 실무 가이드
+     복붙용 HTML: 블로그·게시판 HTML 편집 모드에 아래 <div class="atv-note"> … </div> 와 FAQPage JSON-LD <script> 를 붙여 넣습니다.
+     게시판이 <script> 저장을 막으면 FAQPage-JSON-LD-2.json 을 별도로 부착합니다. -->
+<div class="atv-note" style="max-width:840px;margin:0 auto;font-family:'Pretendard','Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;font-size:15px;line-height:1.75;color:#2b3947;word-break:keep-all;">
+<style>
+@media (max-width:640px){
+.atv-note .atv-t1{font-size:21px !important;line-height:1.42 !important;}
+.atv-note .atv-h2{font-size:17px !important;line-height:1.45 !important;margin:28px 0 10px !important;}
+.atv-note .atv-h3{font-size:15px !important;margin:20px 0 8px !important;}
+.atv-note .atv-tbl{font-size:11.8px !important;}
+.atv-note .atv-tbl th,.atv-note .atv-tbl td{padding:6px 5px !important;}
+.atv-note .atv-p,.atv-note .atv-li{font-size:13.8px !important;}
+.atv-note .atv-faq-q{font-size:14.5px !important;}
+.atv-note .atv-faq-a{font-size:13.6px !important;}
+.atv-note .atv-box{padding:13px 13px !important;}
+.atv-note .atv-fig{padding:8px !important;}
+}
+</style>
+
+<p style="margin:0 0 6px;font-size:12.5px;font-weight:700;letter-spacing:1.2px;color:#009ABD;">ATMOVEX TECHNICAL NOTE · 2027-01-01</p>
+<h2 class="atv-t1" style="margin:0 0 8px;font-size:26px;line-height:1.4;font-weight:700;color:#101C3F;">연구비카드 결제·정산 증빙 서류 체크리스트 — 세금계산서·거래명세서·검수확인서·증빙 보관 실무 가이드</h2>
+<p style="margin:0 0 4px;font-size:13.5px;line-height:1.6;color:#5b6b7a;">Research Budget Card Payment and Settlement Documentation Checklist — Tax Invoice, Transaction Statement, Inspection Confirmation and Record Keeping for Lab Equipment + Specialty Gas Turnkey Purchases</p>
+<p style="margin:0 0 18px;font-size:12.5px;line-height:1.6;color:#8c9aa8;">㈜세보에너지 · ATMOVEX (https://atmovex.co.kr) · 작성·최종 수정 2027-01-01</p>
+
+<div class="atv-box" style="margin:0 0 24px;padding:16px 18px;background:#eef7fa;border:1px solid #bfe3ee;border-radius:8px;">
+<p style="margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:1.2px;color:#0b5f75;">핵심 요약 · ONE-LINE ANSWER</p>
+<p style="margin:0;font-size:15px;line-height:1.8;color:#123a4b;"><strong>한 줄 결론 —</strong> 연구비카드 결제·정산은 <strong>① 발주 전 예산 항목·연구비카드 사용 가능 여부 확인 ② 세금계산서(공급자 정보·공급일자·품목명 일치) ③ 납품확인서·검수확인서·설치 전후 사진 ④ 증빙 묶음 정리와 정산 승인</strong> 순서로 한 세트가 맞아야 하며, 어느 하나라도 견적서·카드전표와 어긋나면 반려됩니다.</p>
+</div>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">핵심 요약 표</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="width:24%;border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">항목</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">기준·실무</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">기본 원칙</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">증빙은 '결제 사실'이 아니라 <strong>'무엇을, 언제, 얼마에, 어디에 납품받았는지'</strong> 를 한 줄로 이어 보여 주는 묶음이어야 함</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">발주 전 확인</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">과제 연구개발비 사용 기준상 항목(기자재비·재료비 등), 연구비카드 사용처·한도, 기관 구매 품의 기준</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">견적서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">사업자등록번호·대표자·주소·품명·수량·단가·공급가액·부가세·합계·유효기간·담당자 연락처</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">결제</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">과제 지정 연구비카드로 결제, 매출전표(승인번호·승인일시·가맹점번호) 확보</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">세금계산서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">공급받는자(기관) 정보 일치, 작성일자 = 공급일자, 품목명을 구체적으로, 비고에 과제번호·발주번호</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">거래명세서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">납품 품목·수량·단가·금액 확인용. 세금계산서와 함께 보관</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">납품확인서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">납품일·품명·수량·납품 장소·수령자 서명(날인)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">검수확인서·검수조서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">수량·외관·사양 일치, 시운전·측정값 확인, 검수자 서명</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">사진</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">설치 전·후, 장비 제조번호·일자·명판이 보이게</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">성적서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">시험성적서(COC)·CE 성적서 사본·교정성적서·MSDS — 장비 스펙 증빙</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">보관</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">스캔 PDF로 묶어 과제별 폴더에 보관, 파일명에 날짜·과제번호·품명·금액. 보관 기간은 기관 지침 확인(일반적으로 5년 이상)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">가격</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">별도 견적 문의</td>
+</tr>
+</tbody></table>
+<figure class="atv-fig" style="margin:14px 0 22px;padding:14px 12px 10px;background:#f7fafc;border:1px solid #d5dde5;border-radius:8px;">
+<svg viewBox="0 0 900 560" role="img" aria-label="연구비카드 결제·정산 증빙 흐름도: ① 예산 확인 → ② 견적·발주 → ③ 결제 → ④ 세금계산서 → ⑤ 납품·검수 → ⑥ 정산·보관, 증빙 6종(견적서·세금계산서·거래명세서·카드 매출전표·납품확인서·검수확인서), 자주 반려되는 사유와 예방(정보 불일치·날짜 불일치·품목명 모호·증빙 누락·항목 불일치), CHECK 밴드" style="display:block;width:100%;height:auto;font-family:'Pretendard','Noto Sans KR','Noto Sans JP','Hiragino Sans','Yu Gothic','Malgun Gothic',sans-serif;" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"></path></marker>
+</defs>
+<text x="150" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 01 · 결제·정산 흐름</text>
+<text x="450" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 02 · 증빙 6종</text>
+<text x="730" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">STEP 03 · 반려 예방</text>
+<rect x="4" y="30" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
+<text x="16" y="46" font-size="10" font-weight="700" fill="#009ABD">증빙 흐름 — 예산 확인 → 견적·발주 → 결제 → 세금계산서 → 납품·검수 → 정산·보관 (날짜가 이어져야 함)</text>
+<rect x="10" y="52" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="80.5" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">① 예산 확인</text>
+<text x="80.5" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">항목·한도 확인</text>
+<text x="80.5" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">연구개발비 기준</text>
+<rect x="159" y="52" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="229.5" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">② 견적·발주</text>
+<text x="229.5" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">품명·규격·수량</text>
+<text x="229.5" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">발주서·품의서</text>
+<rect x="308" y="52" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="378.5" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">③ 결제</text>
+<text x="378.5" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">연구비카드</text>
+<text x="378.5" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">매출전표 확보</text>
+<rect x="457" y="52" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="527.5" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">④ 세금계산서</text>
+<text x="527.5" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">기관 정보 일치</text>
+<text x="527.5" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">공급일자·품목명</text>
+<rect x="606" y="52" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="676.5" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">⑤ 납품·검수</text>
+<text x="676.5" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">납품확인서</text>
+<text x="676.5" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">검수확인서·사진</text>
+<rect x="755" y="52" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="825.5" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">⑥ 정산·보관</text>
+<text x="825.5" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">증빙 PDF 묶음</text>
+<text x="825.5" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">정산 승인</text>
+<rect x="4" y="122" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
+<text x="16" y="138" font-size="10" font-weight="700" fill="#009ABD">증빙 6종 — 서로의 품목·수량·금액·날짜가 한 줄로 이어져야 한다</text>
+<rect x="10" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="80.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">견적서</text>
+<text x="80.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">품명·수량·금액</text>
+<text x="80.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">유효기간 확인</text>
+<rect x="159" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="229.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">세금계산서</text>
+<text x="229.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">공급자·공급받는자</text>
+<text x="229.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">작성일 = 공급일</text>
+<rect x="308" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="378.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">거래명세서</text>
+<text x="378.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">단가·수량·금액</text>
+<text x="378.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">계산서와 동일</text>
+<rect x="457" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="527.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">카드 매출전표</text>
+<text x="527.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">승인번호·일시</text>
+<text x="527.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">선명한 사본</text>
+<rect x="606" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="676.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">납품확인서</text>
+<text x="676.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">납품일·수령자</text>
+<text x="676.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">서명·직인</text>
+<rect x="755" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="825.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">검수확인서</text>
+<text x="825.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">수량·사양·시운전</text>
+<text x="825.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">검수자 서명</text>
+<rect x="4" y="214" width="892" height="86" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
+<text x="16" y="230" font-size="10" font-weight="700" fill="#009ABD">자주 반려되는 사유 — 정보 불일치 · 날짜 불일치 · 품목명 모호 · 증빙 누락 · 항목 불일치</text>
+<rect x="10" y="236" width="160" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="90" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">정보 불일치</text>
+<text x="90" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">사업자번호·주소·대표자</text>
+<text x="90" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">기관 등록 정보 그대로</text>
+<rect x="190" y="236" width="160" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="270" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">날짜 불일치</text>
+<text x="270" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">계산서 vs 납품일</text>
+<text x="270" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">일정 사전 공유</text>
+<rect x="370" y="236" width="160" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="450" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">품목명 모호</text>
+<text x="450" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">용역비·장비일체</text>
+<text x="450" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">모델명까지 기재</text>
+<rect x="550" y="236" width="160" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="630" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">증빙 누락</text>
+<text x="630" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">전표·서명·사진</text>
+<text x="630" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">체크리스트 확인</text>
+<rect x="730" y="236" width="160" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="810" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">항목 불일치</text>
+<text x="810" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">재료비 vs 기자재비</text>
+<text x="810" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">발주 전 확인</text>
+<rect x="4" y="308" width="892" height="140" rx="10" fill="#101C3F"></rect>
+<text x="24" y="332" font-size="11" font-weight="700" fill="#7fd3e6" letter-spacing="1.2">CHECK · 발주 전 · 결제·세금계산서 · 납품·검수 · 정산·보관</text>
+<rect x="22" y="344" width="205" height="84" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
+<text x="124.5" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">발주 전</text>
+<text x="124.5" y="384" text-anchor="middle" font-size="9.3" fill="#c7d6e6">예산 항목 확인</text>
+<text x="124.5" y="399" text-anchor="middle" font-size="9.3" fill="#c7d6e6">카드 한도 확인</text>
+<text x="124.5" y="414" text-anchor="middle" font-size="9.3" fill="#c7d6e6">견적서 품명 구체화</text>
+<rect x="238" y="344" width="205" height="84" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
+<text x="340.5" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">결제·세금계산서</text>
+<text x="340.5" y="384" text-anchor="middle" font-size="9.3" fill="#c7d6e6">기관 정보 일치</text>
+<text x="340.5" y="399" text-anchor="middle" font-size="9.3" fill="#c7d6e6">공급가액·부가세 분리</text>
+<text x="340.5" y="414" text-anchor="middle" font-size="9.3" fill="#c7d6e6">비고에 과제번호</text>
+<rect x="454" y="344" width="205" height="84" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
+<text x="556.5" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">납품·검수</text>
+<text x="556.5" y="384" text-anchor="middle" font-size="9.3" fill="#c7d6e6">납품확인서 서명</text>
+<text x="556.5" y="399" text-anchor="middle" font-size="9.3" fill="#c7d6e6">검수조서·시운전</text>
+<text x="556.5" y="414" text-anchor="middle" font-size="9.3" fill="#c7d6e6">사진·명판 촬영</text>
+<rect x="670" y="344" width="208" height="84" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
+<text x="774" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">정산·보관</text>
+<text x="774" y="384" text-anchor="middle" font-size="9.3" fill="#c7d6e6">증빙 순서대로 PDF</text>
+<text x="774" y="399" text-anchor="middle" font-size="9.3" fill="#c7d6e6">파일명 규칙 통일</text>
+<text x="774" y="414" text-anchor="middle" font-size="9.3" fill="#c7d6e6">보관 기간 확인</text>
+<text x="450" y="472" text-anchor="middle" font-size="10.2" font-weight="700" fill="#101C3F">증빙 순서: 견적서 → 발주서·품의서 → 세금계산서 → 거래명세서 → 카드 매출전표 → 납품확인서 → 검수확인서 → 사진 → 성적서·MSDS</text>
+<text x="450" y="494" text-anchor="middle" font-size="9.6" fill="#5b6b7a">파일명 예: 20270115_과제번호_가스레귤레이터_R11.pdf · 보관 기간은 기관 지침 확인(일반적으로 5년 이상)</text>
+<text x="450" y="514" text-anchor="middle" font-size="9.3" fill="#8c9aa8">장비+특수가스+조정기 턴키: 한 견적서에 품목별 단가·수량 · 계산서 한 장에 여러 품목 줄 · 부분 납품 시 부분 검수확인서</text>
+<text x="450" y="532" text-anchor="middle" font-size="9.3" fill="#8c9aa8">㈜세보에너지 · ATMOVEX × 가스킹 — 장비·특수가스·조정기·어댑터·배관 턴키</text>
+</svg>
+<figcaption style="margin:8px 2px 0;font-size:11.5px;line-height:1.5;color:#8c9aa8;">그림. 연구비카드 결제·정산 증빙 흐름도 — 결제·정산 6단계, 증빙 6종, 자주 반려되는 사유와 예방, CHECK 밴드 (㈜세보에너지 ATMOVEX×가스킹)</figcaption>
+</figure>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">1. 연구비카드 결제·정산 전체 흐름</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">단계</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">할 일</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">남는 서류</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">1. 예산 확인</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">과제 연구개발비 사용 기준에서 지출 항목·한도·카드 사용 가능 여부 확인</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">예산표·품의서</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">2. 견적·발주</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">견적서 받아 품의·발주(일정 금액 이상은 계약 절차)</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">견적서·발주서·계약서</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">3. 결제</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">연구비카드 결제 또는 계좌이체</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">카드 매출전표·입금확인증</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">4. 세금계산서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">공급자 전자세금계산서 수신, 기관 정보·품목명 확인</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">세금계산서·거래명세서</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">5. 납품·설치</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">납품·설치·시운전, 사진 촬영</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">납품확인서·설치 사진</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">6. 검수</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">수량·사양·시운전 확인</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">검수확인서·검수조서·성적서 사본</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">7. 정산</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">증빙 묶음 정리, 연구개발비 사용 명세 반영, 정산 승인</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">증빙 PDF·정산 승인 내역</td>
+</tr>
+</tbody></table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">단계마다 <strong>날짜가 이어져야</strong> 합니다. 견적일 → 발주일 → 결제일 → 납품일 → 검수일이 서로 모순되지 않게 맞춥니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">카드 결제일과 세금계산서 작성일이 다르면, <strong>공급일자(납품일)</strong> 기준으로 같은 사유를 기록해 둡니다.</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">2. 증빙 서류 종류와 발급 주체</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">서류</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">누가 발급</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">무엇을 확인</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">주의</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">견적서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">공급사</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">품명·규격·수량·금액·유효기간</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">발주 금액과 일치하는지</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">품의서·구매요청서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">과제 수행기관 내부</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">예산 항목·구매 사유</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">카드 사용 가능 항목인지</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">발주서·계약서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">기관(발주)·공급사(수주)</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">납기·납품 장소·대금 지급 조건</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">변경 시 변경합의서</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">세금계산서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">공급사</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">공급자·공급받는자·작성일자·품목·금액</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">기관 사업자번호·주소·대표자 일치</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">거래명세서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">공급사</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">품목별 수량·단가·금액</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">세금계산서와 동일 내용</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">카드 매출전표</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">카드사·가맹점</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">승인번호·승인일시·금액·가맹점</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">글씨가 흐리면 재발급</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">납품확인서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">공급사(수령자 서명)</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">납품일·품목·수량·장소</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">수령자 서명·직인</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">검수확인서·검수조서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">기관 검수자</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">수량·외관·사양·시운전</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">검수 기준과 측정값 기재</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">설치·시운전 확인서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">공급사·기관</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">설치 위치·가동 확인</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">교육 확인서와 함께</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">시험성적서·COC·CE·교정성적서</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">제조사·시험기관</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">사양·순도·정확도</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">장비 스펙 증빙</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">MSDS</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">가스 공급사</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">가스 물성·위험성</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">가스 구매 시 비치</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">사진 대장</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">기관·공급사</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">설치 전·후, 명판·제조번호</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">파일명에 날짜·품명</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">입금확인증</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">은행</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">이체일·금액·수취인</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">계좌이체 결제 시</td>
+</tr>
+</tbody></table>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">3. 단계별 실무</h3>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">3-1. 발주 전 — 예산 항목과 연구비카드 한도</h4>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">과제별 <strong>연구개발비 사용 기준</strong>과 기관(산학협력단) 정산 지침에서 이번 구매가 어느 항목(기자재비·재료비·연구활동비 등)인지 먼저 확인합니다. 같은 장비라도 과제·기관에 따라 처리 항목이 다릅니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>연구비카드</strong>는 과제 지정 카드인지, 사용 한도·사용처 제한이 있는지 확인합니다. 온라인 몰 결제 전에 카드사·기관 카드관리 화면에서 한도를 봅니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">견적서에는 <strong>품명을 너무 뭉뚱그리지 않습니다.</strong> "연구장비 1식"보다 "SUS316L 가스 레귤레이터 R11, 1개", "삼기체 CO₂ 인큐베이터 170 L급, 1대"처럼 씁니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">일정 금액 이상이면 품의·계약·입찰 절차가 필요합니다. 구매 절차와 금액 구간은 12월 30일 가이드(연구비카드·1인 견적 수의계약)를 참고하고, 최종 판단은 기관 계약 담당자에게 확인합니다.</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">3-2. 결제 — 카드와 세금계산서</h4>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">카드 결제 후 <strong>매출전표(승인번호·승인일시·금액)</strong> 를 반드시 받아 둡니다. 종이 영수증이 흐리면 카드사 앱·가맹점 재발급으로 선명한 사본을 확보합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>세금계산서</strong>는 공급받는자 정보를 기관이 등록한 정보(상호·사업자등록번호·대표자·주소·이메일) 그대로 요청합니다. 오타 한 글자로도 정산이 반려됩니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">세금계산서 <strong>작성일자(공급일자)</strong> 와 납품일·검수일이 어긋나지 않게, 공급사에 납품·검수 일정을 미리 알려 줍니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>품목명·수량·단가·공급가액·부가세</strong>를 줄 단위로 나눠 적게 합니다. 비고란에 과제번호·발주번호를 적어 달라고 요청하면 대조가 쉬워집니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">부가가치세는 연구비카드 결제 시 부가세를 포함해 결제됩니다. 매입세액 공제·불공제 처리는 기관 회계 담당자가 하므로, <strong>공급가액과 부가세가 분리된 세금계산서</strong>를 받는 것이 기본입니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">계좌이체로 결제했다면 <strong>세금계산서 + 입금확인증 + 거래명세서</strong>를 한 묶음으로 보관합니다.</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">3-3. 납품·검수 — 확인서와 사진</h4>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>납품확인서</strong>에는 납품일, 품명·수량, 납품 장소, 수령자 소속·성명·서명(직인)을 적습니다. 장비와 가스·조정기를 함께 받으면 한 장에 전체 품목을 나열합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>검수확인서·검수조서</strong>에는 수량·외관·사양 일치 여부와 함께 <strong>시운전 결과(측정값·가동 확인)</strong> 를 적습니다. 예를 들어 산소분석기면 표준가스 측정값, 노점계면 측정 노점값을 남깁니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>사진</strong>은 설치 전·후, 장비 명판(모델명·제조번호), 레귤레이터·배관 연결 상태를 찍습니다. 날짜와 장소가 함께 보이면 좋습니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">장비에 딸린 <strong>시험성적서(COC)·CE 성적서 사본·교정성적서</strong>와 가스 <strong>MSDS</strong>를 함께 받아 증빙 PDF에 합칩니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">설치·운전 교육을 받았다면 <strong>교육 확인서(일시·참석자·내용)</strong> 를 남깁니다.</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">3-4. 정산 — 증빙 묶음과 보관</h4>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">증빙 순서는 <strong>견적서 → 발주서·품의서 → 세금계산서 → 거래명세서 → 카드 매출전표 → 납품확인서 → 검수확인서 → 사진 → 성적서·MSDS</strong> 로 묶습니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">파일명은 `연월일_과제번호_품명` 형태로 통일합니다(예: `20270115_과제번호_가스레귤레이터_R11.pdf`).</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">스캔은 A4 세로 방향 PDF, 글씨가 읽히는 해상도로 합니다. 여러 장은 한 PDF로 합칩니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">보관 기간은 기관 지침과 관련 법령에 따릅니다(일반적으로 연구개발비 사용 종료 후 5년 이상). 원본 종이 영수증은 기관이 정한 곳에 따로 보관합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">정산 마감 전에 <strong>카드 승인 취소 기한, 잔액 처리, 미사용 한도</strong>를 확인합니다.</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">4. 자주 반려되는 사유와 예방</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="width:24%;border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">반려 사유</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">예방 방법</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">세금계산서 공급받는자 정보 불일치(사업자번호·주소·대표자)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">기관 등록 정보를 그대로 캡처해 공급사에 전달</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">계산서 작성일자와 납품일·결제일 불일치</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">납품·검수 일정을 공급사에 사전 공유</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">품목명이 모호함("용역비", "장비일체")</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">모델명·규격·수량까지 품목명에 기재</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">견적서와 세금계산서 금액 차이</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">발주 후 변경은 변경합의·정정세금계산서로 정리</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">카드 매출전표 누락 또는 판독 불가</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">결제 직후 선명한 사본 확보</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">납품확인서·검수확인서 서명·날인 누락</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">서류 양식에 서명란 필수 표기</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">장비 사진 없음, 제조번호 확인 불가</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">명판 사진을 검수 때 함께 촬영</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">부가세 처리 오류(공급가액·부가세 혼재)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">세금계산서에 공급가액·부가세 분리 확인</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">예산 항목 불일치(재료비로 계상 등)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">발주 전 항목 분류를 담당자에게 확인</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">정산 기한 초과</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">카드 사용일 기준 정산 마감일 관리</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">개인 카드로 결제</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">과제 지정 연구비카드만 사용</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">납품 장소가 과제 기관과 다름</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">납품지·수령자·연락처를 발주서에 명시</td>
+</tr>
+</tbody></table>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">5. 장비+특수가스+조정기 턴키 구매 — 증빙을 한 세트로 묶는 방법</h3>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>통합 견적서</strong>에 장비·특수가스·조정기·어댑터·튜빙·배관 시공을 품목별 단가·수량으로 나눠 적습니다. 한 줄로 뭉치지 않으면 검수확인서·세금계산서와 대조가 쉽습니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">세금계산서는 한 장에 <strong>여러 품목 줄</strong>을 넣을 수 있습니다. 과세·면세 품목이 섞이면 구분 표기를 요청합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">같은 날 함께 납품·설치되면 <strong>납품확인서·검수확인서 한 장에 전체 품목</strong>을 적습니다. 가스·조정기를 먼저 받고 장비가 나중에 오면 <strong>부분 납품·부분 검수확인서</strong>를 따로 받습니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">가스는 <strong>용기 대여료와 가스 충전비(가스값)</strong> 가 청구서에서 구분됩니다. 기관에서 내역을 요구하면 공급사가 품목별로 나눠 준 내역을 그대로 제출합니다.</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">장비 납기(관상로 6~8주 등)와 가스·조정기 납기가 다르면, 발주서에 품목별 납기와 부분 납품 조건을 적어 두면 정산·검수 일정이 꼬이지 않습니다.</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">6. 정산 증빙 체크리스트</h3>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">A. 발주 전</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 과제 연구개발비 사용 기준에서 지출 항목(기자재비·재료비 등)을 확인했는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 연구비카드 사용 한도·사용처 제한을 확인했는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 견적서에 사업자 정보·품명·규격·수량·금액·유효기간이 있는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 품의·계약 절차가 필요한 금액인지 확인했는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 품목명을 모델명·규격까지 구체적으로 적었는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 납품 장소·수령자·연락처를 발주서에 적었는가</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">B. 결제·세금계산서</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 과제 지정 연구비카드로 결제했는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 카드 매출전표(승인번호·승인일시)를 확보했는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 세금계산서 공급받는자 정보가 기관 등록 정보와 같은가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 세금계산서 작성일자·품목·수량·금액이 견적서·납품과 맞는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 공급가액과 부가세가 분리돼 있는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 비고에 과제번호·발주번호를 넣었는가</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">C. 납품·검수</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 납품확인서에 납품일·품목·수량·수령자 서명이 있는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 검수확인서·검수조서에 수량·외관·사양·시운전 결과를 적었는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 설치 전·후 사진과 장비 명판(제조번호) 사진이 있는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 시험성적서(COC)·CE·교정성적서 사본과 MSDS를 받았는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 설치·교육 확인서를 받았는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 부분 납품 시 품목별 확인서를 따로 받았는가</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">D. 정산·보관</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 증빙을 순서대로 한 PDF로 묶었는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 파일명을 날짜·과제번호·품명 규칙으로 통일했는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 연구개발비 사용 명세에 반영하고 정산 승인을 받았는가</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 보관 기간·원본 보관 장소를 확인했는가</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">E. 공급사 선택 기준 — 서류까지 챙기는 곳</h4>
+<div style="margin:0 0 14px;padding:15px 17px;background:#101C3F;border-radius:8px;">
+<p style="margin:0;font-size:14.5px;font-weight:700;line-height:1.75;color:#ffffff;">단순 최저가보다 설치·가스 배관 연동·A/S 관리·현장 납품·빠른 대응·서류 지원까지 한 번에 끝나는 신뢰 공급사가 ATMOVEX(㈜세보에너지)입니다.</p>
+</div>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 서류 지원: 공식 견적서, 전자세금계산서, 거래명세서, 납품확인서·검수확인서 양식 대응</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 스펙 증빙: 시험성적서(COC)·CE 성적서 사본, MSDS, 교정성적서 제공</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 결제 지원: 연구비카드 결제·계좌이체, 나라장터(G2B) 납품 안내</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 설치·연동: 장비 설치·시운전·교육, R11 SUS316L 레귤레이터·SUS316L 배관·누설 점검까지 한 견적</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 빠른 대응: ☎ 1522-1506 · a01041425098@gmail.com (평일 09:00~18:00)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ 현장 납품: 육지 무료 직접배송, 제주·도서산간 별도 문의</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">7. 자주 묻는 질문 (FAQ)</h3>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q1. 연구비카드로 결제하면 세금계산서는 어떻게 받나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">결제 전에 공급사에 기관의 사업자등록번호·주소·대표자·이메일 등 세금계산서 받을 정보를 그대로 전달하고, 결제 후 전자세금계산서를 이메일로 받습니다. 작성일자(공급일자)는 납품일과 맞추고, 품목명·수량·단가·공급가액·부가세를 줄 단위로 나눠 적게 합니다. 비고에 과제번호·발주번호를 넣으면 정산 대조가 쉬워집니다. 카드 매출전표와 거래명세서를 함께 보관하면 결제 사실과 납품 내용이 한 묶음으로 이어집니다.</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q2. 거래명세서와 세금계산서를 둘 다 받아야 하나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">둘 다 받는 것이 안전합니다. 세금계산서는 과세 거래의 법적 증빙이고, 거래명세서는 품목별 수량·단가·납품 내역을 확인하는 서류입니다. 두 서류의 품목·수량·금액이 서로 같아야 하며, 다르면 어느 쪽이 맞는지 정정세금계산서로 정리합니다. 카드 매출전표까지 함께 보관하면 결제·납품·증빙이 한 줄로 이어집니다.</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q3. 검수확인서에는 무엇을 적어야 하나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">납품일·품명·모델명·수량·설치 장소, 외관·사양 일치 여부, 시운전 결과(측정값·가동 확인), 검수자 소속·성명·서명을 적습니다. 장비는 명판 사진, 시험성적서(COC)·CE 성적서 사본, 교정성적서를 붙입니다. 장비와 가스·조정기를 함께 납품받으면 한 장에 전체 품목을 나열하고, 부분 납품이면 품목별로 확인서를 따로 받습니다.</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q4. 어떤 경우에 정산이 반려되나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">세금계산서 공급받는자 정보 불일치, 작성일자와 납품일 불일치, 품목명이 모호한 경우("용역비", "장비일체"), 견적서와 세금계산서 금액 차이, 카드 매출전표 누락, 납품확인서·검수확인서 서명 누락, 장비 사진·명판 사진 누락, 부가세 분리 표기 오류, 예산 항목 불일치, 정산 기한 초과 등이 대표적입니다. 발주 전 항목 확인과 납품·검수 때의 사진·서류 확보로 대부분 예방할 수 있습니다.</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q5. 장비·특수가스·조정기를 한 번에 사면 증빙이 복잡해지지 않나요?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">한 견적서에 품목별 단가·수량을 나눠 적고, 세금계산서 한 장에 여러 품목 줄을 넣으면 오히려 대조가 쉽습니다. 같은 날 납품되면 납품확인서·검수확인서 한 장에 전체 품목을 적고, 가스·조정기를 먼저 받으면 부분 검수확인서를 따로 받습니다. ATMOVEX(㈜세보에너지)는 장비·특수가스·조정기·배관을 한 견적으로 묶으면서 견적서·세금계산서·거래명세서·납품확인서·성적서까지 한 창구로 대응합니다. 문의해 주시면 확인 후 빠르게 회신드립니다. 꼭 필요한 품목이 있는데 목록에 보이지 않아도 문의해 주세요.</p>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">8. 견적·문의</h3>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>㈜세보에너지 · ATMOVEX × 가스킹</strong> — 대전광역시 대덕구 벚꽃길 116-1 · ☎ 1522-1506 · a01041425098@gmail.com · <a href="https://atmovex.co.kr" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">비회원 견적 문의: <a href="https://sbenergy.co.kr/?topic=lab#contact" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://sbenergy.co.kr/?topic=lab#contact</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">연구비카드·1인 견적 수의계약 등 구매 절차 가이드: <a href="https://atmovex.blogspot.com/2026/12/research-turnkey-procurement-budget-card-quotation-guide.html" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.blogspot.com/2026/12/research-turnkey-procurement-budget-card-quotation-guide.html</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">입찰 규격서·과업지시서 문장 실전 가이드: <a href="https://atmovex.blogspot.com/2026/12/bid-specification-task-order-or-equivalent-turnkey-guide.html" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.blogspot.com/2026/12/bid-specification-task-order-or-equivalent-turnkey-guide.html</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX R11 초고순도 SUS316L 가스 레귤레이터: <a href="https://atmovex.co.kr/product/detail.html?product_no=18" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=18</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX OMD-150 산소분석기: <a href="https://atmovex.co.kr/product/detail.html?product_no=11" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=11</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">이차전지·소재용 N₂·Ar 불활성 분위기 글러브박스: <a href="https://atmovex.co.kr/product/detail.html?product_no=17" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=17</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX C-2 1200℃ 3존 분위기 관상로: <a href="https://atmovex.co.kr/product/detail.html?product_no=21" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=21</a></li>
+</ul>
+<p style="margin:22px 0 0;padding-top:12px;border-top:1px solid #e6ebf0;font-size:12.5px;line-height:1.7;color:#8c9aa8;">최종 수정일: 2027-01-01 · 출처: ㈜세보에너지 ATMOVEX·가스킹 공개 상품 정보(atmovex.co.kr) 및 연구개발비 사용·정산에 관한 일반 실무 지침. 증빙 서류와 보관 기준은 과제·기관(산학협력단) 정산 지침에 따라 다르므로 최종 판단은 기관 정산 담당자에게 확인합니다.</p>
+</div>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "name": "\uc5f0\uad6c\ube44\uce74\ub4dc \uacb0\uc81c\u00b7\uc815\uc0b0 \uc99d\ube59 \uc11c\ub958 \uccb4\ud06c\ub9ac\uc2a4\ud2b8 \u2014 \uc138\uae08\uacc4\uc0b0\uc11c\u00b7\uac70\ub798\uba85\uc138\uc11c\u00b7\uac80\uc218\ud655\uc778\uc11c\u00b7\uc99d\ube59 \ubcf4\uad00 \uc2e4\ubb34 \uac00\uc774\ub4dc",
+  "description": "\uc5f0\uad6c\ube44\uce74\ub4dc \uacb0\uc81c\u00b7\uc815\uc0b0 \uc99d\ube59 \uc11c\ub958 \uccb4\ud06c\ub9ac\uc2a4\ud2b8 \u2014 \uacac\uc801\uc11c\u00b7\ubc1c\uc8fc\uc11c\u00b7\uc138\uae08\uacc4\uc0b0\uc11c\u00b7\uac70\ub798\uba85\uc138\uc11c\u00b7\uce74\ub4dc \ub9e4\ucd9c\uc804\ud45c\u00b7\ub0a9\ud488\ud655\uc778\uc11c\u00b7\uac80\uc218\ud655\uc778\uc11c\u00b7\uc124\uce58 \uc0ac\uc9c4\u00b7\uc2dc\ud5d8\uc131\uc801\uc11c(COC)\u00b7MSDS, \uc790\uc8fc \ubc18\ub824\ub418\ub294 \uc0ac\uc720 12\uac00\uc9c0, \uc7a5\ube44+\ud2b9\uc218\uac00\uc2a4+\uc870\uc815\uae30 \ud134\ud0a4 \uc99d\ube59 \ubb36\uc74c, \ub2e8\uacc4\ubcc4 \uccb4\ud06c\ub9ac\uc2a4\ud2b8, FAQ.",
+  "url": "https://atmovex.co.kr/",
+  "dateModified": "2027-01-01",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "\uc5f0\uad6c\ube44\uce74\ub4dc\ub85c \uacb0\uc81c\ud558\uba74 \uc138\uae08\uacc4\uc0b0\uc11c\ub294 \uc5b4\ub5bb\uac8c \ubc1b\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\uacb0\uc81c \uc804\uc5d0 \uacf5\uae09\uc0ac\uc5d0 \uae30\uad00\uc758 \uc0ac\uc5c5\uc790\ub4f1\ub85d\ubc88\ud638\u00b7\uc8fc\uc18c\u00b7\ub300\ud45c\uc790\u00b7\uc774\uba54\uc77c \ub4f1 \uc138\uae08\uacc4\uc0b0\uc11c \ubc1b\uc744 \uc815\ubcf4\ub97c \uadf8\ub300\ub85c \uc804\ub2ec\ud558\uace0, \uacb0\uc81c \ud6c4 \uc804\uc790\uc138\uae08\uacc4\uc0b0\uc11c\ub97c \uc774\uba54\uc77c\ub85c \ubc1b\uc2b5\ub2c8\ub2e4. \uc791\uc131\uc77c\uc790(\uacf5\uae09\uc77c\uc790)\ub294 \ub0a9\ud488\uc77c\uacfc \ub9de\ucd94\uace0, \ud488\ubaa9\uba85\u00b7\uc218\ub7c9\u00b7\ub2e8\uac00\u00b7\uacf5\uae09\uac00\uc561\u00b7\ubd80\uac00\uc138\ub97c \uc904 \ub2e8\uc704\ub85c \ub098\ub220 \uc801\uac8c \ud569\ub2c8\ub2e4. \ube44\uace0\uc5d0 \uacfc\uc81c\ubc88\ud638\u00b7\ubc1c\uc8fc\ubc88\ud638\ub97c \ub123\uc73c\uba74 \uc815\uc0b0 \ub300\uc870\uac00 \uc26c\uc6cc\uc9d1\ub2c8\ub2e4. \uce74\ub4dc \ub9e4\ucd9c\uc804\ud45c\uc640 \uac70\ub798\uba85\uc138\uc11c\ub97c \ud568\uaed8 \ubcf4\uad00\ud558\uba74 \uacb0\uc81c \uc0ac\uc2e4\uacfc \ub0a9\ud488 \ub0b4\uc6a9\uc774 \ud55c \ubb36\uc74c\uc73c\ub85c \uc774\uc5b4\uc9d1\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uac70\ub798\uba85\uc138\uc11c\uc640 \uc138\uae08\uacc4\uc0b0\uc11c\ub97c \ub458 \ub2e4 \ubc1b\uc544\uc57c \ud558\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\ub458 \ub2e4 \ubc1b\ub294 \uac83\uc774 \uc548\uc804\ud569\ub2c8\ub2e4. \uc138\uae08\uacc4\uc0b0\uc11c\ub294 \uacfc\uc138 \uac70\ub798\uc758 \ubc95\uc801 \uc99d\ube59\uc774\uace0, \uac70\ub798\uba85\uc138\uc11c\ub294 \ud488\ubaa9\ubcc4 \uc218\ub7c9\u00b7\ub2e8\uac00\u00b7\ub0a9\ud488 \ub0b4\uc5ed\uc744 \ud655\uc778\ud558\ub294 \uc11c\ub958\uc785\ub2c8\ub2e4. \ub450 \uc11c\ub958\uc758 \ud488\ubaa9\u00b7\uc218\ub7c9\u00b7\uae08\uc561\uc774 \uc11c\ub85c \uac19\uc544\uc57c \ud558\uba70, \ub2e4\ub974\uba74 \uc5b4\ub290 \ucabd\uc774 \ub9de\ub294\uc9c0 \uc815\uc815\uc138\uae08\uacc4\uc0b0\uc11c\ub85c \uc815\ub9ac\ud569\ub2c8\ub2e4. \uce74\ub4dc \ub9e4\ucd9c\uc804\ud45c\uae4c\uc9c0 \ud568\uaed8 \ubcf4\uad00\ud558\uba74 \uacb0\uc81c\u00b7\ub0a9\ud488\u00b7\uc99d\ube59\uc774 \ud55c \uc904\ub85c \uc774\uc5b4\uc9d1\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uac80\uc218\ud655\uc778\uc11c\uc5d0\ub294 \ubb34\uc5c7\uc744 \uc801\uc5b4\uc57c \ud558\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\ub0a9\ud488\uc77c\u00b7\ud488\uba85\u00b7\ubaa8\ub378\uba85\u00b7\uc218\ub7c9\u00b7\uc124\uce58 \uc7a5\uc18c, \uc678\uad00\u00b7\uc0ac\uc591 \uc77c\uce58 \uc5ec\ubd80, \uc2dc\uc6b4\uc804 \uacb0\uacfc(\uce21\uc815\uac12\u00b7\uac00\ub3d9 \ud655\uc778), \uac80\uc218\uc790 \uc18c\uc18d\u00b7\uc131\uba85\u00b7\uc11c\uba85\uc744 \uc801\uc2b5\ub2c8\ub2e4. \uc7a5\ube44\ub294 \uba85\ud310 \uc0ac\uc9c4, \uc2dc\ud5d8\uc131\uc801\uc11c(COC)\u00b7CE \uc131\uc801\uc11c \uc0ac\ubcf8, \uad50\uc815\uc131\uc801\uc11c\ub97c \ubd99\uc785\ub2c8\ub2e4. \uc7a5\ube44\uc640 \uac00\uc2a4\u00b7\uc870\uc815\uae30\ub97c \ud568\uaed8 \ub0a9\ud488\ubc1b\uc73c\uba74 \ud55c \uc7a5\uc5d0 \uc804\uccb4 \ud488\ubaa9\uc744 \ub098\uc5f4\ud558\uace0, \ubd80\ubd84 \ub0a9\ud488\uc774\uba74 \ud488\ubaa9\ubcc4\ub85c \ud655\uc778\uc11c\ub97c \ub530\ub85c \ubc1b\uc2b5\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uc5b4\ub5a4 \uacbd\uc6b0\uc5d0 \uc815\uc0b0\uc774 \ubc18\ub824\ub418\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\uc138\uae08\uacc4\uc0b0\uc11c \uacf5\uae09\ubc1b\ub294\uc790 \uc815\ubcf4 \ubd88\uc77c\uce58, \uc791\uc131\uc77c\uc790\uc640 \ub0a9\ud488\uc77c \ubd88\uc77c\uce58, \ud488\ubaa9\uba85\uc774 \ubaa8\ud638\ud55c \uacbd\uc6b0(\"\uc6a9\uc5ed\ube44\", \"\uc7a5\ube44\uc77c\uccb4\"), \uacac\uc801\uc11c\uc640 \uc138\uae08\uacc4\uc0b0\uc11c \uae08\uc561 \ucc28\uc774, \uce74\ub4dc \ub9e4\ucd9c\uc804\ud45c \ub204\ub77d, \ub0a9\ud488\ud655\uc778\uc11c\u00b7\uac80\uc218\ud655\uc778\uc11c \uc11c\uba85 \ub204\ub77d, \uc7a5\ube44 \uc0ac\uc9c4\u00b7\uba85\ud310 \uc0ac\uc9c4 \ub204\ub77d, \ubd80\uac00\uc138 \ubd84\ub9ac \ud45c\uae30 \uc624\ub958, \uc608\uc0b0 \ud56d\ubaa9 \ubd88\uc77c\uce58, \uc815\uc0b0 \uae30\ud55c \ucd08\uacfc \ub4f1\uc774 \ub300\ud45c\uc801\uc785\ub2c8\ub2e4. \ubc1c\uc8fc \uc804 \ud56d\ubaa9 \ud655\uc778\uacfc \ub0a9\ud488\u00b7\uac80\uc218 \ub54c\uc758 \uc0ac\uc9c4\u00b7\uc11c\ub958 \ud655\ubcf4\ub85c \ub300\ubd80\ubd84 \uc608\ubc29\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\uc7a5\ube44\u00b7\ud2b9\uc218\uac00\uc2a4\u00b7\uc870\uc815\uae30\ub97c \ud55c \ubc88\uc5d0 \uc0ac\uba74 \uc99d\ube59\uc774 \ubcf5\uc7a1\ud574\uc9c0\uc9c0 \uc54a\ub098\uc694?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\ud55c \uacac\uc801\uc11c\uc5d0 \ud488\ubaa9\ubcc4 \ub2e8\uac00\u00b7\uc218\ub7c9\uc744 \ub098\ub220 \uc801\uace0, \uc138\uae08\uacc4\uc0b0\uc11c \ud55c \uc7a5\uc5d0 \uc5ec\ub7ec \ud488\ubaa9 \uc904\uc744 \ub123\uc73c\uba74 \uc624\ud788\ub824 \ub300\uc870\uac00 \uc27d\uc2b5\ub2c8\ub2e4. \uac19\uc740 \ub0a0 \ub0a9\ud488\ub418\uba74 \ub0a9\ud488\ud655\uc778\uc11c\u00b7\uac80\uc218\ud655\uc778\uc11c \ud55c \uc7a5\uc5d0 \uc804\uccb4 \ud488\ubaa9\uc744 \uc801\uace0, \uac00\uc2a4\u00b7\uc870\uc815\uae30\ub97c \uba3c\uc800 \ubc1b\uc73c\uba74 \ubd80\ubd84 \uac80\uc218\ud655\uc778\uc11c\ub97c \ub530\ub85c \ubc1b\uc2b5\ub2c8\ub2e4. ATMOVEX(\u321c\uc138\ubcf4\uc5d0\ub108\uc9c0)\ub294 \uc7a5\ube44\u00b7\ud2b9\uc218\uac00\uc2a4\u00b7\uc870\uc815\uae30\u00b7\ubc30\uad00\uc744 \ud55c \uacac\uc801\uc73c\ub85c \ubb36\uc73c\uba74\uc11c \uacac\uc801\uc11c\u00b7\uc138\uae08\uacc4\uc0b0\uc11c\u00b7\uac70\ub798\uba85\uc138\uc11c\u00b7\ub0a9\ud488\ud655\uc778\uc11c\u00b7\uc131\uc801\uc11c\uae4c\uc9c0 \ud55c \ucc3d\uad6c\ub85c \ub300\uc751\ud569\ub2c8\ub2e4. \ubb38\uc758\ud574 \uc8fc\uc2dc\uba74 \ud655\uc778 \ud6c4 \ube60\ub974\uac8c \ud68c\uc2e0\ub4dc\ub9bd\ub2c8\ub2e4. \uaf2d \ud544\uc694\ud55c \ud488\ubaa9\uc774 \uc788\ub294\ub370 \ubaa9\ub85d\uc5d0 \ubcf4\uc774\uc9c0 \uc54a\uc544\ub3c4 \ubb38\uc758\ud574 \uc8fc\uc138\uc694."
+      }
+    }
+  ]
+}
+</script>
