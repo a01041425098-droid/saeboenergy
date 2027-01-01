@@ -355,7 +355,7 @@
 <h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">3-4. 정산 — 증빙 묶음과 보관</h4>
 <ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
 <li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">증빙 순서는 <strong>견적서 → 발주서·품의서 → 세금계산서 → 거래명세서 → 카드 매출전표 → 납품확인서 → 검수확인서 → 사진 → 성적서·MSDS</strong> 로 묶습니다.</li>
-<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">파일명은 `연월일_과제번호_품명` 형태로 통일합니다(예: `20270115_과제번호_가스레귤레이터_R11.pdf`).</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">파일명은 '연월일_과제번호_품명' 형태로 통일합니다(예: '20270115_과제번호_가스레귤레이터_R11.pdf').</li>
 <li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">스캔은 A4 세로 방향 PDF, 글씨가 읽히는 해상도로 합니다. 여러 장은 한 PDF로 합칩니다.</li>
 <li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">보관 기간은 기관 지침과 관련 법령에 따릅니다(일반적으로 연구개발비 사용 종료 후 5년 이상). 원본 종이 영수증은 기관이 정한 곳에 따로 보관합니다.</li>
 <li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">정산 마감 전에 <strong>카드 승인 취소 기한, 잔액 처리, 미사용 한도</strong>를 확인합니다.</li>
