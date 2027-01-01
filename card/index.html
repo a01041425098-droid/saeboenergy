@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- SAEBO ENERGY · card/index.html · 2026-12-29 · 김대현 대표이사 디지털 명함 (NFC·QR) / Digital business card -->
+<!-- SAEBO ENERGY · card/index.html · 2026-12-29 · 김대현 대표이사 디지털 명함 (NFC·QR) / Digital business card · 2027-01-01 SEBO GLOBAL USA 브랜드 필름 v2·6 Divisions 링크 추가 -->
 <html lang="ko">
 <head>
 <meta charset="utf-8">
@@ -146,6 +146,30 @@ img,svg{display:block}
 .btn--line{background:transparent;border:1px solid #d4d4d8;color:var(--ink)}
 .btn--line:hover{border-color:var(--ink);background:#f4f4f2}
 
+/* ── SEBO GLOBAL USA (2027-01-01): 40s Brand Film · 6 Divisions ── */
+.gusa{margin-top:30px}
+.gusa .label{margin-bottom:12px}
+.gusa__btns{display:grid;gap:10px}
+.gusa__btn{
+  min-height:52px;padding:0 14px;gap:8px;
+  font:600 14px/1.2 var(--sans);letter-spacing:.005em;
+}
+.gusa__label{white-space:nowrap;min-width:0}
+.gusa__mark{
+  display:inline-flex;align-items:center;justify-content:center;flex:none;
+  width:20px;height:20px;border-radius:999px;
+  font:600 8px/1 var(--sans);letter-spacing:0;
+}
+.gusa__btn--film{
+  background:linear-gradient(180deg,#26262c 0%,#151518 100%);
+  border:1px solid #151518;color:#fff;
+  box-shadow:0 12px 24px -16px rgba(24,24,27,.6),inset 0 1px 0 rgba(255,255,255,.09);
+}
+.gusa__btn--film .gusa__mark{border:1px solid rgba(255,255,255,.42);color:#fff;padding-left:1px}
+.gusa__btn--film:hover{background:#2b2b31;border-color:#2b2b31}
+.gusa__btn--site .gusa__mark{border:1px solid #d4d4d8;color:var(--ink2);font-size:10px}
+.gusa__btn--site:hover .gusa__mark{border-color:var(--ink);color:var(--ink)}
+
 /* ── divider + business ── */
 .rule{border:0;border-top:1px solid var(--line);margin:34px 0 24px}
 .label{
@@ -206,9 +230,15 @@ img,svg{display:block}
   .rule{margin:30px 0 22px}
   .page__note{display:none}
 }
+@media (max-width:400px){
+  .gusa__btn{font-size:13px;padding:0 10px;gap:6px}
+  .gusa__mark{width:18px;height:18px}
+}
 @media (max-width:359px){
   .actions__half{grid-template-columns:1fr}
   .btn{font-size:13.5px}
+  .gusa__btn{font-size:12px;letter-spacing:.003em}
+  .gusa__mark{width:17px;height:17px}
   .biz__url{display:none}
 }
 
@@ -219,6 +249,8 @@ img,svg{display:block}
   .card{max-width:none;border:0;box-shadow:none;padding:24px;animation:none}
   .lang,.skip,.page__note{display:none}
   .btn{border-color:#18181b !important}
+  .gusa__btn--film{background:#fff !important;color:#18181b !important;box-shadow:none}
+  .gusa__btn--film .gusa__mark{border-color:#18181b !important;color:#18181b !important}
 }
 </style>
 </head>
@@ -268,6 +300,18 @@ img,svg{display:block}
         </a>
       </div>
     </div>
+
+    <section class="gusa" aria-labelledby="gusa-h">
+      <h2 class="label" id="gusa-h">SEBO GLOBAL USA</h2>
+      <div class="gusa__btns">
+        <a class="btn gusa__btn gusa__btn--film" href="https://youtu.be/Q6H8m_6H2XE" target="_blank" rel="noopener">
+          <span class="gusa__label" lang="en">SEBO GLOBAL USA — 40s Brand Film</span><span class="gusa__mark" aria-hidden="true">▶</span>
+        </a>
+        <a class="btn btn--line gusa__btn gusa__btn--site" href="https://seboglobalusa.com" target="_blank" rel="noopener">
+          <span class="gusa__label" lang="en">SEBO GLOBAL USA (6 Divisions)</span><span class="gusa__mark" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
 
     <hr class="rule">
 
