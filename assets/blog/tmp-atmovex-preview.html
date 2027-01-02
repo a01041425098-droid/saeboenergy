@@ -1,7 +1,0 @@
-<!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>ATMOVEX preview</title></head>
-<body style="margin:0;padding:16px;background:#ffffff"><div id="x">loading…</div>
-<script>
-var m = location.search.match(/i=(\d+)/); var i = m ? m[1] : '1';
-fetch('tmp-atmovex-body-' + i + '.txt?v=' + Date.now()).then(function(r){return r.text();}).then(function(t){document.getElementById('x').outerHTML=t;});
-</script></body></html>
