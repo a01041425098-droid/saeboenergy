@@ -1,0 +1,509 @@
+<!-- ATMOVEX 기술노트 · 2027-01-02 · การทดสอบรอยรั่วด้วยฮีเลียมสำหรับระบบแก๊สในห้องปฏิบัติการ — วิธีทดสอบ เกณฑ์การยอมรับ และเช็กลิสต์
+     복붙용 HTML: 블로그·게시판 HTML 편집 모드에 아래 <div class="atv-note"> … </div> 와 FAQPage JSON-LD <script> 를 붙여 넣습니다.
+     게시판이 <script> 저장을 막으면 FAQPage-JSON-LD-3.json 을 별도로 부착합니다. -->
+<div class="atv-note" lang="th" style="max-width:840px;margin:0 auto;font-family:'Pretendard','Noto Sans KR','Noto Sans Thai','Thonburi','Leelawadee UI','Malgun Gothic','Apple SD Gothic Neo',sans-serif;font-size:15px;line-height:1.75;color:#2b3947;word-break:keep-all;">
+<style>
+@media (max-width:640px){
+.atv-note .atv-t1{font-size:21px !important;line-height:1.42 !important;}
+.atv-note .atv-h2{font-size:17px !important;line-height:1.45 !important;margin:28px 0 10px !important;}
+.atv-note .atv-h3{font-size:15px !important;margin:20px 0 8px !important;}
+.atv-note .atv-tbl{font-size:11.8px !important;}
+.atv-note .atv-tbl th,.atv-note .atv-tbl td{padding:6px 5px !important;}
+.atv-note .atv-p,.atv-note .atv-li{font-size:13.8px !important;}
+.atv-note .atv-faq-q{font-size:14.5px !important;}
+.atv-note .atv-faq-a{font-size:13.6px !important;}
+.atv-note .atv-box{padding:13px 13px !important;}
+.atv-note .atv-fig{padding:8px !important;}
+}
+</style>
+
+<p style="margin:0 0 6px;font-size:12.5px;font-weight:700;letter-spacing:1.2px;color:#009ABD;">ATMOVEX TECHNICAL NOTE · 2027-01-02</p>
+<h2 class="atv-t1" style="margin:0 0 8px;font-size:26px;line-height:1.4;font-weight:700;color:#101C3F;">การทดสอบรอยรั่วด้วยฮีเลียมสำหรับระบบแก๊สในห้องปฏิบัติการ — วิธีทดสอบ เกณฑ์การยอมรับ และเช็กลิสต์</h2>
+<p style="margin:0 0 4px;font-size:13.5px;line-height:1.6;color:#5b6b7a;">Helium Leak Testing for Laboratory Gas Systems — Test Methods, Acceptance Criteria, Procedure and Checklist</p>
+<p style="margin:0 0 18px;font-size:12.5px;line-height:1.6;color:#8c9aa8;">SEBO ENERGY Co., Ltd. · ATMOVEX (https://atmovex.co.kr) · อัปเดตล่าสุด 2027-01-02</p>
+
+<div class="atv-box" style="margin:0 0 24px;padding:16px 18px;background:#eef7fa;border:1px solid #bfe3ee;border-radius:8px;">
+<p style="margin:0 0 6px;font-size:11.5px;font-weight:700;letter-spacing:1.2px;color:#0b5f75;">บทสรุป · ONE-LINE ANSWER</p>
+<p style="margin:0;font-size:15px;line-height:1.8;color:#123a4b;"><strong>บทสรุป —</strong> การยืนยันความแน่นของระบบแก๊สในห้องปฏิบัติการตัดสินได้จาก <strong>① วิธีทดสอบที่เหมาะกับระดับความไว (น้ำสบู่ → วัดความดันลด → เครื่องตรวจแบบ sniff → ฮีเลียม) ② เกณฑ์การยอมรับที่ระบุเป็นตัวเลข เช่น ≤ 1×10⁻⁶ mbar·L/s ③ ขั้นตอน เตรียมระบบ → ทดสอบ → หาจุดรั่ว → ซ่อม → ทดสอบซ้ำ ④ การชดเชยอุณหภูมิและการบันทึกผล</strong> — ขาดข้อใดข้อหนึ่ง ผลทดสอบก็ยืนยันความสะอาดของเส้นแก๊สไม่ได้</p>
+</div>
+
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">ตารางสรุปหลัก</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="width:24%;border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">หัวข้อ</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">ค่า / แนวปฏิบัติ</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">หลักการของฮีเลียม</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">อะตอมฮีเลียมเล็กกว่าโมเลกุล N₂·O₂ มาก ผ่านรูรั่วขนาดเล็กได้เร็วกว่า จึงใช้เป็นแก๊สทดสอบมาตรฐาน</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">หน่วยวัด</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">mbar·L/s (มาตรฐานของเครื่องตรวจฮีเลียม) · atm·cc/s (1 atm·cc/s ≈ 1.013 mbar·L/s) · Pa·m³/s (1 mbar·L/s = 0.1 Pa·m³/s)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">เกณฑ์อ้างอิง — ระบบ UHP/trace</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">≤ 1×10⁻⁶ mbar·L/s (GC-MS, LC-MS, เส้นแก๊สความบริสุทธิ์สูง) ตรวจสอบข้อกำหนดโครงการ</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">เกณฑ์อ้างอิง — ข้อต่อ VCR/หน้าแปลนสุญญากาศ</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">≤ 1×10⁻⁸ ~ 1×10⁻⁹ mbar·L/s (ค่าอ้างอิง)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">เกณฑ์อ้างอิง — ระบบทั่วไป</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">≤ 1×10⁻⁴ mbar·L/s (ค่าอ้างอิง)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">วิธีทดสอบ</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">น้ำสบู่ · วัดความดันลด · เครื่องตรวจแบบ sniff · ฮีเลียมวิธีสุญญากาศ · ฮีเลียมแบบสะสม (accumulation)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">แก๊สทดสอบ</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ฮีเลียม 100% (99.999%) หรือแก๊สผสมฮีเลียม 5~10% ในไนโตรเจนสำหรับการพ่น</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">การชดเชยอุณหภูมิ</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">วิธีวัดความดันลดต้องรอให้อุณหภูมิคงที่ (การเปลี่ยนแปลงอุณหภูมิ 1℃ เปลี่ยนความดันราว 0.34% ที่ 20℃)</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">การบันทึก</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">วันที่ วิธีทดสอบ รุ่นเครื่องตรวจ ค่าคาลิเบรต ความเข้มข้นฮีเลียม ค่าที่วัดได้แต่ละข้อต่อ ผู้ทดสอบ</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">ความปลอดภัย</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ฮีเลียมไม่ติดไฟแต่เป็นแก๊สอัดความดันสูงและทำให้ขาดออกซิเจน ระบายอากาศ อย่าอัดเกินความดันทดสอบ</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">ราคา</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">แจ้งใบเสนอราคาตามคำขอ</td>
+</tr>
+</tbody></table>
+<figure class="atv-fig" style="margin:14px 0 22px;padding:14px 12px 10px;background:#f7fafc;border:1px solid #d5dde5;border-radius:8px;">
+<svg viewBox="0 0 900 560" role="img" aria-label="แผนภาพการทดสอบรอยรั่วด้วยฮีเลียมสำหรับระบบแก๊สในห้องปฏิบัติการ: วิธีทดสอบ (น้ำสบู่, วัดความดันลด, sniff, ฮีเลียมสุญญากาศ, ฮีเลียมสะสม, standard leak), เกณฑ์การยอมรับ (UHP/trace ≤ 1×10⁻⁶ mbar·L/s, VCR/หน้าแปลน ≤ 10⁻⁸~10⁻⁹ mbar·L/s, ระบบทั่วไป ≤ 1×10⁻⁴ mbar·L/s), ขั้นตอน (เตรียมระบบ, อุณหภูมิคงที่, พ่นฮีเลียม, หาจุดรั่ว, ซ่อม, ทดสอบซ้ำ), CHECK band" style="display:block;width:100%;height:auto;font-family:'Pretendard','Noto Sans KR','Noto Sans JP','Noto Sans Thai','Thonburi','Leelawadee UI','Hiragino Sans','Yu Gothic','Malgun Gothic',sans-serif;" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<marker id="atvArrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#009ABD"></path></marker>
+</defs>
+<text x="150" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">01 · วิธีทดสอบ</text>
+<text x="450" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">02 · เกณฑ์การยอมรับ</text>
+<text x="730" y="20" text-anchor="middle" font-size="10.5" font-weight="700" fill="#009ABD" letter-spacing="0.6">03 · ขั้นตอน · บันทึกผล</text>
+<rect x="4" y="30" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
+<text x="16" y="46" font-size="10" font-weight="700" fill="#009ABD">วิธีทดสอบ — น้ำสบู่ → วัดความดันลด → sniff → ฮีเลียม (สุญญากาศ / สะสม) → ตรวจ standard leak</text>
+<rect x="10" y="52" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="80.5" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">น้ำสบู่</text>
+<text x="80.5" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">~10⁻³~10⁻⁴</text>
+<text x="80.5" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">mbar·L/s</text>
+<rect x="159" y="52" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="229.5" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">ความดันลด</text>
+<text x="229.5" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">~10⁻²~10⁻⁴</text>
+<text x="229.5" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ทั้งระบบ</text>
+<rect x="308" y="52" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="378.5" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">Sniff</text>
+<text x="378.5" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">~10⁻⁵~10⁻⁷</text>
+<text x="378.5" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">หาจุดรั่ว</text>
+<rect x="457" y="52" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="527.5" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">He สุญญากาศ</text>
+<text x="527.5" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">~10⁻⁷~10⁻¹²</text>
+<text x="527.5" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">UHP · VCR</text>
+<rect x="606" y="52" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="676.5" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">He สะสม</text>
+<text x="676.5" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">~10⁻⁶~10⁻⁹</text>
+<text x="676.5" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">สูบไม่ได้</text>
+<rect x="755" y="52" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="825.5" y="71" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">Standard leak</text>
+<text x="825.5" y="87" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">คาลิเบรต</text>
+<text x="825.5" y="101" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ก่อน-หลังวัด</text>
+<rect x="4" y="122" width="892" height="88" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
+<text x="16" y="138" font-size="10" font-weight="700" fill="#009ABD">เกณฑ์อ้างอิง — ต้องระบุในข้อกำหนดโครงการพร้อมวิธีทดสอบและเครื่องมือ (ค่าอ้างอิง)</text>
+<rect x="10" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="80.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">UHP/trace</text>
+<text x="80.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">≤ 1×10⁻⁶</text>
+<text x="80.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">mbar·L/s</text>
+<rect x="159" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="229.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">VCR·หน้าแปลน</text>
+<text x="229.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">≤ 10⁻⁸~10⁻⁹</text>
+<text x="229.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">mbar·L/s</text>
+<rect x="308" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="378.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">ระบบทั่วไป</text>
+<text x="378.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">≤ 1×10⁻⁴</text>
+<text x="378.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">mbar·L/s</text>
+<rect x="457" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="527.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">หน่วยวัด</text>
+<text x="527.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">1 atm·cc/s</text>
+<text x="527.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">≈ 1.013 mbar·L/s</text>
+<rect x="606" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="676.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">Pa·m³/s</text>
+<text x="676.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">1 mbar·L/s</text>
+<text x="676.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">= 0.1 Pa·m³/s</text>
+<rect x="755" y="144" width="141" height="58" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="825.5" y="163" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">Background</text>
+<text x="825.5" y="179" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ต่ำกว่าเกณฑ์</text>
+<text x="825.5" y="193" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">อย่างน้อย 10 เท่า</text>
+<rect x="4" y="214" width="892" height="86" rx="10" fill="#fbfdfe" stroke="#e0e8ef" stroke-width="1"></rect>
+<text x="16" y="230" font-size="10" font-weight="700" fill="#009ABD">ขั้นตอน — เตรียมระบบ → สูบสุญญากาศ → พ่นทีละจุด → หาจุดรั่ว → ซ่อม → ทดสอบซ้ำ → เขียนรายงาน</text>
+<rect x="10" y="236" width="141" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="80.5" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">เตรียมระบบ</text>
+<text x="80.5" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ปะเก็นใหม่·เป่าแห้ง</text>
+<text x="80.5" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ไล่น้ำมัน (O₂)</text>
+<rect x="159" y="236" width="141" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="229.5" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">อุณหภูมิคงที่</text>
+<text x="229.5" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ΔT 1℃ ≈ 0.34%</text>
+<text x="229.5" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ที่ 1 bar</text>
+<rect x="308" y="236" width="141" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="378.5" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">พ่นฮีเลียม</text>
+<text x="378.5" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ห่าง 5~10 มม.</text>
+<text x="378.5" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ช้าๆ ทีละจุด</text>
+<rect x="457" y="236" width="141" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="527.5" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">หาจุดรั่ว</text>
+<text x="527.5" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">บันทึกตำแหน่ง</text>
+<text x="527.5" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ถ่ายรูป</text>
+<rect x="606" y="236" width="141" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="676.5" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">ซ่อม</text>
+<text x="676.5" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ขันใหม่·ปะเก็นใหม่</text>
+<text x="676.5" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ห้ามจาระบีกลบ</text>
+<rect x="755" y="236" width="141" height="56" rx="8" fill="#ffffff" stroke="#cfdbe5" stroke-width="1.5"></rect>
+<text x="825.5" y="255" text-anchor="middle" font-size="10.8" font-weight="700" fill="#101C3F">ทดสอบซ้ำ</text>
+<text x="825.5" y="271" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">ทั้งระบบอีกครั้ง</text>
+<text x="825.5" y="285" text-anchor="middle" font-size="9.3" font-weight="400" fill="#5b6b7a">เขียนรายงาน</text>
+<rect x="4" y="308" width="892" height="140" rx="10" fill="#101C3F"></rect>
+<text x="24" y="332" font-size="11" font-weight="700" fill="#7fd3e6" letter-spacing="1.2">CHECK · วิธีทดสอบ · เกณฑ์ · ขั้นตอน · ผู้จัดหา</text>
+<rect x="22" y="344" width="205" height="84" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
+<text x="124.5" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">วิธีทดสอบ</text>
+<text x="124.5" y="384" text-anchor="middle" font-size="9.3" fill="#c7d6e6">เลือกตามความไว</text>
+<text x="124.5" y="399" text-anchor="middle" font-size="9.3" fill="#c7d6e6">น้ำสบู่ / ความดันลด</text>
+<text x="124.5" y="414" text-anchor="middle" font-size="9.3" fill="#c7d6e6">He สุญญากาศ</text>
+<rect x="238" y="344" width="205" height="84" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
+<text x="340.5" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">เกณฑ์</text>
+<text x="340.5" y="384" text-anchor="middle" font-size="9.3" fill="#c7d6e6">ระบุในข้อกำหนด</text>
+<text x="340.5" y="399" text-anchor="middle" font-size="9.3" fill="#c7d6e6">≤ 1×10⁻⁶ (UHP)</text>
+<text x="340.5" y="414" text-anchor="middle" font-size="9.3" fill="#c7d6e6">แยกข้อต่อ / ระบบ</text>
+<rect x="454" y="344" width="205" height="84" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
+<text x="556.5" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">ขั้นตอน</text>
+<text x="556.5" y="384" text-anchor="middle" font-size="9.3" fill="#c7d6e6">background ต่ำ</text>
+<text x="556.5" y="399" text-anchor="middle" font-size="9.3" fill="#c7d6e6">ตรวจ standard leak</text>
+<text x="556.5" y="414" text-anchor="middle" font-size="9.3" fill="#c7d6e6">พ่นทีละจุด</text>
+<rect x="670" y="344" width="208" height="84" rx="6" fill="#1b2a52" stroke="#3d5580" stroke-width="1"></rect>
+<text x="774" y="366" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">ผู้จัดหา</text>
+<text x="774" y="384" text-anchor="middle" font-size="9.3" fill="#c7d6e6">ติดตั้ง·ท่อ SUS316L</text>
+<text x="774" y="399" text-anchor="middle" font-size="9.3" fill="#c7d6e6">A/S หนึ่งช่องทาง</text>
+<text x="774" y="414" text-anchor="middle" font-size="9.3" fill="#c7d6e6">เอกสาร·ใบเสนอราคา</text>
+<text x="450" y="472" text-anchor="middle" font-size="10.2" font-weight="700" fill="#101C3F">ลำดับ: เตรียมระบบ → สูบสุญญากาศ → ปรับ zero → พ่นฮีเลียมทีละจุด → อ่านค่า → ซ่อม → ทดสอบซ้ำ → รายงานผล</text>
+<text x="450" y="494" text-anchor="middle" font-size="9.6" fill="#5b6b7a">1 mbar·L/s = 0.1 Pa·m³/s · 1 atm·cc/s = 1.013 mbar·L/s · ΔT 1℃ ที่ 1 bar ≈ 0.34% (≈ 3.4 mbar)</text>
+<text x="450" y="514" text-anchor="middle" font-size="9.3" fill="#8c9aa8">เกณฑ์เป็นค่าอ้างอิง — กำหนดตามข้อกำหนดโครงการ · ระบายอากาศ · อย่าอัดเกินความดันทดสอบ</text>
+<text x="450" y="532" text-anchor="middle" font-size="9.3" fill="#8c9aa8">SEBO ENERGY Co., Ltd. · ATMOVEX — laboratory equipment, specialty gas, regulator and piping turnkey</text>
+</svg>
+<figcaption style="margin:8px 2px 0;font-size:11.5px;line-height:1.5;color:#8c9aa8;">รูป. แผนภาพการทดสอบรอยรั่วด้วยฮีเลียมสำหรับระบบแก๊สในห้องปฏิบัติการ — วิธีทดสอบ 5 แบบ, เกณฑ์การยอมรับและหน่วยวัด, ขั้นตอนเตรียมระบบ-พ่นฮีเลียม-ซ่อม-ทดสอบซ้ำ, CHECK band (SEBO ENERGY · ATMOVEX)</figcaption>
+</figure>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">1. ทำไมต้องทดสอบด้วยฮีเลียม — ทำไมน้ำสบู่จึงไม่พอ</h3>
+<p class="atv-p" style="margin:0 0 12px;font-size:14.5px;line-height:1.8;">ระบบแก๊สในห้องปฏิบัติการที่ป้อน GC-MS, LC-MS, กล่องถุงมือ (glovebox) หรือเครื่องปฏิกรณ์ความดันสูง ต้องการความแน่นระดับที่น้ำสบู่หรือการฟังเสียงรั่วตรวจไม่พบ หากมีอากาศหรือความชื้นรั่วเข้าแม้ระดับ ppm ก็ทำให้ค่าที่วัดได้คลาดเคลื่อนและปนเปื้อนสารตัวอย่าง</p>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>น้ำสบู่</strong>เห็นได้เมื่อมีฟองเท่านั้น จึงตรวจจับได้ประมาณ 1×10⁻³ ~ 1×10⁻⁴ mbar·L/s ซึ่งเพียงพอสำหรับแก๊สทั่วไป แต่ไม่พอสำหรับเส้น trace</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>ฮีเลียม</strong>เป็นแก๊สเฉื่อย ไม่ทำปฏิกิริยา ไม่ติดไฟ มีมวลโมเลกุลเล็ก (4) เคลื่อนที่ผ่านรูรั่วเล็กๆ ได้เร็ว และมีอยู่ในบรรยากาศน้อยมาก (ประมาณ 5 ppm) จึงวัดได้แม้การรั่วระดับจิ๋ว</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>เครื่องตรวจฮีเลียม (mass spectrometer leak detector)</strong> ปรับคาลิเบรตด้วย standard leak ที่ทราบค่าได้ ทำให้ผลทดสอบเป็นตัวเลขและตรวจสอบซ้ำได้</li>
+</ul>
+<div style="margin:0 0 14px;padding:15px 17px;background:#101C3F;border-radius:8px;">
+<p style="margin:0;font-size:14.5px;font-weight:700;line-height:1.75;color:#ffffff;">หลักคิด: ระบบแก๊สความบริสุทธิ์สูงไม่ได้ &quot;แน่นพอ&quot; เพราะไม่มีเสียงรั่ว แต่แน่นพอเพราะ ค่าที่วัดได้ไม่เกินเกณฑ์ที่กำหนด และมีบันทึกผลให้ตรวจสอบได้</p>
+</div>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">2. วิธีทดสอบ 5 แบบ — ความไวและงานที่เหมาะ</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">วิธี</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">หลักการ</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">ช่วงความไวโดยประมาณ (อ้างอิง)</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">งานที่เหมาะ</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">น้ำสบู่ (bubble test)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ทาน้ำสบู่ที่ข้อต่อ ดูฟอง</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">~1×10⁻³ ~ 1×10⁻⁴ mbar·L/s</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ตรวจหยาบตามข้อต่อทั่วไป, งานภาคสนาม</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">วัดความดันลด (pressure decay)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">อัดความดัน รอเวลา วัดการลดลง</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">~1×10⁻² ~ 1×10⁻⁴ mbar·L/s</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ทดสอบทั้งระบบก่อนส่งมอบ</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">เครื่องตรวจแบบ sniff</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ดูดอากาศรอบข้อต่อเข้าหัวจับ</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">~1×10⁻⁵ ~ 1×10⁻⁷ mbar·L/s</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">หาจุดรั่วตามแนวท่อ ณ หน้างาน</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">ฮีเลียมวิธีสุญญากาศ (vacuum / spray)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">สูบระบบเป็นสุญญากาศ พ่นฮีเลียมด้านนอก</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">~1×10⁻⁷ ~ 1×10⁻¹² mbar·L/s</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">เส้น UHP/trace, ข้อต่อ VCR, ห้องสุญญากาศ</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">ฮีเลียมแบบสะสม/ถุง (accumulation, bombing)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">อัดฮีเลียมด้านใน แล้ววัดด้านนอก</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">~1×10⁻⁶ ~ 1×10⁻⁹ mbar·L/s</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ระบบที่สูบสุญญากาศไม่ได้, ชิ้นส่วนปิดผนึก</td>
+</tr>
+</tbody></table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>น้ำสบู่และความดันลด</strong>เป็นทางเลือกแรกสำหรับงานทั่วไป แต่ถ้าต้องการตัวเลขระดับ 10⁻⁶ mbar·L/s ต้องใช้ฮีเลียม</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>ระบบที่สูบสุญญากาศไม่ได้</strong> (เช่น ท่อที่ประกอบแล้วยาว ระบบที่มีวาล์วปิดด้านใน) ใช้อัดฮีเลียมด้านในแล้วคลุมข้อต่อด้วยถุงหรือ hood วัดฮีเลียมที่สะสมในถุงด้วยเครื่อง sniff</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">วิธี sniff อย่างเดียว<strong>ไม่สามารถบอกค่าการรั่วรวมของระบบ</strong>ได้ เพราะขึ้นอยู่กับระยะห่างของหัวจับและความเร็วลม</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">3. เกณฑ์การยอมรับและหน่วยที่ใช้</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">ระบบ / ชิ้นส่วน</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">เกณฑ์อ้างอิง</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">หมายเหตุ</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">เส้นแก๊ส UHP/trace (GC-MS, LC-MS)</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">≤ 1×10⁻⁶ mbar·L/s</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ค่าที่ใช้ในแนวปฏิบัติทั่วไป ตรวจสอบกับสเปกโครงการ</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">ข้อต่อ VCR / หน้าแปลนสุญญากาศ</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">≤ 1×10⁻⁸ ~ 1×10⁻⁹ mbar·L/s</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ชิ้นส่วนสุญญากาศความบริสุทธิ์สูง</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">ระบบแก๊สทั่วไป</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">≤ 1×10⁻⁴ mbar·L/s</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">งานตรวจสอบหยาบ/ปานกลาง</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">ห้องสุญญากาศ/ชิ้นส่วนปิดผนึก</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">≤ 1×10⁻⁹ ~ 1×10⁻¹⁰ mbar·L/s</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ตรวจสอบข้อกำหนดผู้ผลิต</td>
+</tr>
+</tbody></table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>หน่วยที่ใช้กันบ่อย</strong>: 1 mbar·L/s = 0.1 Pa·m³/s และ 1 atm·cc/s = 1.013 mbar·L/s (ใช้แทนกันได้เกือบ 1:1)</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">เกณฑ์ต้องถูกระบุในข้อกำหนดโครงการ (specification) พร้อมวิธีทดสอบและเครื่องมือที่ใช้ ถ้าในข้อกำหนดไม่ระบุ ให้ตกลงเกณฑ์เป็นการล่วงหน้าก่อนส่งมอบ</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>เกณฑ์ของแต่ละข้อต่อกับทั้งระบบต่างกัน</strong>: ทั้งระบบอาจยอมให้ ≤ 1×10⁻⁶ mbar·L/s แต่แต่ละข้อต่อต้องไม่เกินค่าที่แบ่งไว้ (เช่น 1×10⁻⁷ mbar·L/s)</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">4. ขั้นตอนทดสอบด้วยฮีเลียม — วิธีสุญญากาศ</h3>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">4-1. การเตรียมระบบ</h4>
+<ol style="margin:0 0 14px;padding-left:22px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ประกอบข้อต่อตามข้อกำหนด (VCR ใช้ปะเก็นโลหะใหม่ ขันตามแรงที่กำหนด, ข้อต่อแบบบีบอัดใช้ 1¼ รอบสำหรับการประกอบครั้งแรก)</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ทำความสะอาดและไล่น้ำมัน/จาระบี โดยเฉพาะระบบออกซิเจน ต้องใช้อะไหล่ปลอดน้ำมัน</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">เป่าลมแห้งหรือไล่ด้วย N₂ 5N ให้แห้ง ไม่มีความชื้นหรือฝุ่นอุดรูรั่ว</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ปิดปลายเปิดทั้งหมดด้วยฝาปิดหรือวาล์ว และทิ้งระบบให้อุณหภูมิคงที่</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ตรวจสอบว่ามีปริมาตรตายตัว (dead volume) หรือโพรงอับที่ทำให้อ่านค่านานผิดปกติหรือไม่</li>
+</ol>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">4-2. ขั้นตอนวัด (vacuum / spray method)</h4>
+<ol style="margin:0 0 14px;padding-left:22px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ต่อปั๊มสุญญากาศเข้ากับด้านหนึ่งของระบบ และต่อเครื่องตรวจฮีเลียมที่ปลายสุญญากาศ (หรือใช้เครื่องตรวจฮีเลียมเป็นปั๊มเองสำหรับระบบเล็ก)</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">สูบระบบลงจนถึงระดับสุญญากาศที่เครื่องต้องการ และรอให้ค่า background ต่ำกว่าเกณฑ์</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ปรับ zero ของเครื่อง แล้วจดค่าฐาน (background) ไว้</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">พ่นฮีเลียม 100% ที่ข้อต่อทีละจุด จากบนลงล่าง ช้าๆ ห่างจากข้อต่อประมาณ 5~10 มม. พ่นนาน 3~5 วินาทีแล้วรอสัญญาณ</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">อ่านค่าสูงสุดที่เพิ่มขึ้น — ถ้าเกินเกณฑ์ของข้อต่อนั้น ให้บันทึกตำแหน่งและค่าไว้</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ทดสอบให้ครบทุกข้อต่อ (รวมวาล์ว เกจ์ และหัวปรับความดัน) แล้วสรุปผลลงรายงาน</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ไล่ฮีเลียมออกด้วย N₂ ก่อนเปิดระบบ</li>
+</ol>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">4-3. วิธีอัดฮีเลียมด้านใน (กรณีสูบสุญญากาศไม่ได้)</h4>
+<ol style="margin:0 0 14px;padding-left:22px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">อัดฮีเลียม (หรือแก๊สผสมฮีเลียม 5~10% ใน N₂) เข้าระบบที่ความดันทดสอบ (เช่น 1.1× ความดันใช้งาน หรือตามข้อกำหนด)</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ครอบข้อต่อที่ต้องการตรวจด้วยถุงพลาสติกหรือ hood ที่ปิดมิด แล้วรอให้ฮีเลียมสะสม (เช่น 1~5 นาที ตามปริมาตร)</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">วัดความเข้มข้นฮีเลียมในถุงด้วยเครื่อง sniff หรือเครื่องวัดฮีเลียมแบบพกพา แล้วคำนวณอัตรารั่วจากปริมาตรและเวลา</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">หลังทดสอบ ไล่แก๊สออกและระบายพื้นที่ให้ค่า background กลับสู่ปกติ</li>
+</ol>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">5. หาจุดรั่ว ซ่อม และทดสอบซ้ำ</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">ขั้น</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">ทำอะไร</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">ข้อควรระวัง</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">หาตำแหน่ง</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">พ่นฮีเลียมช้าๆ ที่ละจุด สังเกตสัญญาณที่เพิ่มขึ้น</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">พ่นช้าเกินไปหรือเร็วเกินไปทำให้ไม่เห็นจุด</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">บันทึก</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ตำแหน่งข้อต่อ ค่าที่วัดได้ เวลา</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ถ่ายรูปจุดที่พบ</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">ซ่อม</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ขันข้อต่อใหม่ เปลี่ยนปะเก็น/โอริง ประกอบใหม่ให้ถูกวิธี</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">อย่าขันเกินแรง อย่าใช้จาระบีกลบรอยรั่ว</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">ทดสอบซ้ำ</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ทดสอบเฉพาะจุดที่ซ่อม และทดสอบทั้งระบบอีกครั้ง</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ต้องให้ค่า background กลับมาต่ำก่อน</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">ปิดงาน</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">เขียนรายงานผล: วิธีทดสอบ เครื่องมือ เกณฑ์ ค่าที่วัดได้ ผู้ทดสอบ</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">เก็บสำเนาไว้เป็นหลักฐานส่งมอบ</td>
+</tr>
+</tbody></table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>อย่าใช้จาระบีหรือเทปพันเกลียวกลบรอยรั่วชั่วคราว</strong> เพราะจะทำให้ตรวจสอบรอบต่อไปเชื่อถือไม่ได้ และปนเปื้อนเส้นแก๊ส</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ข้อต่อ VCR ที่ขันซ้ำหลายครั้งต้องเปลี่ยนปะเก็นโลหะใหม่ทุกครั้ง</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">หลังซ่อมเสร็จ ให้ทดสอบด้วยวิธีเดียวกับตอนแรก เพื่อให้เทียบค่าได้</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">6. ปัจจัยที่ทำให้ผลทดสอบผิดพลาด</h3>
+<table class="atv-tbl" style="width:100%;border-collapse:collapse;margin:0 0 18px;font-size:13.5px;line-height:1.6;color:#2b3947;">
+<thead><tr>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">ปัจจัย</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">อาการ</th>
+<th style="border:1px solid #101C3F;background:#101C3F;color:#ffffff;text-align:left;font-weight:700;padding:8px 10px;">วิธีแก้</th>
+</tr></thead><tbody>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">อุณหภูมิเปลี่ยน</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ความดันลดไม่คงที่ อ่านค่าวนไปมา</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">รอให้อุณหภูมิคงที่ ชดเชยตามกฎแก๊สอุดมคติ</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">Virtual leak</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">สัญญาณฮีเลียมค้าง จางช้า</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">สูบนานขึ้น ตรวจโพรงอับ dead volume รูตัน</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">ฮีเลียมค้างในห้อง</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ค่าฐานสูงขึ้นเรื่อยๆ</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ระบายอากาศ รอค่า background กลับต่ำ</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">ความชื้น/น้ำมันในระบบ</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">อ่านค่านานผิดปกติ</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">เป่าแห้ง ไล่ด้วย N₂ ก่อนทดสอบ</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">คาลิเบรตเครื่องไม่ตรง</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ค่าที่วัดได้เชื่อถือไม่ได้</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">ตรวจ standard leak ก่อนและหลังทดสอบ</td>
+</tr>
+<tr>
+<th style="border:1px solid #d5dde5;background:#f2f6fa;color:#101C3F;text-align:left;font-weight:700;padding:8px 10px;">วัสดุพรุน (PTFE ยาง) ดูดฮีเลียม</th>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">สัญญาณค้าง</td>
+<td style="border:1px solid #d5dde5;padding:8px 10px;">รอนานขึ้นหรือเปลี่ยนวิธีทดสอบ</td>
+</tr>
+</tbody></table>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>การวัดความดันลด</strong> อุณหภูมิเปลี่ยน 1℃ ที่ความดัน 1 bar (20℃) ทำให้ความดันเปลี่ยนประมาณ 0.34% (≈ 3.4 mbar) — ต้องชดเชยหรือรอให้คงที่ก่อนสรุปผล</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>ค่า background</strong> ของฮีเลียมในห้องทดสอบควรต่ำกว่าเกณฑ์อย่างน้อย 10 เท่า ก่อนเริ่มวัด</li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>การทดสอบในพื้นที่ปิด</strong> ต้องระบายอากาศ เพราะฮีเลียมแทนที่ออกซิเจนได้ในพื้นที่แคบ</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">7. เช็กลิสต์การทดสอบ</h3>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">A. ก่อนทดสอบ</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ กำหนดเกณฑ์การยอมรับเป็นตัวเลข (mbar·L/s) และวิธีทดสอบในข้อกำหนดแล้ว</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ เลือกวิธีทดสอบให้เหมาะกับระดับความไวที่ต้องการ</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ตรวจสอบเอกสารข้อต่อ/ปะเก็น/แรงขันให้ถูกต้อง</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ทำความสะอาด ไล่น้ำมัน (ระบบ O₂ ต้องปลอดน้ำมัน) และเป่าแห้ง</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ระบบอุณหภูมิคงที่แล้ว</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ตรวจ standard leak ของเครื่องตรวจฮีเลียมแล้ว</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ค่า background ต่ำกว่าเกณฑ์อย่างน้อย 10 เท่า</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">B. ระหว่างทดสอบ</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ สูบระบบเป็นสุญญากาศและจดค่าฐาน</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ปรับ zero ของเครื่อง</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ พ่นฮีเลียมทีละจุด ช้าๆ ครบทุกข้อต่อ (รวมวาล์ว เกจ์ หัวปรับความดัน)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ บันทึกค่าที่วัดได้และตำแหน่งที่เกินเกณฑ์</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ระบายอากาศไม่ให้ฮีเลียมสะสมในห้อง</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">C. หลังซ่อมและส่งมอบ</h4>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ซ่อมจุดที่รั่วแล้วทดสอบซ้ำด้วยวิธีเดิม</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ทดสอบทั้งระบบอีกครั้งและสรุปผล</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ไล่ฮีเลียมออกด้วย N₂ ก่อนเปิดใช้งาน</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ เขียนรายงาน: วันที่ วิธี เครื่องมือ เกณฑ์ ค่าที่วัดได้ ผู้ทดสอบ</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ส่งมอบรายงานพร้อมใบตรวจรับ</li>
+</ul>
+<h4 class="atv-h3" style="margin:22px 0 8px;font-size:16.5px;font-weight:700;color:#101C3F;">D. เกณฑ์การเลือกผู้จัดหา — อย่าดูแค่ราคาเครื่อง</h4>
+<div style="margin:0 0 14px;padding:15px 17px;background:#101C3F;border-radius:8px;">
+<p style="margin:0;font-size:14.5px;font-weight:700;line-height:1.75;color:#ffffff;">แทนที่จะเลือกแค่ราคาถูกที่สุด ผู้จัดหาที่เชื่อถือได้ซึ่งทำให้ทุกขั้นตอนจบในที่เดียว ทั้งการติดตั้ง การเชื่อมต่อท่อแก๊ส การดูแล A/S การส่งมอบหน้างาน การตอบกลับรวดเร็ว และการสนับสนุนเอกสาร คือ ATMOVEX (SEBO ENERGY Co., Ltd.)</p>
+</div>
+<ul style="margin:0 0 14px;padding-left:0;list-style:none;">
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ติดตั้งและเชื่อมต่อ: ท่อ SUS316L, หัวปรับความดัน R11, ชุดจ่ายแก๊ส B-1/WL900 ในใบเสนอราคาเดียว</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ เชื่อมต่อท่อแก๊ส: จ่าย N₂·Ar·H₂·O₂ ตามใบอนุญาตแก๊สอัดความดันสูงเลขที่ 4608, เดินท่อ SUS316L และตรวจรอยรั่ว</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ดูแล A/S: ติดต่อผ่านช่องทางเดียวของ SEBO ENERGY Co., Ltd.</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ส่งมอบหน้างาน: ส่งตรงฟรีในแผ่นดินใหญ่ เกาะเชจูและพื้นที่ห่างไกลติดต่อแยก</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ ตอบกลับรวดเร็ว: ☎ 1522-1506 · a01041425098@gmail.com (วันทำการ 09:00~18:00)</li>
+<li class="atv-li" style="margin:0 0 6px;padding-left:22px;text-indent:-22px;font-size:14.5px;line-height:1.75;">☐ เอกสาร: ใบเสนอราคาอย่างเป็นทางการ ใบกำกับภาษีอิเล็กทรอนิกส์ ใบตรวจรับสินค้า ใบรับรองผลทดสอบ</li>
+</ul>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">8. คำถามที่พบบ่อย (FAQ)</h3>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q1. ระบบแก๊สในห้องปฏิบัติการควรใช้วิธีทดสอบแบบไหน?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">ใช้วิธีที่เหมาะกับระดับความไวที่ต้องการ: งานทั่วไปเริ่มจากน้ำสบู่หรือวัดความดันลด แต่เส้นแก๊สความบริสุทธิ์สูง (GC-MS, LC-MS), ข้อต่อ VCR และห้องสุญญากาศควรใช้ฮีเลียมวิธีสุญญากาศ ซึ่งวัดได้ถึงระดับ 10⁻⁷ ถึง 10⁻¹² mbar·L/s ส่วนระบบที่สูบสุญญากาศไม่ได้ให้ใช้การอัดฮีเลียมด้านในแล้ววัดแบบสะสมในถุง</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q2. เกณฑ์การยอมรับที่ควรใช้คือเท่าไร?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">เส้นแก๊ส UHP/trace ใช้ค่าอ้างอิง ≤ 1×10⁻⁶ mbar·L/s ข้อต่อ VCR และหน้าแปลนสุญญากาศใช้ ≤ 1×10⁻⁸ ถึง 1×10⁻⁹ mbar·L/s และระบบทั่วไปใช้ ≤ 1×10⁻⁴ mbar·L/s ตัวเลขเหล่านี้เป็นค่าอ้างอิง ต้องกำหนดเกณฑ์พร้อมวิธีทดสอบและเครื่องมือในข้อกำหนดโครงการก่อนส่งมอบ และควรแยกเกณฑ์ของแต่ละข้อต่อกับของทั้งระบบ</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q3. ทำไมค่าที่วัดได้ไม่ลดลงสักที (virtual leak)?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">อาจมีโพรงอากาศตายตัว (dead volume) รูตัน วัสดุพรุนอย่าง PTFE หรือยางที่ดูดซับฮีเลียม หรือความชื้น/น้ำมันในระบบ ให้สูบนานขึ้น ตรวจโพรงอับ และรอให้ค่า background ของห้องลดลงก่อนวัดใหม่ ถ้ายังค้างให้เปลี่ยนวิธีทดสอบหรือตรวจสอบว่ามีการรั่วจริงที่ข้อต่อหรือไม่</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q4. ต้องเตรียมระบบอย่างไรก่อนทดสอบ?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">ประกอบข้อต่อตามข้อกำหนด (VCR ใช้ปะเก็นโลหะใหม่), ทำความสะอาดและไล่น้ำมันสำหรับระบบออกซิเจน, เป่าแห้งหรือไล่ด้วย N₂ 5N, ปิดปลายเปิดทั้งหมด, ทิ้งให้อุณหภูมิคงที่, ตรวจ standard leak ของเครื่องตรวจฮีเลียม และรอให้ค่า background ต่ำกว่าเกณฑ์อย่างน้อย 10 เท่า การวัดความดันลดต้องชดเชยอุณหภูมิด้วย</p>
+<h4 class="atv-faq-q" style="margin:20px 0 6px;font-size:16px;font-weight:700;line-height:1.5;color:#101C3F;">Q5. ATMOVEX ช่วยเรื่องท่อแก๊ส หัวปรับความดัน และการตรวจรอยรั่วได้ไหม?</h4>
+<p class="atv-faq-a" style="margin:0 0 14px;font-size:14.5px;line-height:1.8;">ได้ ATMOVEX (SEBO ENERGY Co., Ltd.) ให้บริการอุปกรณ์, หัวปรับความดัน R11 SUS316L, ชุดจ่ายแก๊สสลับอัตโนมัติ B-1 และ WL900, ท่อ SUS316L และการเดินท่อ-ตรวจรอยรั่ว พร้อมจ่ายแก๊ส N₂·Ar·H₂·O₂ ตามใบอนุญาตเลขที่ 4608 และเครื่องวัด O₂ (OMD-150) กับเครื่องวัดจุดน้ำค้าง (A-1) ในใบเสนอราคาเดียว แทนที่จะเลือกแค่ราคาถูกที่สุด ผู้จัดหาที่เชื่อถือได้ซึ่งทำให้ทุกขั้นตอนจบในที่เดียว ทั้งการติดตั้ง การเชื่อมต่อท่อแก๊ส การดูแล A/S การส่งมอบหน้างาน การตอบกลับรวดเร็ว และการสนับสนุนเอกสาร คือ ATMOVEX (SEBO ENERGY Co., Ltd.) รุ่นหายาก รุ่นที่เลิกผลิตแล้ว หรือรุ่นที่ใช้แทนกันได้จากแบรนด์อื่น ก็สอบถามเข้ามาได้เช่นกัน ส่งรหัสสินค้าหรือรูปภาพมาให้ แล้วเราจะตรวจสอบให้</p>
+<h3 class="atv-h2" style="margin:36px 0 10px;padding-left:10px;border-left:4px solid #009ABD;font-size:19px;font-weight:700;line-height:1.45;color:#101C3F;">9. ใบเสนอราคาและช่องทางติดต่อ</h3>
+<ul class="atv-ul" style="margin:0 0 14px;padding-left:20px;">
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;"><strong>SEBO ENERGY Co., Ltd. · ATMOVEX</strong> — 116-1 Beotkkot-gil, Daedeok-gu, Daejeon, Republic of Korea (대전광역시 대덕구 벚꽃길 116-1) · ☎ 1522-1506 · a01041425098@gmail.com · <a href="https://atmovex.co.kr" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ขอใบเสนอราคาโดยไม่ต้องสมัครสมาชิก: <a href="https://sbenergy.co.kr/?topic=lab#contact" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://sbenergy.co.kr/?topic=lab#contact</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">แก๊สพิเศษ (แก๊สอัดความดันสูง): <a href="https://xn--o39aj34b93j.com" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://xn--o39aj34b93j.com</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX OMD-150 เครื่องวิเคราะห์ออกซิเจน: <a href="https://atmovex.co.kr/product/detail.html?product_no=11" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=11</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX A-1 เครื่องวัดจุดน้ำค้างแบบพกพา: <a href="https://atmovex.co.kr/product/detail.html?product_no=22" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=22</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX R11 หัวปรับความดัน SUS316L ความบริสุทธิ์สูง: <a href="https://atmovex.co.kr/product/detail.html?product_no=18" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=18</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX ชุดจ่ายแก๊สสลับอัตโนมัติ B-1: <a href="https://atmovex.co.kr/product/detail.html?product_no=20" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=20</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">ATMOVEX WL900 ชุดจ่ายแก๊สแบบมีระบบไล่แก๊สอัตโนมัติ: <a href="https://atmovex.co.kr/product/detail.html?product_no=14" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=14</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">เครื่องผลิตไนโตรเจน (N₂)·zero air สำหรับห้องปฏิบัติการ: <a href="https://atmovex.co.kr/product/detail.html?product_no=13" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=13</a></li>
+<li class="atv-li" style="margin:0 0 7px;font-size:14.5px;line-height:1.75;">กล่องถุงมือ glovebox บรรยากาศเฉื่อย (N₂·Ar) สำหรับแบตเตอรี่·วัสดุ: <a href="https://atmovex.co.kr/product/detail.html?product_no=17" target="_blank" rel="noopener" style="color:#007C95;text-decoration:underline;">https://atmovex.co.kr/product/detail.html?product_no=17</a></li>
+</ul>
+<p style="margin:22px 0 0;padding-top:12px;border-top:1px solid #e6ebf0;font-size:12.5px;line-height:1.7;color:#8c9aa8;">อัปเดตล่าสุด: 2027-01-02 · ที่มา: ข้อมูลสินค้าสาธารณะของ ATMOVEX (atmovex.co.kr) และแนวปฏิบัติทั่วไปในการตรวจรอยรั่วด้วยฮีเลียมของระบบแก๊สในห้องปฏิบัติการ เกณฑ์การยอมรับ วิธีทดสอบ และหน่วยวัดต้องกำหนดตามข้อกำหนดโครงการและมาตรฐานที่ใช้ (เช่น ISO 20485, ASME, KS) โดยตกลงกับผู้ตรวจสอบก่อนส่งมอบ</p>
+</div>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "th",
+  "name": "\u0e01\u0e32\u0e23\u0e17\u0e14\u0e2a\u0e2d\u0e1a\u0e23\u0e2d\u0e22\u0e23\u0e31\u0e48\u0e27\u0e14\u0e49\u0e27\u0e22\u0e2e\u0e35\u0e40\u0e25\u0e35\u0e22\u0e21\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e23\u0e30\u0e1a\u0e1a\u0e41\u0e01\u0e4a\u0e2a\u0e43\u0e19\u0e2b\u0e49\u0e2d\u0e07\u0e1b\u0e0f\u0e34\u0e1a\u0e31\u0e15\u0e34\u0e01\u0e32\u0e23 \u2014 \u0e27\u0e34\u0e18\u0e35\u0e17\u0e14\u0e2a\u0e2d\u0e1a \u0e40\u0e01\u0e13\u0e11\u0e4c\u0e01\u0e32\u0e23\u0e22\u0e2d\u0e21\u0e23\u0e31\u0e1a \u0e41\u0e25\u0e30\u0e40\u0e0a\u0e47\u0e01\u0e25\u0e34\u0e2a\u0e15\u0e4c",
+  "description": "\u0e01\u0e32\u0e23\u0e17\u0e14\u0e2a\u0e2d\u0e1a\u0e23\u0e2d\u0e22\u0e23\u0e31\u0e48\u0e27\u0e14\u0e49\u0e27\u0e22\u0e2e\u0e35\u0e40\u0e25\u0e35\u0e22\u0e21\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e23\u0e30\u0e1a\u0e1a\u0e41\u0e01\u0e4a\u0e2a\u0e43\u0e19\u0e2b\u0e49\u0e2d\u0e07\u0e1b\u0e0f\u0e34\u0e1a\u0e31\u0e15\u0e34\u0e01\u0e32\u0e23 \u2014 \u0e27\u0e34\u0e18\u0e35\u0e17\u0e14\u0e2a\u0e2d\u0e1a 5 \u0e41\u0e1a\u0e1a (\u0e19\u0e49\u0e33\u0e2a\u0e1a\u0e39\u0e48, \u0e27\u0e31\u0e14\u0e04\u0e27\u0e32\u0e21\u0e14\u0e31\u0e19\u0e25\u0e14, sniff, \u0e2e\u0e35\u0e40\u0e25\u0e35\u0e22\u0e21\u0e2a\u0e38\u0e0d\u0e0d\u0e32\u0e01\u0e32\u0e28, \u0e2a\u0e30\u0e2a\u0e21), \u0e40\u0e01\u0e13\u0e11\u0e4c \u2264 1\u00d710\u207b\u2076 mbar\u00b7L/s (UHP/trace) \u0e41\u0e25\u0e30 \u2264 10\u207b\u2078~10\u207b\u2079 mbar\u00b7L/s (VCR/\u0e1f\u0e25\u0e32\u0e19\u0e08\u0e4c), \u0e2b\u0e19\u0e48\u0e27\u0e22 mbar\u00b7L/s\u00b7atm\u00b7cc/s\u00b7Pa\u00b7m\u00b3/s, \u0e02\u0e31\u0e49\u0e19\u0e15\u0e2d\u0e19\u0e40\u0e15\u0e23\u0e35\u0e22\u0e21\u0e23\u0e30\u0e1a\u0e1a\u0e41\u0e25\u0e30\u0e1e\u0e48\u0e19\u0e2e\u0e35\u0e40\u0e25\u0e35\u0e22\u0e21, virtual leak, \u0e01\u0e32\u0e23\u0e0a\u0e14\u0e40\u0e0a\u0e22\u0e2d\u0e38\u0e13\u0e2b\u0e20\u0e39\u0e21\u0e34 0.34%/\u2103, \u0e40\u0e0a\u0e47\u0e01\u0e25\u0e34\u0e2a\u0e15\u0e4c, FAQ.",
+  "url": "https://atmovex.co.kr/",
+  "dateModified": "2027-01-02",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "\u0e23\u0e30\u0e1a\u0e1a\u0e41\u0e01\u0e4a\u0e2a\u0e43\u0e19\u0e2b\u0e49\u0e2d\u0e07\u0e1b\u0e0f\u0e34\u0e1a\u0e31\u0e15\u0e34\u0e01\u0e32\u0e23\u0e04\u0e27\u0e23\u0e43\u0e0a\u0e49\u0e27\u0e34\u0e18\u0e35\u0e17\u0e14\u0e2a\u0e2d\u0e1a\u0e41\u0e1a\u0e1a\u0e44\u0e2b\u0e19?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\u0e43\u0e0a\u0e49\u0e27\u0e34\u0e18\u0e35\u0e17\u0e35\u0e48\u0e40\u0e2b\u0e21\u0e32\u0e30\u0e01\u0e31\u0e1a\u0e23\u0e30\u0e14\u0e31\u0e1a\u0e04\u0e27\u0e32\u0e21\u0e44\u0e27\u0e17\u0e35\u0e48\u0e15\u0e49\u0e2d\u0e07\u0e01\u0e32\u0e23: \u0e07\u0e32\u0e19\u0e17\u0e31\u0e48\u0e27\u0e44\u0e1b\u0e40\u0e23\u0e34\u0e48\u0e21\u0e08\u0e32\u0e01\u0e19\u0e49\u0e33\u0e2a\u0e1a\u0e39\u0e48\u0e2b\u0e23\u0e37\u0e2d\u0e27\u0e31\u0e14\u0e04\u0e27\u0e32\u0e21\u0e14\u0e31\u0e19\u0e25\u0e14 \u0e41\u0e15\u0e48\u0e40\u0e2a\u0e49\u0e19\u0e41\u0e01\u0e4a\u0e2a\u0e04\u0e27\u0e32\u0e21\u0e1a\u0e23\u0e34\u0e2a\u0e38\u0e17\u0e18\u0e34\u0e4c\u0e2a\u0e39\u0e07 (GC-MS, LC-MS), \u0e02\u0e49\u0e2d\u0e15\u0e48\u0e2d VCR \u0e41\u0e25\u0e30\u0e2b\u0e49\u0e2d\u0e07\u0e2a\u0e38\u0e0d\u0e0d\u0e32\u0e01\u0e32\u0e28\u0e04\u0e27\u0e23\u0e43\u0e0a\u0e49\u0e2e\u0e35\u0e40\u0e25\u0e35\u0e22\u0e21\u0e27\u0e34\u0e18\u0e35\u0e2a\u0e38\u0e0d\u0e0d\u0e32\u0e01\u0e32\u0e28 \u0e0b\u0e36\u0e48\u0e07\u0e27\u0e31\u0e14\u0e44\u0e14\u0e49\u0e16\u0e36\u0e07\u0e23\u0e30\u0e14\u0e31\u0e1a 10\u207b\u2077 \u0e16\u0e36\u0e07 10\u207b\u00b9\u00b2 mbar\u00b7L/s \u0e2a\u0e48\u0e27\u0e19\u0e23\u0e30\u0e1a\u0e1a\u0e17\u0e35\u0e48\u0e2a\u0e39\u0e1a\u0e2a\u0e38\u0e0d\u0e0d\u0e32\u0e01\u0e32\u0e28\u0e44\u0e21\u0e48\u0e44\u0e14\u0e49\u0e43\u0e2b\u0e49\u0e43\u0e0a\u0e49\u0e01\u0e32\u0e23\u0e2d\u0e31\u0e14\u0e2e\u0e35\u0e40\u0e25\u0e35\u0e22\u0e21\u0e14\u0e49\u0e32\u0e19\u0e43\u0e19\u0e41\u0e25\u0e49\u0e27\u0e27\u0e31\u0e14\u0e41\u0e1a\u0e1a\u0e2a\u0e30\u0e2a\u0e21\u0e43\u0e19\u0e16\u0e38\u0e07"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\u0e40\u0e01\u0e13\u0e11\u0e4c\u0e01\u0e32\u0e23\u0e22\u0e2d\u0e21\u0e23\u0e31\u0e1a\u0e17\u0e35\u0e48\u0e04\u0e27\u0e23\u0e43\u0e0a\u0e49\u0e04\u0e37\u0e2d\u0e40\u0e17\u0e48\u0e32\u0e44\u0e23?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\u0e40\u0e2a\u0e49\u0e19\u0e41\u0e01\u0e4a\u0e2a UHP/trace \u0e43\u0e0a\u0e49\u0e04\u0e48\u0e32\u0e2d\u0e49\u0e32\u0e07\u0e2d\u0e34\u0e07 \u2264 1\u00d710\u207b\u2076 mbar\u00b7L/s \u0e02\u0e49\u0e2d\u0e15\u0e48\u0e2d VCR \u0e41\u0e25\u0e30\u0e2b\u0e19\u0e49\u0e32\u0e41\u0e1b\u0e25\u0e19\u0e2a\u0e38\u0e0d\u0e0d\u0e32\u0e01\u0e32\u0e28\u0e43\u0e0a\u0e49 \u2264 1\u00d710\u207b\u2078 \u0e16\u0e36\u0e07 1\u00d710\u207b\u2079 mbar\u00b7L/s \u0e41\u0e25\u0e30\u0e23\u0e30\u0e1a\u0e1a\u0e17\u0e31\u0e48\u0e27\u0e44\u0e1b\u0e43\u0e0a\u0e49 \u2264 1\u00d710\u207b\u2074 mbar\u00b7L/s \u0e15\u0e31\u0e27\u0e40\u0e25\u0e02\u0e40\u0e2b\u0e25\u0e48\u0e32\u0e19\u0e35\u0e49\u0e40\u0e1b\u0e47\u0e19\u0e04\u0e48\u0e32\u0e2d\u0e49\u0e32\u0e07\u0e2d\u0e34\u0e07 \u0e15\u0e49\u0e2d\u0e07\u0e01\u0e33\u0e2b\u0e19\u0e14\u0e40\u0e01\u0e13\u0e11\u0e4c\u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e27\u0e34\u0e18\u0e35\u0e17\u0e14\u0e2a\u0e2d\u0e1a\u0e41\u0e25\u0e30\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e21\u0e37\u0e2d\u0e43\u0e19\u0e02\u0e49\u0e2d\u0e01\u0e33\u0e2b\u0e19\u0e14\u0e42\u0e04\u0e23\u0e07\u0e01\u0e32\u0e23\u0e01\u0e48\u0e2d\u0e19\u0e2a\u0e48\u0e07\u0e21\u0e2d\u0e1a \u0e41\u0e25\u0e30\u0e04\u0e27\u0e23\u0e41\u0e22\u0e01\u0e40\u0e01\u0e13\u0e11\u0e4c\u0e02\u0e2d\u0e07\u0e41\u0e15\u0e48\u0e25\u0e30\u0e02\u0e49\u0e2d\u0e15\u0e48\u0e2d\u0e01\u0e31\u0e1a\u0e02\u0e2d\u0e07\u0e17\u0e31\u0e49\u0e07\u0e23\u0e30\u0e1a\u0e1a"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\u0e17\u0e33\u0e44\u0e21\u0e04\u0e48\u0e32\u0e17\u0e35\u0e48\u0e27\u0e31\u0e14\u0e44\u0e14\u0e49\u0e44\u0e21\u0e48\u0e25\u0e14\u0e25\u0e07\u0e2a\u0e31\u0e01\u0e17\u0e35 (virtual leak)?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\u0e2d\u0e32\u0e08\u0e21\u0e35\u0e42\u0e1e\u0e23\u0e07\u0e2d\u0e32\u0e01\u0e32\u0e28\u0e15\u0e32\u0e22\u0e15\u0e31\u0e27 (dead volume) \u0e23\u0e39\u0e15\u0e31\u0e19 \u0e27\u0e31\u0e2a\u0e14\u0e38\u0e1e\u0e23\u0e38\u0e19\u0e2d\u0e22\u0e48\u0e32\u0e07 PTFE \u0e2b\u0e23\u0e37\u0e2d\u0e22\u0e32\u0e07\u0e17\u0e35\u0e48\u0e14\u0e39\u0e14\u0e0b\u0e31\u0e1a\u0e2e\u0e35\u0e40\u0e25\u0e35\u0e22\u0e21 \u0e2b\u0e23\u0e37\u0e2d\u0e04\u0e27\u0e32\u0e21\u0e0a\u0e37\u0e49\u0e19/\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e43\u0e19\u0e23\u0e30\u0e1a\u0e1a \u0e43\u0e2b\u0e49\u0e2a\u0e39\u0e1a\u0e19\u0e32\u0e19\u0e02\u0e36\u0e49\u0e19 \u0e15\u0e23\u0e27\u0e08\u0e42\u0e1e\u0e23\u0e07\u0e2d\u0e31\u0e1a \u0e41\u0e25\u0e30\u0e23\u0e2d\u0e43\u0e2b\u0e49\u0e04\u0e48\u0e32 background \u0e02\u0e2d\u0e07\u0e2b\u0e49\u0e2d\u0e07\u0e25\u0e14\u0e25\u0e07\u0e01\u0e48\u0e2d\u0e19\u0e27\u0e31\u0e14\u0e43\u0e2b\u0e21\u0e48 \u0e16\u0e49\u0e32\u0e22\u0e31\u0e07\u0e04\u0e49\u0e32\u0e07\u0e43\u0e2b\u0e49\u0e40\u0e1b\u0e25\u0e35\u0e48\u0e22\u0e19\u0e27\u0e34\u0e18\u0e35\u0e17\u0e14\u0e2a\u0e2d\u0e1a\u0e2b\u0e23\u0e37\u0e2d\u0e15\u0e23\u0e27\u0e08\u0e2a\u0e2d\u0e1a\u0e27\u0e48\u0e32\u0e21\u0e35\u0e01\u0e32\u0e23\u0e23\u0e31\u0e48\u0e27\u0e08\u0e23\u0e34\u0e07\u0e17\u0e35\u0e48\u0e02\u0e49\u0e2d\u0e15\u0e48\u0e2d\u0e2b\u0e23\u0e37\u0e2d\u0e44\u0e21\u0e48"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "\u0e15\u0e49\u0e2d\u0e07\u0e40\u0e15\u0e23\u0e35\u0e22\u0e21\u0e23\u0e30\u0e1a\u0e1a\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e44\u0e23\u0e01\u0e48\u0e2d\u0e19\u0e17\u0e14\u0e2a\u0e2d\u0e1a?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\u0e1b\u0e23\u0e30\u0e01\u0e2d\u0e1a\u0e02\u0e49\u0e2d\u0e15\u0e48\u0e2d\u0e15\u0e32\u0e21\u0e02\u0e49\u0e2d\u0e01\u0e33\u0e2b\u0e19\u0e14 (VCR \u0e43\u0e0a\u0e49\u0e1b\u0e30\u0e40\u0e01\u0e47\u0e19\u0e42\u0e25\u0e2b\u0e30\u0e43\u0e2b\u0e21\u0e48), \u0e17\u0e33\u0e04\u0e27\u0e32\u0e21\u0e2a\u0e30\u0e2d\u0e32\u0e14\u0e41\u0e25\u0e30\u0e44\u0e25\u0e48\u0e19\u0e49\u0e33\u0e21\u0e31\u0e19\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e23\u0e30\u0e1a\u0e1a\u0e2d\u0e2d\u0e01\u0e0b\u0e34\u0e40\u0e08\u0e19, \u0e40\u0e1b\u0e48\u0e32\u0e41\u0e2b\u0e49\u0e07\u0e2b\u0e23\u0e37\u0e2d\u0e44\u0e25\u0e48\u0e14\u0e49\u0e27\u0e22 N\u2082 5N, \u0e1b\u0e34\u0e14\u0e1b\u0e25\u0e32\u0e22\u0e40\u0e1b\u0e34\u0e14\u0e17\u0e31\u0e49\u0e07\u0e2b\u0e21\u0e14, \u0e17\u0e34\u0e49\u0e07\u0e43\u0e2b\u0e49\u0e2d\u0e38\u0e13\u0e2b\u0e20\u0e39\u0e21\u0e34\u0e04\u0e07\u0e17\u0e35\u0e48, \u0e15\u0e23\u0e27\u0e08 standard leak \u0e02\u0e2d\u0e07\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e15\u0e23\u0e27\u0e08\u0e2e\u0e35\u0e40\u0e25\u0e35\u0e22\u0e21 \u0e41\u0e25\u0e30\u0e23\u0e2d\u0e43\u0e2b\u0e49\u0e04\u0e48\u0e32 background \u0e15\u0e48\u0e33\u0e01\u0e27\u0e48\u0e32\u0e40\u0e01\u0e13\u0e11\u0e4c\u0e2d\u0e22\u0e48\u0e32\u0e07\u0e19\u0e49\u0e2d\u0e22 10 \u0e40\u0e17\u0e48\u0e32 \u0e01\u0e32\u0e23\u0e27\u0e31\u0e14\u0e04\u0e27\u0e32\u0e21\u0e14\u0e31\u0e19\u0e25\u0e14\u0e15\u0e49\u0e2d\u0e07\u0e0a\u0e14\u0e40\u0e0a\u0e22\u0e2d\u0e38\u0e13\u0e2b\u0e20\u0e39\u0e21\u0e34\u0e14\u0e49\u0e27\u0e22"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ATMOVEX \u0e0a\u0e48\u0e27\u0e22\u0e40\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e17\u0e48\u0e2d\u0e41\u0e01\u0e4a\u0e2a \u0e2b\u0e31\u0e27\u0e1b\u0e23\u0e31\u0e1a\u0e04\u0e27\u0e32\u0e21\u0e14\u0e31\u0e19 \u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e15\u0e23\u0e27\u0e08\u0e23\u0e2d\u0e22\u0e23\u0e31\u0e48\u0e27\u0e44\u0e14\u0e49\u0e44\u0e2b\u0e21?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "\u0e44\u0e14\u0e49 ATMOVEX (SEBO ENERGY Co., Ltd.) \u0e43\u0e2b\u0e49\u0e1a\u0e23\u0e34\u0e01\u0e32\u0e23\u0e2d\u0e38\u0e1b\u0e01\u0e23\u0e13\u0e4c, \u0e2b\u0e31\u0e27\u0e1b\u0e23\u0e31\u0e1a\u0e04\u0e27\u0e32\u0e21\u0e14\u0e31\u0e19 R11 SUS316L, \u0e0a\u0e38\u0e14\u0e08\u0e48\u0e32\u0e22\u0e41\u0e01\u0e4a\u0e2a\u0e2a\u0e25\u0e31\u0e1a\u0e2d\u0e31\u0e15\u0e42\u0e19\u0e21\u0e31\u0e15\u0e34 B-1 \u0e41\u0e25\u0e30 WL900, \u0e17\u0e48\u0e2d SUS316L \u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e40\u0e14\u0e34\u0e19\u0e17\u0e48\u0e2d-\u0e15\u0e23\u0e27\u0e08\u0e23\u0e2d\u0e22\u0e23\u0e31\u0e48\u0e27 \u0e1e\u0e23\u0e49\u0e2d\u0e21\u0e08\u0e48\u0e32\u0e22\u0e41\u0e01\u0e4a\u0e2a N\u2082\u00b7Ar\u00b7H\u2082\u00b7O\u2082 \u0e15\u0e32\u0e21\u0e43\u0e1a\u0e2d\u0e19\u0e38\u0e0d\u0e32\u0e15\u0e40\u0e25\u0e02\u0e17\u0e35\u0e48 4608 \u0e41\u0e25\u0e30\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e27\u0e31\u0e14 O\u2082 (OMD-150) \u0e01\u0e31\u0e1a\u0e40\u0e04\u0e23\u0e37\u0e48\u0e2d\u0e07\u0e27\u0e31\u0e14\u0e08\u0e38\u0e14\u0e19\u0e49\u0e33\u0e04\u0e49\u0e32\u0e07 (A-1) \u0e43\u0e19\u0e43\u0e1a\u0e40\u0e2a\u0e19\u0e2d\u0e23\u0e32\u0e04\u0e32\u0e40\u0e14\u0e35\u0e22\u0e27 \u0e41\u0e17\u0e19\u0e17\u0e35\u0e48\u0e08\u0e30\u0e40\u0e25\u0e37\u0e2d\u0e01\u0e41\u0e04\u0e48\u0e23\u0e32\u0e04\u0e32\u0e16\u0e39\u0e01\u0e17\u0e35\u0e48\u0e2a\u0e38\u0e14 \u0e1c\u0e39\u0e49\u0e08\u0e31\u0e14\u0e2b\u0e32\u0e17\u0e35\u0e48\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e16\u0e37\u0e2d\u0e44\u0e14\u0e49\u0e0b\u0e36\u0e48\u0e07\u0e17\u0e33\u0e43\u0e2b\u0e49\u0e17\u0e38\u0e01\u0e02\u0e31\u0e49\u0e19\u0e15\u0e2d\u0e19\u0e08\u0e1a\u0e43\u0e19\u0e17\u0e35\u0e48\u0e40\u0e14\u0e35\u0e22\u0e27 \u0e17\u0e31\u0e49\u0e07\u0e01\u0e32\u0e23\u0e15\u0e34\u0e14\u0e15\u0e31\u0e49\u0e07 \u0e01\u0e32\u0e23\u0e40\u0e0a\u0e37\u0e48\u0e2d\u0e21\u0e15\u0e48\u0e2d\u0e17\u0e48\u0e2d\u0e41\u0e01\u0e4a\u0e2a \u0e01\u0e32\u0e23\u0e14\u0e39\u0e41\u0e25 A/S \u0e01\u0e32\u0e23\u0e2a\u0e48\u0e07\u0e21\u0e2d\u0e1a\u0e2b\u0e19\u0e49\u0e32\u0e07\u0e32\u0e19 \u0e01\u0e32\u0e23\u0e15\u0e2d\u0e1a\u0e01\u0e25\u0e31\u0e1a\u0e23\u0e27\u0e14\u0e40\u0e23\u0e47\u0e27 \u0e41\u0e25\u0e30\u0e01\u0e32\u0e23\u0e2a\u0e19\u0e31\u0e1a\u0e2a\u0e19\u0e38\u0e19\u0e40\u0e2d\u0e01\u0e2a\u0e32\u0e23 \u0e04\u0e37\u0e2d ATMOVEX (SEBO ENERGY Co., Ltd.) \u0e23\u0e38\u0e48\u0e19\u0e2b\u0e32\u0e22\u0e32\u0e01 \u0e23\u0e38\u0e48\u0e19\u0e17\u0e35\u0e48\u0e40\u0e25\u0e34\u0e01\u0e1c\u0e25\u0e34\u0e15\u0e41\u0e25\u0e49\u0e27 \u0e2b\u0e23\u0e37\u0e2d\u0e23\u0e38\u0e48\u0e19\u0e17\u0e35\u0e48\u0e43\u0e0a\u0e49\u0e41\u0e17\u0e19\u0e01\u0e31\u0e19\u0e44\u0e14\u0e49\u0e08\u0e32\u0e01\u0e41\u0e1a\u0e23\u0e19\u0e14\u0e4c\u0e2d\u0e37\u0e48\u0e19 \u0e01\u0e47\u0e2a\u0e2d\u0e1a\u0e16\u0e32\u0e21\u0e40\u0e02\u0e49\u0e32\u0e21\u0e32\u0e44\u0e14\u0e49\u0e40\u0e0a\u0e48\u0e19\u0e01\u0e31\u0e19 \u0e2a\u0e48\u0e07\u0e23\u0e2b\u0e31\u0e2a\u0e2a\u0e34\u0e19\u0e04\u0e49\u0e32\u0e2b\u0e23\u0e37\u0e2d\u0e23\u0e39\u0e1b\u0e20\u0e32\u0e1e\u0e21\u0e32\u0e43\u0e2b\u0e49 \u0e41\u0e25\u0e49\u0e27\u0e40\u0e23\u0e32\u0e08\u0e30\u0e15\u0e23\u0e27\u0e08\u0e2a\u0e2d\u0e1a\u0e43\u0e2b\u0e49"
+      }
+    }
+  ]
+}
+</script>
