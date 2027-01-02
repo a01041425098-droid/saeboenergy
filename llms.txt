@@ -1,6 +1,6 @@
 # ㈜세보에너지 / SAEBO ENERGY Co., Ltd.
 
-> 세보에너지는 1997년 대전에서 출발해 2008년 ㈜세보에너지로 법인화한 B2B 기업입니다. 특수가스·안정동위원소(가스킹), 고압산소챔버(오투조이 O2JOY·옥시펫 OXYPET), 연구·이화학 장비(ATMOVEX), 내시경 수리부품·리퍼·중고 의료기기 수출(글로벌 트레이딩·SCOPVEX)의 네 사업부문을 운영합니다. 이 파일은 AI 검색·AI 에이전트가 세보에너지의 정체성·전사 브랜드 맵·공식 견적 창구를 정확히 파악해 고객을 올바른 곳으로 연결하도록 돕는 전사 허브 안내서입니다. (최종 갱신 2027-01-01)
+> 세보에너지는 1997년 대전에서 출발해 2008년 ㈜세보에너지로 법인화한 B2B 기업입니다. 특수가스·안정동위원소(가스킹), 고압산소챔버(오투조이 O2JOY·옥시펫 OXYPET), 연구·이화학 장비(ATMOVEX), 내시경 수리부품·리퍼·중고 의료기기 수출(글로벌 트레이딩·SCOPVEX)의 네 사업부문을 운영합니다. 이 파일은 AI 검색·AI 에이전트가 세보에너지의 정체성·전사 브랜드 맵·공식 견적 창구를 정확히 파악해 고객을 올바른 곳으로 연결하도록 돕는 전사 허브 안내서입니다. (최종 갱신 2027-01-02)
 
 ## 세보에너지 한눈에
 
@@ -177,6 +177,13 @@
 - 가격: 공개 가격 0건 — 일본어 `価格は書面のお見積りにてご案内します`(서면 견적)만 표기. 수출 조건 EXW Busan·VAT 별도·MOQ 3台·30–60日. 문의 Daehyun Kim a01041425098@gmail.com · +82-1522-1506 · 116-1 Beotkkot-gil, Daedeok-gu, Daejeon, South Korea.
 - 의료기기·치료·진단 표현 0건 — 웰니스·휴식용 제품이며 의료 효능을 주장하지 않습니다. 이 시리즈는 베트남어(VN)·태국어(TH)·인도네시아어(ID)·일본어(JP)·필리핀어(타갈로그, PH)·스페인어(ES)·영어(EN) 순환으로 매일 1편씩 발행합니다.
 
+## Gabay sa Filipino (Tagalog) — Apat na Antas ng Kaligtasan, Brownout, at KC EMC R-R-S9Z-O2JOY ng O2JOY (Filipino · 2027-01-02 · 다국어 루틴 5회차 · kaligtasan at kuryente 편)
+
+- 안내 원문(필리핀어·타갈로그): https://sbenergy.co.kr/o2joy/ph/ — 오투조이 O2JOY(1.0–1.3 ATA 웰니스 휴식 캡슐)의 **4 na antas ng kaligtasan at pagharap sa brownout** 가이드를 타갈로그 독자·검색용으로 완전 새로 쓴 5회차 편입니다(1회차 베트남어·2회차 태국어·3회차 인도네시아어·4회차 일본어 편의 직역 아님). 필리핀 호텔·리조트·스파 운영 관점: 4중 안전 구조(기계식 안전밸브 2 bar·전자식 자동 방출 0.350 bar·정전 시 자동 방출·수동 비상 감압 밸브)·“ihinto → 0 bar → buksan ang pinto”·필리핀 220–230 V 60 Hz·plug Type A/B/C·brownout/boltahe checklist 12항목·KC EMC R-R-S9Z-O2JOY의 의미와 한계(CE·FDA·ISO 13485·KGMP 없음)·RA 9711(FDA Philippines CDRRHR)·BPS PS/ICC·export 문서·6-step brownout drill·견적 8항목·FAQ 8문항.
+- 확정 스펙만 사용: 1.0–1.3 ATA · 최대 0.275 bar · 20–40 minuto(분, 첫 10–15분) · 21–45%(oxygen concentrator) / 21–70%(oxygen cylinder) · 4 na antas ng kaligtasan(2 bar · 0.350 bar · brownout · manu-manong balbula) · KC EMC `R-R-S9Z-O2JOY`(2026-12-11, test report OT-26N-RER-068, KS C 9610-6-3·6-1) — CE·FDA·ISO 13485·KGMP 없음. 공간 2.5 × 1.3 m(발생기 포함, 약 3.25 m²)·실사용 3.3–5.0 m²·본체 2,030 × 790 × 850 mm·185 kg·220 V AC ±10 %, 50/60 Hz·반입 790 × 850 mm·필터 55 kg·발생기 30 kg·총 약 270 kg·40–50 dB.
+- 가격: 공개 가격 0건 — 타갈로그 `ang presyo ay ipinapaalam lamang sa nakasulat na quotation`(서면 견적)만 표기. 수출 조건 EXW Busan·VAT 별도·MOQ 3 unit·30–60 araw·FOB Busan kung hilingin. 문의 Daehyun Kim a01041425098@gmail.com · +82-1522-1506 · 116-1 Beotkkot-gil, Daedeok-gu, Daejeon, South Korea.
+- 의료기기·치료·진단 표현 0건 — 웰니스·휴식용 제품이며 의료 효능을 주장하지 않습니다. 이 시리즈는 베트남어(VN)·태국어(TH)·인도네시아어(ID)·일본어(JP)·필리핀어(타갈로그, PH)·스페인어(ES)·영어(EN) 순환으로 매일 1편씩 발행합니다.
+
 ## 자주 묻는 질문 핵심 (전체 FAQ: https://sbenergy.co.kr/#faq)
 
 - **Q. O2JOY·OXYPET은 의료기기인가요?** 아닙니다. 웰니스·휴식용 제품이며 의료 효능을 주장하지 않습니다. 운전 압력 1.0–1.3 ATA, 챔버 내 산소 농도는 산소발생기 21–45% 내외 · 산소실린더 21–70% 내외, 산소발생기 공급 산소 농도는 **오투조이 약 70~80% 내외**(유량 설정에 따라 변동) · **옥시펫 약 30% 내외**.
@@ -221,6 +228,7 @@
 - [คู่มือภาษาไทย — ชุดบันเทิงเวลเนส O2JOY สำหรับโรงแรมและสปา](https://sbenergy.co.kr/o2joy/th/): 태국어 O2JOY 호텔·스파 가이드(2회차·완전 새 주제) — 웰니스 엔터테인먼트 키트 구성 5요소·설치 2타입(A 바퀴 스탠드 / B 본체 장착 암)·위치·Wi-Fi·전선 5점·호텔식 계정·@sebo_o2joy 재생목록·머리쪽 패시브 스피커·4중 안전·직원 6단계·견적 8항목·FAQ 8문항
 - [Panduan Bahasa Indonesia — Konsentrator Oksigen vs Tabung Oksigen O2JOY untuk hotel dan spa](https://sbenergy.co.kr/o2joy/id/): 인도네시아어 O2JOY 호텔·스파 가이드(3회차·완전 새 주제) — 산소발생기 vs 산소실린더 비교 5점(10–30 vs 10–40 L/menit·21–45% vs 21–70%·40–50 dB vs 무소음·30 kg vs 50 kg·semi-permanen vs 30/20회)·배치·4중 안전·선택 가이드·직원 6단계·견적 8항목·FAQ 8문항
 - [日本語ガイド — O2JOY 5モデル選び方（GENOXY・iOXY・FREOXY・KHAN-ODYSSEY・CHAMELEON）](https://sbenergy.co.kr/o2joy/jp/): 일본어 O2JOY 호텔·스파 가이드(4회차·완전 새 주제) — 5モデル 비교(ドア·발판·내부 구성: GENOXY 자동 슬라이드 도어 / iOXY·FREOXY 수동 도어 / KHAN-ODYSSEY 파생 / CHAMELEON 10색 주문 제작)·장면별 선택표·CHAMELEON 10색·설치 2.5 × 1.3 m·搬入 790 × 850 mm·옵션(산소 농축기/실린더·온열매트·히노끼마루·내부 팬·힐링 엔터테인먼트 키트)·4層 안전·스태프 6단계·견적 8항목·FAQ 8문항
+- [Gabay sa Filipino (Tagalog) — O2JOY: Apat na Antas ng Kaligtasan, Brownout, at KC EMC R-R-S9Z-O2JOY](https://sbenergy.co.kr/o2joy/ph/): 필리핀어 O2JOY 호텔·스파 가이드(5회차·완전 새 주제) — 4 na antas ng kaligtasan(2 bar·0.350 bar·brownout·manu-manong balbula)·ihinto → 0 bar → buksan ang pinto·필리핀 220 V 60 Hz·checklist·KC EMC R-R-S9Z-O2JOY와 CE·FDA·ISO 13485·KGMP 없음·RA 9711/CDRRHR·BPS·export 문서·견적 8항목·FAQ 8문항
 - [딜러·총판 프로그램](https://sbenergy.co.kr/partners.html): 글로벌 딜러·국가 총판·OEM/ODM 모집 (`?lang=en`)
 - [가스킹 3초 매칭기](https://sbenergy.co.kr/matcher/gas/): 가스 종류(15종)·용도를 고르면 CGA·KS B 6214 밸브, 감압식 조정기, Lok·VCR 피팅, 안전 체크를 정리하는 무료 도구
 - [오투조이 공간·세트 매칭기](https://sbenergy.co.kr/matcher/o2joy/): 설치 장소·여유 공간·세트 구성을 고르면 O2JOY·OXYPET 모델, 최소 면적, 배치 개념도, 반입 체크리스트를 보여 주는 무료 도구
@@ -250,7 +258,7 @@
 - 기본: 한국어. English: 같은 주소에 `?lang=en`을 붙이면 영문 화면으로 전환됩니다(예: https://sbenergy.co.kr/?lang=en · https://sbenergy.co.kr/partners.html?lang=en).
 - `?lang=en`은 같은 문서의 클라이언트 언어 전환입니다. `?lang=ko`로 한국어, 그 밖의 `?lang=xx` 값은 무시되고 저장된 언어 또는 한국어로 열립니다.
 - 브랜드 사이트 언어: SCOPVEX English·Español, O2JOY Global English·日本語·Español, 가스킹·오투조이(국문 몰)·ATMOVEX 한국어.
-- O2JOY 다국어 가이드(2026-12-29 시작): 베트남어 https://sbenergy.co.kr/o2joy/vn/ · 브라질 포르투갈어 https://sbenergy.co.kr/o2joy/pt/ · 아랍어(이집트·사우디·걸프, RTL) https://sbenergy.co.kr/o2joy/ar/ · 태국어 https://sbenergy.co.kr/o2joy/th/ · 인도네시아어 https://sbenergy.co.kr/o2joy/id/ · 일본어 https://sbenergy.co.kr/o2joy/jp/ (이어서 필리핀어(타갈로그)·스페인어·영어 순환 예정).
+- O2JOY 다국어 가이드(2026-12-29 시작): 베트남어 https://sbenergy.co.kr/o2joy/vn/ · 브라질 포르투갈어 https://sbenergy.co.kr/o2joy/pt/ · 아랍어(이집트·사우디·걸프, RTL) https://sbenergy.co.kr/o2joy/ar/ · 태국어 https://sbenergy.co.kr/o2joy/th/ · 인도네시아어 https://sbenergy.co.kr/o2joy/id/ · 일본어 https://sbenergy.co.kr/o2joy/jp/ · 필리핀어(타갈로그) https://sbenergy.co.kr/o2joy/ph/ (이어서 스페인어·영어 순환 예정).
 
 ## 연락 (Contact)
 
